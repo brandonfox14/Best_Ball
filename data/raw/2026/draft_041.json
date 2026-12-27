@@ -1,0 +1,252 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 41,
+  "draft_date": "2026-09-03",
+  "my_slot": 10,
+  "my_final_rank": 2,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 5,
+  "second_slot_reported": 10,
+  "third_slot": 3,
+  "third_slot_status": "reported",
+  "third_points": 1967.48,
+  "scores": [
+    {
+      "slot": 10,
+      "username": "bfox_14",
+      "rank_reported": 2,
+      "total": 1969.78,
+      "weekly_points": [
+        177,
+        142,
+        172,
+        127,
+        163,
+        148,
+        99,
+        138,
+        174,
+        142,
+        109,
+        118,
+        125,
+        129
+      ],
+      "weekly_ranks": [
+        2,
+        5,
+        2,
+        10,
+        3,
+        1,
+        11,
+        5,
+        1,
+        5,
+        9,
+        10,
+        4,
+        7
+      ]
+    },
+    {
+      "slot": 5,
+      "username": "Biggycox",
+      "rank_reported": 1,
+      "total": 2027.42,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 3,
+      "username": "theblackhole",
+      "rank_reported": 3,
+      "total": 1967.48,
+      "weekly_points": [],
+      "weekly_ranks": []
+    }
+  ],
+  "notes": [
+    {
+      "category": "close advancement",
+      "subject": "Draft 41",
+      "text": "Barely got the win on last week"
+    },
+    {
+      "category": "RB performance / availability",
+      "subject": "Kenneth Walker III",
+      "text": "K9 was top RB until injured for multiple weeks"
+    },
+    {
+      "category": "availability",
+      "subject": "Jayden Daniels / Terry McLaurin",
+      "text": "JD5 and McLaurin injuries almost messed up"
+    },
+    {
+      "category": "stack success",
+      "subject": "Jordan Love / Christian Watson",
+      "text": "Love and Watson combo came up huge"
+    },
+    {
+      "category": "availability",
+      "subject": "Slot 3",
+      "text": "Injuries killed pick 3 later on in the season"
+    },
+    {
+      "category": "roster construction",
+      "subject": "Slot 5 / Biggycox",
+      "text": "Pick 5 dominated with the 5 wr to start look"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Winner and third-place weekly scores/ranks not supplied. Board shows player headshots for most prior rookie-logo-designated players; rookie_logo captures visible logos only, not actual rookie status. Some affiliations changed and were retained as shown."
+  ],
+  "my_adp": [
+    8.6,
+    14.3,
+    34.8,
+    53.8,
+    56.1,
+    60.7,
+    78.0,
+    81.8,
+    100.9,
+    113.4,
+    128.1,
+    125.3,
+    143.8,
+    160.6,
+    171.5,
+    178.5,
+    222.7,
+    203.5,
+    219.3,
+    217.5
+  ],
+  "users": [
+    "ajg12991",
+    "Deftune",
+    "TheBlackH...",
+    "ReplaySucks",
+    "Biggycox",
+    "skup",
+    "trujillo3588",
+    "mattporter...",
+    "rosebuddies",
+    "bfox_14",
+    "cody.frasier",
+    "lc_dawgs"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      8,
+      4
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      2,
+      6,
+      8,
+      4
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      4,
+      11,
+      3
+    ],
+    [
+      4,
+      7,
+      6,
+      3
+    ]
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "season": 2026,
+  "draft_id": 19,
+  "draft_date": "2026-07-13",
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "my_slot": 6,
+  "my_final_rank": 11,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 1,
+  "second_slot_reported": 10,
+  "third_slot": 5,
+  "third_slot_status": "reported",
+  "third_points": 2016.14,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores": [
+    {
+      "slot": 6,
+      "username": "bfox_14",
+      "rank_reported": 11,
+      "total": 1503.5,
+      "weekly_points": [
+        142,
+        102,
+        141,
+        113,
+        113,
+        101,
+        113,
+        107,
+        78,
+        104,
+        114,
+        105,
+        40,
+        125
+      ],
+      "weekly_ranks": [
+        6,
+        12,
+        6,
+        10,
+        8,
+        11,
+        9,
+        8,
+        12,
+        10,
+        8,
+        10,
+        12,
+        5
+      ]
+    },
+    {
+      "slot": 1,
+      "username": "dokane4",
+      "rank_in_weekly_heading": 1,
+      "total": 2125.34,
+      "weekly_points": [
+        195,
+        115,
+        148,
+        154,
+        158,
+        115,
+        117,
+        161,
+        108,
+        226,
+        155,
+        194,
+        123,
+        151
+      ],
+      "weekly_ranks": [
+        1,
+        9,
+        4,
+        4,
+        5,
+        7,
+        6,
+        2,
+        8,
+        1,
+        2,
+        1,
+        5,
+        2
+      ]
+    },
+    {
+      "slot": 10,
+      "username": "tmoen2015",
+      "rank_in_weekly_heading": 2,
+      "total": 2032.94,
+      "weekly_points": [
+        143,
+        134,
+        138,
+        175,
+        101,
+        127,
+        151,
+        118,
+        162,
+        151,
+        164,
+        191,
+        155,
+        116
+      ],
+      "weekly_ranks": [
+        5,
+        7,
+        9,
+        2,
+        12,
+        4,
+        3,
+        7,
+        2,
+        2,
+        1,
+        2,
+        1,
+        9
+      ]
+    },
+    {
+      "slot": 5,
+      "username": "Sackreligio...",
+      "rank_in_weekly_heading": 3,
+      "total": 2016.14,
+      "weekly_points": [
+        114,
+        148,
+        150,
+        134,
+        188,
+        170,
+        153,
+        201,
+        129,
+        145,
+        93,
+        144,
+        126
+      ],
+      "weekly_ranks": [
+        11,
+        5,
+        3,
+        8,
+        1,
+        1,
+        1,
+        1,
+        6,
+        4,
+        10,
+        6,
+        4
+      ],
+      "weekly_alignment_status": "assumed consecutive weeks 1\u201313; one week missing, exact missing week unconfirmed"
+    }
+  ],
+  "notes": [
+    {
+      "category": "player value / misses",
+      "subject": "Jeremiyah Love / Terry McLaurin / Oronde Gadsden II / Jadarian Price / Kyler Murray / Jordyn Tyson / Jayden Reed / Kenyon Sadiq",
+      "text": "Missed with Love, McLaurin, Gadsden, Price, Murray, Tyson, Reed, Sadiq,"
+    },
+    {
+      "category": "early RB impact",
+      "subject": "Jahmyr Gibbs / slot 1",
+      "text": "Gibbs won"
+    },
+    {
+      "category": "core construction",
+      "subject": "Slot 10 / tmoen2015",
+      "text": "Core for 10 carried"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Third place supplied 13 weekly points/rank pairs, aligned provisionally to weeks 1\u201313 in order per established convention; week 14 blank until confirmed. No season-sum discrepancy calculated for partial weekly data.",
+    "Some headshots in slots 10\u201312 appear as broken image placeholders. Rookie flag remains visible team-logo proxy, so rookies without visible logos may be undercounted; do not infer rookie status from missing portraits. Player misses and contributions are user observations."
+  ],
+  "my_adp": [
+    8.5,
+    19.5,
+    27.7,
+    45.2,
+    53.4,
+    66.5,
+    70.1,
+    80.3,
+    94.3,
+    110.0,
+    110.7,
+    147.1,
+    139.3,
+    152.4,
+    161.1,
+    169.5,
+    194.4,
+    206.7,
+    223.7,
+    210.1
+  ],
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "users": [
+    "dokane4",
+    "grrrrmonsta",
+    "iwt17",
+    "st0mps",
+    "Sackreligio...",
+    "bfox_14",
+    "cjlancaster",
+    "chadc1231",
+    "amaddai708",
+    "tmoen2015",
+    "Snageltooth",
+    "mamoore27"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      4,
+      4,
+      8,
+      4
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ],
+    [
+      2,
+      5,
+      9,
+      4
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      2,
+      5,
+      11,
+      2
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ]
+  ]
+}

@@ -1,0 +1,309 @@
+# screenshot sequence as supplied. Header: comparison ID|portfolio rank|portfolio points|displayed winnings|opponent name|opponent rank|opponent points|displayed winnings
+# subsequent rows: portfolio player|position|DK points; opponent player|position|DK points. Rows 1–8 QB RB RB WR WR WR TE FLEX, rows 9–20 bench.
+01|11|112.40|40|redcyc|1|201.94|1070.46
+C. Stroud|QB|11.90;J. Allen|QB|33.54
+B. Corum|RB|26.40;J. Gibbs|RB|33.20
+E. Wilson|RB|11.60;C. Hubbard|RB|29.00
+T. Higgins|WR|21.60;D. Moore|WR|32.30
+M. Evans|WR|18.60;K. Shakir|WR|28.00
+D. Samuel Sr.|WR|9.50;S. Diggs|WR|12.40
+O. Gadsden II|TE|1.70;T. Tremble|TE|17.00
+C. Brown|RB|11.10;D. Swift|RB|16.50
+J. Williams|RB|9.80;S. Sanders|QB|7.52
+J. Taylor|RB|9.60;S. LaPorta|TE|6.30
+M. Golden|WR|8.40;J. Warren|RB|4.90
+C. Tate|WR|5.10;C. Sutton|WR|3.60
+I. TeSlaa|WR|1.80;J. Jeudy|WR|2.40
+D. Maye|QB|0.00;C. Ridley|WR|2.20
+J. Hurts|QB|0.00;D. Kincaid|TE|1.60
+J. Ferguson|TE|0.00;J. Love|RB|0.00
+J. Jennings|WR|0.00;T. Harris|WR|0.00
+D. Wicks|WR|0.00;T. Tagovailoa|QB|0.00
+J. Sturdivant|WR|0.00;M. Washington|WR|0.00
+R. Davis|RB|-0.30;D. Claiborne|RB|0.00
+
+02|4|155.10|40|3runhomers|1|169.46|1070.46
+J. Love|QB|27.30;F. Mendoza|QB|28.96
+C. McCaffrey|RB|31.20;B. Corum|RB|26.40
+R. Harvey|RB|11.70;C. Skattebo|RB|22.20
+K. Shakir|WR|28.00;J. Chase|WR|30.10
+M. Nabers|WR|21.40;L. Burden III|WR|21.20
+E. Ayomanor|WR|19.00;Z. Flowers|WR|10.40
+E. Stowers|TE|7.80;G. Kittle|TE|13.80
+N. Collins|WR|8.70;R. Stevenson|RB|16.40
+J. Burrow|QB|17.18;B. Nix|QB|26.04
+M. Golden|WR|8.40;T. Tracy Jr.|RB|13.10
+S. Sanders|QB|7.52;C. Stroud|QB|11.90
+B. Robinson Jr.|RB|6.80;D. Schultz|TE|8.60
+R. White|RB|5.40;C. Sutton|WR|3.60
+O. Cooper Jr.|WR|2.40;Ke. Allen|WR|3.30
+I. TeSlaa|WR|1.80;K. Mitchell|RB|1.90
+O. Gadsden II|TE|1.70;D. London|WR|0.00
+B. Irving|RB|0.00;D. Wicks|WR|0.00
+T. Kraft|TE|0.00;T. Ferguson|TE|0.00
+C. Kirk|WR|0.00;D. Claiborne|RB|0.00
+D. Claiborne|RB|0.00;J. Bech|WR|0.00
+
+03|7|158.50|40|glighthallknowsball|1|208.94|1070.46
+B. Young|QB|33.50;J. Allen|QB|33.54
+B. Corum|RB|26.40;C. Hubbard|RB|29.00
+B. Allen|RB|20.60;B. Corum|RB|26.40
+C. Olave|WR|22.40;D. Moore|WR|32.30
+C. Watson|WR|17.60;J. Chase|WR|30.10
+G. Pickens|WR|14.00;Z. Branch|WR|17.10
+J. Johnson|TE|11.50;B. Bowers|TE|23.00
+B. Robinson|RB|12.50;J. Jacobs|RB|17.50
+B. Nix|QB|26.04;R. Stevenson|RB|16.40
+R. Harvey|RB|11.70;M. Harrison Jr.|WR|15.80
+M. Golden|WR|8.40;G. Kittle|TE|13.80
+J. Tyson|WR|7.80;A. Jones Sr.|RB|9.30
+Z. Charbonnet|RB|7.70;P. Mahomes|QB|6.46
+B. Mayfield|QB|6.88;T. Allgeier|RB|6.40
+I. TeSlaa|WR|1.80;T. Hurst III|WR|4.90
+M. Fields|WR|1.50;C. Allen|WR|2.50
+B. Irving|RB|0.00;T. Harris|WR|0.00
+C. Kirk|WR|0.00;D. Wicks|WR|0.00
+J. Joly|TE|0.00;D. Slayton|WR|0.00
+J. Endries|TE|0.00;T. Thornton|WR|0.00
+
+04|7|149.60|40|youngkaiser740|1|198.84|1070.46
+J. Love|QB|27.30;J. Allen|QB|33.54
+C. McCaffrey|RB|31.20;J. Gibbs|RB|33.20
+J. Coleman|RB|18.20;T. Pollard|RB|20.80
+J. Addison|WR|23.60;T. McMillan|WR|37.10
+C. Watson|WR|17.60;D. Moore|WR|32.30
+X. Worthy|WR|2.20;M. Harrison Jr.|WR|15.80
+T. McBride|TE|13.10;T. McBride|TE|13.10
+R. Stevenson|RB|16.40;J. Hill|RB|13.00
+J. Daniels|QB|15.78;B. Young|QB|33.50
+T. Tracy Jr.|RB|13.10;T. Dell|WR|11.80
+C. Stroud|QB|11.90;K. Coleman|WR|11.30
+D. Sampson|RB|8.20;C. Otton|TE|5.20
+C. Otton|TE|5.20;J. McMillan|WR|4.50
+E. Johnson|RB|1.90;I. Likely|TE|4.00
+C. Rodriguez Jr.|RB|1.50;K. Mitchell|RB|1.90
+D. London|WR|0.00;M. Pittman Jr.|WR|0.90
+T. McLaurin|WR|0.00;K. Gainwell|RB|0.00
+E. Sarratt|WR|0.00;T. Shough|QB|0.00
+D. Vele|WR|0.00;T. Spears|RB|0.00
+J. Noel|WR|0.00;J. Tolbert|WR|0.00
+
+05|9|141.54|40|BabyDaisy|1|201.34|1070.46
+D. Prescott|QB|29.04;C. Williams|QB|35.54
+C. Hubbard|RB|29.00;J. Gibbs|RB|33.20
+A. Jeanty|RB|22.50;B. Corum|RB|26.40
+A. Williams|WR|14.60;T. McMillan|WR|37.10
+M. Golden|WR|8.40;L. Burden III|WR|21.20
+L. McConkey|WR|5.30;C. Kupp|WR|16.60
+T. Hockenson|TE|15.20;T. McBride|TE|13.10
+J. Jacobs|RB|17.50;J. Coleman|RB|18.20
+K. Sadiq|TE|14.80;M. Willis|QB|12.20
+M. Willis|QB|12.20;C. Stroud|QB|11.90
+C. Tate|WR|5.10;N. Collins|WR|8.70
+C. Lamb|WR|4.10;D. Schultz|TE|8.60
+C. Ridley|WR|2.20;J. Warren|RB|4.90
+K. Allen|RB|0.70;C. Bell|WR|4.90
+J. Dart|QB|0.00;J. Coker|WR|4.80
+J. Price|RB|0.00;M. Pittman Jr.|WR|0.90
+J. Higgins|WR|0.00;J. Meyers|WR|0.00
+I. Pacheco|RB|0.00;M. Gesicki|TE|0.00
+D. Vele|WR|0.00;M. Lloyd|RB|0.00
+M. Gesicki|TE|0.00;D. Giddens|RB|0.00
+
+06|8|154.50|40|Welcome_2RB_City|1|199.34|1070.46
+J. Love|QB|27.30;J. Allen|QB|33.54
+K. Walker III|RB|27.80;J. Gibbs|RB|33.20
+J. Cook III|RB|14.50;J. Coleman|RB|18.20
+M. Evans|WR|18.60;D. Moore|WR|32.30
+C. Watson|WR|17.60;K. Shakir|WR|28.00
+A. Williams|WR|14.60;C. Watson|WR|17.60
+H. Fannin Jr.|TE|21.40;H. Fannin Jr.|TE|21.40
+D. Metcalf|WR|12.70;C. Parkinson|TE|15.10
+J. Daniels|QB|15.78;B. Nix|QB|26.04
+S. McGowan|RB|11.50;M. Stafford|QB|15.00
+D. Schultz|TE|8.60;T. Franklin|WR|14.60
+R. Flournoy|WR|8.20;K. Williams|RB|13.90
+J. Tyson|WR|7.80;K. Coleman|WR|11.30
+E. Engram|TE|5.00;M. Washington|RB|6.40
+C. Douglas|WR|3.60;J. McMillan|WR|4.50
+C. Rodriguez Jr.|RB|1.50;T. Horton|WR|1.90
+J. Love|RB|0.00;T. Kraft|TE|0.00
+T. McLaurin|WR|0.00;D. Goedert|TE|0.00
+T. Shough|QB|0.00;G. Holani|RB|0.00
+N. Harris|RB|0.00;M. Lloyd|RB|0.00
+
+07|12|98.54|40|Cheeseteam|1|181.84|1070.46
+C. Williams|QB|35.54;J. Allen|QB|33.54
+C. Brown|RB|11.10;T. Pollard|RB|20.80
+J. Williams|RB|9.80;J. Cook III|RB|14.50
+C. Watson|WR|17.60;D. Moore|WR|32.30
+M. Golden|WR|8.40;K. Shakir|WR|28.00
+L. McConkey|WR|5.30;M. Evans|WR|18.60
+B. Strange|TE|4.00;H. Fannin Jr.|TE|21.40
+B. Robinson Jr.|RB|6.80;D. Metcalf|WR|12.70
+J. Herbert|QB|22.44;J. Burrow|QB|17.18
+C. Tate|WR|5.10;D. Sampson|RB|8.20
+C. Lamb|WR|4.10;Ke. Allen|WR|3.30
+C. Allen|WR|2.50;D. Achane|RB|0.00
+D. Washington|TE|2.00;W. Robinson|WR|0.00
+J. Downs|WR|1.60;J. Meyers|WR|0.00
+C. Rodriguez Jr.|RB|1.50;T. Harris|WR|0.00
+T. Bigsby|RB|1.30;K. Vidal|RB|0.00
+J. Ferguson|TE|0.00;R. Bateman|WR|0.00
+J. Nailor|WR|0.00;M. Gesicki|TE|0.00
+T. Tagovailoa|QB|0.00;D. Waller|TE|0.00
+D. Giddens|RB|0.00;R. Davis|RB|-0.30
+
+08|7|145.38|40|doyler101085|1|185.90|1070.46
+B. Mayfield|QB|6.88;B. Young|QB|33.50
+B. Corum|RB|26.40;C. Hubbard|RB|29.00
+B. Allen|RB|20.60;B. Robinson|RB|12.50
+T. Higgins|WR|21.60;T. McMillan|WR|37.10
+J. Smith-Njigba|WR|17.50;J. Addison|WR|23.60
+Z. Branch|WR|17.10;C. Olave|WR|22.40
+H. Fannin Jr.|TE|21.40;C. Parkinson|TE|15.10
+B. Tuten|RB|13.90;D. Metcalf|WR|12.70
+Z. Flowers|WR|10.40;J. Johnson|TE|11.50
+R. Flournoy|WR|8.20;T. Tucker|WR|9.50
+R. Dowdle|RB|7.80;D. Sampson|RB|8.20
+C. Otton|TE|5.20;J. Coker|WR|4.80
+B. Strange|TE|4.00;B. Irving|RB|0.00
+C. Allen|WR|2.50;Q. Judkins|RB|0.00
+A. Iosivas|WR|2.20;J. Dart|QB|0.00
+C. Rodriguez Jr.|RB|1.50;T. Shough|QB|0.00
+A. Brown|WR|0.00;Ty. Hill|WR|0.00
+T. Henderson|RB|0.00;N. Singleton|RB|0.00
+T. Lawrence|QB|0.00;J. Tonges|TE|0.00
+D. Watson|QB|0.00;J. Mixon|RB|0.00
+
+09|3|179.54|50|Ostey|1|193.24|1070.46
+B. Nix|QB|26.04;D. Prescott|QB|29.04
+J. Gibbs|RB|33.20;C. Hubbard|RB|29.00
+C. Hubbard|RB|29.00;B. Allen|RB|20.60
+J. Addison|WR|23.60;J. Chase|WR|30.10
+D. Smith|WR|19.90;J. Addison|WR|23.60
+C. Watson|WR|17.60;P. Bryant|WR|21.40
+T. McBride|TE|13.10;B. Bowers|TE|23.00
+Z. Branch|WR|17.10;D. Swift|RB|16.50
+J. Daniels|QB|15.78;M. Harrison Jr.|WR|15.80
+A. Williams|WR|14.60;T. Hockenson|TE|15.20
+R. Dowdle|RB|7.80;T. Etienne Jr.|RB|14.40
+K. Concepcion|WR|5.60;G. Pickens|WR|14.00
+D. Boston|WR|2.60;J. Lane|WR|10.30
+O. Gadsden II|TE|1.70;M. Washington|RB|6.40
+C. Rodriguez Jr.|RB|1.50;D. Boston|WR|2.60
+T. Bigsby|RB|1.30;J. Croskey-Merritt|RB|2.40
+D. Adams|WR|0.00;K. Mitchell|RB|1.90
+N. Singleton|RB|0.00;K. Murray|QB|0.00
+D. Watson|QB|0.00;J. Jennings|WR|0.00
+D. Giddens|RB|0.00;E. All Jr.|TE|0.00
+
+10|2|162.64|50|jakebeaver1|1|179.94|1070.46
+C. Williams|QB|35.54;J. Allen|QB|33.54
+J. Gibbs|RB|33.20;K. Walker III|RB|27.80
+B. Allen|RB|20.60;B. Corum|RB|26.40
+J. Addison|WR|23.60;D. Moore|WR|32.30
+G. Pickens|WR|14.00;M. Evans|WR|18.60
+J. Williams|WR|13.80;T. Dell|WR|11.80
+T. Warren|TE|13.50;H. Henry|TE|15.00
+M. Golden|WR|8.40;J. Cook III|RB|14.50
+C. Stroud|QB|11.90;B. Nix|QB|26.04
+D. Sampson|RB|8.20;G. Kittle|TE|13.80
+B. Robinson Jr.|RB|6.80;K. Coleman|WR|11.30
+J. Goff|QB|6.58;J. Lane|WR|10.30
+M. Washington|RB|6.40;Z. Charbonnet|RB|7.70
+S. LaPorta|TE|6.30;E. Engram|TE|5.00
+O. Cooper Jr.|WR|2.40;J. Coker|WR|4.80
+K. Allen|RB|0.70;C. Sutton|WR|3.60
+J. Love|RB|0.00;B. Thomas Jr.|WR|0.00
+D. Adams|WR|0.00;N. Singleton|RB|0.00
+C. Kirk|WR|0.00;D. Watson|QB|0.00
+J. Endries|TE|0.00;R. Davis|RB|-0.30
+
+11|2|170.00|50|mosiaatunya|1|186.86|1070.46
+J. Love|QB|27.30;C. Ward|QB|18.76
+B. Allen|RB|20.60;C. Hubbard|RB|29.00
+K. Monangai|RB|12.90;A. Jeanty|RB|22.50
+J. Chase|WR|30.10;T. McMillan|WR|37.10
+C. Olave|WR|22.40;T. Higgins|WR|21.60
+P. Bryant|WR|21.40;M. Nabers|WR|21.40
+K. Pitts Sr.|TE|17.70;H. Fannin Jr.|TE|21.40
+C. Watson|WR|17.60;C. Parkinson|TE|15.10
+K. Sadiq|TE|14.80;J. Daniels|QB|15.78
+M. Willis|QB|12.20;A. Jones Sr.|RB|9.30
+C. Stroud|QB|11.90;R. Flournoy|WR|8.20
+R. Harvey|RB|11.70;P. Mahomes|QB|6.46
+K. Black|RB|9.10;R. White|RB|5.40
+N. Collins|WR|8.70;G. Dulcich|TE|5.20
+T. Hurst III|WR|4.90;W. Marks|RB|4.60
+I. TeSlaa|WR|1.80;M. Mayer|TE|3.80
+B. Irving|RB|0.00;J. Jeudy|WR|2.40
+T. Kraft|TE|0.00;P. Nacua|WR|0.00
+M. Lloyd|RB|0.00;M. Wilson|WR|0.00
+J. Sturdivant|WR|0.00;R. Bateman|WR|0.00
+
+12|3|177.00|50|SteinDizzy|1|193.10|1070.46
+J. Love|QB|27.30;J. Love|QB|27.30
+C. Hubbard|RB|29.00;T. Pollard|RB|20.80
+B. Corum|RB|26.40;J. Cook III|RB|14.50
+J. Chase|WR|30.10;T. McMillan|WR|37.10
+C. Watson|WR|17.60;D. Moore|WR|32.30
+Z. Branch|WR|17.10;K. Shakir|WR|28.00
+T. McBride|TE|13.10;J. Johnson|TE|11.50
+R. Stevenson|RB|16.40;T. Higgins|WR|21.60
+C. Ward|QB|18.76;K. Cousins|QB|20.78
+N. Collins|WR|8.70;D. Metcalf|WR|12.70
+D. Sampson|RB|8.20;J. Taylor|RB|9.60
+B. Robinson Jr.|RB|6.80;A. Jones Sr.|RB|9.30
+J. Brissett|QB|6.34;A. Barner|TE|8.00
+O. Gadsden II|TE|1.70;Z. Charbonnet|RB|7.70
+C. Rodriguez Jr.|RB|1.50;C. Sutton|WR|3.60
+T. McLaurin|WR|0.00;D. Washington|TE|2.00
+J. Reed|WR|0.00;C. Rodriguez Jr.|RB|1.50
+C. Kirk|WR|0.00;M. Penix Jr.|QB|0.00
+D. Giddens|RB|0.00;J. Tonges|TE|0.00
+J. Noel|WR|0.00;D. Watson|QB|0.00
+
+13|1|190.00|1070.46|jackieramhorn|2|181.50|50
+B. Young|QB|33.50;B. Young|QB|33.50
+J. Gibbs|RB|33.20;C. Hubbard|RB|29.00
+C. Hubbard|RB|29.00;J. Taylor|RB|9.60
+P. Bryant|WR|21.40;D. Moore|WR|32.30
+C. Watson|WR|17.60;J. Addison|WR|23.60
+M. Harrison Jr.|WR|15.80;D. Smith|WR|19.90
+T. McBride|TE|13.10;B. Bowers|TE|23.00
+B. Corum|RB|26.40;G. Bernard|WR|10.60
+J. Love|QB|27.30;M. Stafford|QB|15.00
+J. Williams|WR|13.80;T. Allgeier|RB|6.40
+N. Collins|WR|8.70;K. Concepcion|WR|5.60
+B. Robinson Jr.|RB|6.80;J. Warren|RB|4.90
+W. Marks|RB|4.60;C. Ridley|WR|2.20
+E. Johnson|RB|1.90;D. Washington|TE|2.00
+T. Lawrence|QB|0.00;K. Mitchell|RB|1.90
+J. Ferguson|TE|0.00;D. Adams|WR|0.00
+J. Jennings|WR|0.00;J. Price|RB|0.00
+D. Wicks|WR|0.00;A. Rodgers|QB|0.00
+D. Giddens|RB|0.00;T. Ferguson|TE|0.00
+J. Noel|WR|0.00;J. Noel|WR|0.00
+
+14|1|193.34|1070.46|spiderjr|2|178.24|50
+C. Williams|QB|35.54;J. Allen|QB|33.54
+B. Corum|RB|26.40;C. Skattebo|RB|22.20
+T. Pollard|RB|20.80;B. Allen|RB|20.60
+J. Chase|WR|30.10;J. Chase|WR|30.10
+C. Olave|WR|22.40;J. Addison|WR|23.60
+C. Watson|WR|17.60;T. Franklin|WR|14.60
+B. Bowers|TE|23.00;H. Fannin Jr.|TE|21.40
+J. Jacobs|RB|17.50;Q. Johnston|WR|12.20
+C. Ward|QB|18.76;K. Cousins|QB|20.78
+Z. Branch|WR|17.10;T. Kelce|TE|11.20
+E. Stowers|TE|7.80;A. Barner|TE|8.00
+K. Concepcion|WR|5.60;T. Allgeier|RB|6.40
+D. Boston|WR|2.60;M. Andrews|TE|5.30
+O. Gadsden II|TE|1.70;J. Warren|RB|4.90
+T. Bigsby|RB|1.30;E. Egbuka|WR|4.10
+K. Allen|RB|0.70;I. Likely|TE|4.00
+R. Pearsall|WR|0.00;J. Jeudy|WR|2.40
+K. Murray|QB|0.00;A. Kamara|RB|1.90
+B. Aiyuk|WR|0.00;D. London|WR|0.00
+D. Giddens|RB|0.00;I. Pacheco|RB|0.00

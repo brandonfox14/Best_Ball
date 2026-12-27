@@ -1,0 +1,307 @@
+{
+  "season": 2026,
+  "draft_id": 13,
+  "draft_date": "2026-07-05",
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "my_slot": 1,
+  "my_final_rank": 1,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 1,
+  "second_slot_reported": 3,
+  "third_slot": 12,
+  "third_slot_status": "reported",
+  "third_points": 1936.96,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores": [
+    {
+      "slot": 1,
+      "username": "bfox_14",
+      "rank_reported": 1,
+      "total": 2352.56,
+      "weekly_points": [
+        202,
+        132,
+        152,
+        171,
+        188,
+        133,
+        140,
+        165,
+        154,
+        199,
+        156,
+        223,
+        161,
+        170
+      ],
+      "weekly_ranks": [
+        1,
+        6,
+        4,
+        3,
+        1,
+        5,
+        4,
+        2,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "slot": 3,
+      "username": "fowlball2004",
+      "rank_in_weekly_heading": 2,
+      "total": 2160.38,
+      "weekly_points": [
+        146,
+        123,
+        167,
+        131,
+        165,
+        145,
+        155,
+        228,
+        185,
+        159,
+        124,
+        128,
+        157,
+        142
+      ],
+      "weekly_ranks": [
+        7,
+        8,
+        2,
+        10,
+        3,
+        4,
+        2,
+        1,
+        2,
+        3,
+        6,
+        8,
+        2,
+        4
+      ]
+    },
+    {
+      "slot": 12,
+      "username": "Dmesser0",
+      "rank_in_weekly_heading": 3,
+      "total": 1936.96,
+      "weekly_points": [
+        123,
+        198,
+        140,
+        149,
+        129,
+        156,
+        118,
+        127,
+        191,
+        137,
+        133,
+        111,
+        94,
+        124
+      ],
+      "weekly_ranks": [
+        10,
+        1,
+        6,
+        5,
+        8,
+        1,
+        9,
+        8,
+        1,
+        4,
+        3,
+        10,
+        10,
+        8
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "early RB impact",
+      "subject": "Jahmyr Gibbs / my roster",
+      "text": "Gibbs carried pick 1 (me)"
+    },
+    {
+      "category": "RB value",
+      "subject": "Chuba Hubbard",
+      "text": "Chuba did great as well"
+    },
+    {
+      "category": "late QB value",
+      "subject": "Trevor Lawrence / Jordan Love / Bryce Young",
+      "text": "Tlaw Love Young one of the best QB trios"
+    },
+    {
+      "category": "late RB / injury opportunity",
+      "subject": "Emmett Johnson / Kenneth Walker III",
+      "text": "Johnson huge when K9 got injured"
+    },
+    {
+      "category": "midseason NFL trade / team concentration",
+      "subject": "Marvin Harrison Jr. / Houston",
+      "text": "Marvin Harrison traded later in the season, made have 3 wr and 1 rb Houston"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "My roster is first place; weekly results entered once. Reported in-season trade of Marvin Harrison Jr. to Houston is a user observation without exact date; preserve ARI at draft time and do not revise original bye or stack measures. Player production and injuries are user notes pending player-week scores."
+  ],
+  "my_adp": [
+    1.2,
+    22.8,
+    24.3,
+    53.3,
+    54.8,
+    67.7,
+    77.9,
+    103.0,
+    84.8,
+    113.2,
+    129.0,
+    153.2,
+    145.4,
+    175.7,
+    149.8,
+    198.2,
+    193.4,
+    223.8,
+    223.6,
+    227.4
+  ],
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "users": [
+    "bfox_14",
+    "mikearnold...",
+    "fowlball2004",
+    "BigNateAz",
+    "yrazz",
+    "orange_cru...",
+    "tswenson41",
+    "SarahDugoni",
+    "IvIcDermott",
+    "BigMoney711",
+    "Thedch3",
+    "Dmesser0"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      2,
+      6,
+      8,
+      4
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      5,
+      8,
+      4
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      5,
+      10,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ]
+  ]
+}

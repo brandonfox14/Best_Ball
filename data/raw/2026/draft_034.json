@@ -1,0 +1,205 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 34,
+  "draft_date": "2026-08-01",
+  "my_slot": 2,
+  "my_final_rank": 7,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 3,
+  "second_slot_reported": 11,
+  "third_slot": 4,
+  "third_slot_status": "reported",
+  "third_points": 1897.74,
+  "scores": [
+    {
+      "slot": 2,
+      "username": "bfox_14",
+      "rank_reported": 7,
+      "total": 1835.32,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 3,
+      "username": "specialk",
+      "rank_reported": 1,
+      "total": 2159.8,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 11,
+      "username": "drcola",
+      "rank_reported": 2,
+      "total": 1904.3,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 4,
+      "username": "amai",
+      "rank_reported": 3,
+      "total": 1897.74,
+      "weekly_points": [],
+      "weekly_ranks": []
+    }
+  ],
+  "notes": [
+    {
+      "category": "analysis status",
+      "subject": "Draft 34",
+      "text": "Did not analyze yet"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "No weekly scores or ranks supplied for any roster. User-provided abbreviated standings usernames correspond to board slots 3 (specialk4959), 11 (DrCola85) and 4 (amai1)."
+  ],
+  "my_adp": [
+    2.1,
+    24.1,
+    29.9,
+    50.4,
+    62.7,
+    75.3,
+    98.5,
+    99.1,
+    86.8,
+    125.4,
+    127.0,
+    147.9,
+    148.3,
+    169.1,
+    171.4,
+    190.8,
+    213.2,
+    214.1,
+    228.3,
+    223.1
+  ],
+  "users": [
+    "kzoocrab",
+    "bfox_14",
+    "specialk4959",
+    "amai1",
+    "wildwillyc1...",
+    "madeNmed...",
+    "jcw0827",
+    "coondawg13",
+    "brandonelit...",
+    "mkvs4424",
+    "DrCola85",
+    "PCelitetakes"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      2,
+      8,
+      8,
+      2
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      9,
+      2
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      5,
+      7,
+      5
+    ]
+  ]
+}

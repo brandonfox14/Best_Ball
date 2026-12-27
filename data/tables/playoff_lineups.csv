@@ -1,0 +1,561 @@
+comparison_id,season,playoff_round,nfl_week,role,username,draft_id,slot,rank,advance,lineup_slot,started,screenshot_row,board_name,player,player_key,position,dk_points,draft_round,overall_pick
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,QB,1,1,C. Stroud,C.J. Stroud,QB:cjstroud,QB,11.9,13,151
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,RB,1,2,B. Corum,Blake Corum,RB:blakecorum,RB,26.4,9,103
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,RB,1,3,E. Wilson,Emanuel Wilson,RB:emanuelwilson,RB,11.6,18,210
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,WR,1,4,T. Higgins,Tee Higgins,WR:teehiggins,WR,21.6,4,42
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,WR,1,5,M. Evans,Mike Evans,WR:mikeevans,WR,18.6,5,55
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,WR,1,6,D. Samuel Sr.,Deebo Samuel Sr.,WR:deebosamuelsr,WR,9.5,17,199
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,TE,1,7,O. Gadsden II,Oronde Gadsden II,TE:orondegadsdenii,TE,1.7,12,138
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,FLEX,1,8,C. Brown,Chase Brown,RB:chasebrown,RB,11.1,2,18
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,BN,0,9,J. Williams,Javonte Williams,RB:javontewilliams,RB,9.8,3,31
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,BN,0,10,J. Taylor,Jonathan Taylor,RB:jonathantaylor,RB,9.6,1,7
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,BN,0,11,M. Golden,Matthew Golden,WR:matthewgolden,WR,8.4,10,114
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,BN,0,12,C. Tate,Carnell Tate,WR:carnelltate,WR,5.1,6,66
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,BN,0,13,I. TeSlaa,Isaac TeSlaa,WR:isaacteslaa,WR,1.8,15,175
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,BN,0,14,D. Maye,Drake Maye,QB:drakemaye,QB,0.0,7,79
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,BN,0,15,J. Hurts,Jalen Hurts,QB:jalenhurts,QB,0.0,8,90
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,BN,0,16,J. Ferguson,Jake Ferguson,TE:jakeferguson,TE,0.0,11,127
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,BN,0,17,J. Jennings,Jauan Jennings,WR:jauanjennings,WR,0.0,14,162
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,BN,0,18,D. Wicks,Dontayvion Wicks,WR:dontayvionwicks,WR,0.0,19,223
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,BN,0,19,J. Sturdivant,J. Michael Sturdivant,WR:jmichaelsturdivant,WR,0.0,20,234
+2026-R02-01,2026,2,15,portfolio,bfox_14,2026-022,7,11,0,BN,0,20,R. Davis,Ray Davis,RB:raydavis,RB,-0.3,16,186
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,QB,1,1,J. Allen,J. Allen,QB:jallen,QB,33.54,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,RB,1,2,J. Gibbs,Jahmyr Gibbs,RB:jahmyrgibbs,RB,33.2,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,RB,1,3,C. Hubbard,Chuba Hubbard,RB:chubahubbard,RB,29.0,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,WR,1,4,D. Moore,D. Moore,WR:dmoore,WR,32.3,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,WR,1,5,K. Shakir,Khalil Shakir,WR:khalilshakir,WR,28.0,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,WR,1,6,S. Diggs,S. Diggs,WR:sdiggs,WR,12.4,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,TE,1,7,T. Tremble,T. Tremble,TE:ttremble,TE,17.0,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,FLEX,1,8,D. Swift,D'Andre Swift,RB:dandreswift,RB,16.5,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,BN,0,9,S. Sanders,Shedeur Sanders,QB:shedeursanders,QB,7.52,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,BN,0,10,S. LaPorta,Sam LaPorta,TE:samlaporta,TE,6.3,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,BN,0,11,J. Warren,Jaylen Warren,RB:jaylenwarren,RB,4.9,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,BN,0,12,C. Sutton,Courtland Sutton,WR:courtlandsutton,WR,3.6,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,BN,0,13,J. Jeudy,J. Jeudy,WR:jjeudy,WR,2.4,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,BN,0,14,C. Ridley,Calvin Ridley,WR:calvinridley,WR,2.2,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,BN,0,15,D. Kincaid,D. Kincaid,TE:dkincaid,TE,1.6,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,BN,0,16,J. Love,Jeremiyah Love,RB:jeremiyahlove,RB,0.0,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,BN,0,17,T. Harris,Tre' Harris,WR:treharris,WR,0.0,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,BN,0,18,T. Tagovailoa,Tua Tagovailoa,QB:tuatagovailoa,QB,0.0,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,BN,0,19,M. Washington,Malik Washington,WR:malikwashington,WR,0.0,,
+2026-R02-01,2026,2,15,opponent,redcyc,,,1,1,BN,0,20,D. Claiborne,Demond Claiborne,RB:demondclaiborne,RB,0.0,,
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,QB,1,1,J. Love,Jordan Love,QB:jordanlove,QB,27.3,9,101
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,RB,1,2,C. McCaffrey,Christian McCaffrey,RB:christianmccaffrey,RB,31.2,1,5
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,RB,1,3,R. Harvey,RJ Harvey,RB:rjharvey,RB,11.7,6,68
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,WR,1,4,K. Shakir,Khalil Shakir,WR:khalilshakir,WR,28.0,11,125
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,WR,1,5,M. Nabers,Malik Nabers,WR:maliknabers,WR,21.4,2,20
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,WR,1,6,E. Ayomanor,Elic Ayomanor,WR:elicayomanor,WR,19.0,20,236
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,TE,1,7,E. Stowers,Eli Stowers,TE:elistowers,TE,7.8,16,188
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,FLEX,1,8,N. Collins,Nico Collins,WR:nicocollins,WR,8.7,3,29
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,BN,0,9,J. Burrow,Joe Burrow,QB:joeburrow,QB,17.18,5,53
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,BN,0,10,M. Golden,Matthew Golden,WR:matthewgolden,WR,8.4,8,92
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,BN,0,11,S. Sanders,Shedeur Sanders,QB:shedeursanders,QB,7.52,17,197
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,BN,0,12,B. Robinson Jr.,Brian Robinson Jr.,RB:brianrobinsonjr,RB,6.8,15,173
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,BN,0,13,R. White,Rachaad White,RB:rachaadwhite,RB,5.4,12,140
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,BN,0,14,O. Cooper Jr.,Omar Cooper Jr.,WR:omarcooperjr,WR,2.4,13,149
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,BN,0,15,I. TeSlaa,Isaac TeSlaa,WR:isaacteslaa,WR,1.8,14,164
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,BN,0,16,O. Gadsden II,Oronde Gadsden II,TE:orondegadsdenii,TE,1.7,10,116
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,BN,0,17,B. Irving,Bucky Irving,RB:buckyirving,RB,0.0,4,44
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,BN,0,18,T. Kraft,Tucker Kraft,TE:tuckerkraft,TE,0.0,7,77
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,BN,0,19,C. Kirk,Christian Kirk,WR:christiankirk,WR,0.0,18,212
+2026-R02-02,2026,2,15,portfolio,bfox_14,2026-005,5,4,0,BN,0,20,D. Claiborne,Demond Claiborne,RB:demondclaiborne,RB,0.0,19,221
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,QB,1,1,F. Mendoza,Fernando Mendoza,QB:fernandomendoza,QB,28.96,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,RB,1,2,B. Corum,Blake Corum,RB:blakecorum,RB,26.4,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,RB,1,3,C. Skattebo,Cam Skattebo,RB:camskattebo,RB,22.2,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,WR,1,4,J. Chase,Ja'Marr Chase,WR:jamarrchase,WR,30.1,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,WR,1,5,L. Burden III,L. Burden III,WR:lburdeniii,WR,21.2,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,WR,1,6,Z. Flowers,Zay Flowers,WR:zayflowers,WR,10.4,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,TE,1,7,G. Kittle,George Kittle,TE:georgekittle,TE,13.8,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,FLEX,1,8,R. Stevenson,Rhamondre Stevenson,RB:rhamondrestevenson,RB,16.4,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,BN,0,9,B. Nix,Bo Nix,QB:bonix,QB,26.04,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,BN,0,10,T. Tracy Jr.,Tyrone Tracy Jr.,RB:tyronetracyjr,RB,13.1,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,BN,0,11,C. Stroud,C.J. Stroud,QB:cjstroud,QB,11.9,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,BN,0,12,D. Schultz,Dalton Schultz,TE:daltonschultz,TE,8.6,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,BN,0,13,C. Sutton,Courtland Sutton,WR:courtlandsutton,WR,3.6,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,BN,0,14,Ke. Allen,Ke. Allen,WR:keallen,WR,3.3,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,BN,0,15,K. Mitchell,K. Mitchell,RB:kmitchell,RB,1.9,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,BN,0,16,D. London,Drake London,WR:drakelondon,WR,0.0,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,BN,0,17,D. Wicks,Dontayvion Wicks,WR:dontayvionwicks,WR,0.0,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,BN,0,18,T. Ferguson,T. Ferguson,TE:tferguson,TE,0.0,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,BN,0,19,D. Claiborne,Demond Claiborne,RB:demondclaiborne,RB,0.0,,
+2026-R02-02,2026,2,15,opponent,3runhomers,,,1,1,BN,0,20,J. Bech,J. Bech,WR:jbech,WR,0.0,,
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,QB,1,1,B. Young,Bryce Young,QB:bryceyoung,QB,33.5,12,144
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,RB,1,2,B. Corum,Blake Corum,RB:blakecorum,RB,26.4,8,96
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,RB,1,3,B. Allen,Braelon Allen,RB:braelonallen,RB,20.6,16,192
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,WR,1,4,C. Olave,Chris Olave,WR:chrisolave,WR,22.4,3,25
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,WR,1,5,C. Watson,Christian Watson,WR:christianwatson,WR,17.6,4,48
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,WR,1,6,G. Pickens,George Pickens,WR:georgepickens,WR,14.0,2,24
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,TE,1,7,J. Johnson,Juwan Johnson,TE:juwanjohnson,TE,11.5,13,145
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,FLEX,1,8,B. Robinson,Bijan Robinson,RB:bijanrobinson,RB,12.5,1,1
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,BN,0,9,B. Nix,Bo Nix,QB:bonix,QB,26.04,10,120
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,BN,0,10,R. Harvey,RJ Harvey,RB:rjharvey,RB,11.7,6,72
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,BN,0,11,M. Golden,Matthew Golden,WR:matthewgolden,WR,8.4,9,97
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,BN,0,12,J. Tyson,Jordyn Tyson,WR:jordyntyson,WR,7.8,7,73
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,BN,0,13,Z. Charbonnet,Zach Charbonnet,RB:zachcharbonnet,RB,7.7,15,169
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,BN,0,14,B. Mayfield,Baker Mayfield,QB:bakermayfield,QB,6.88,11,121
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,BN,0,15,I. TeSlaa,Isaac TeSlaa,WR:isaacteslaa,WR,1.8,14,168
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,BN,0,16,M. Fields,Malachi Fields,WR:malachifields,WR,1.5,17,193
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,BN,0,17,B. Irving,Bucky Irving,RB:buckyirving,RB,0.0,5,49
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,BN,0,18,C. Kirk,Christian Kirk,WR:christiankirk,WR,0.0,19,217
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,BN,0,19,J. Joly,Justin Joly,TE:justinjoly,TE,0.0,20,240
+2026-R02-03,2026,2,15,portfolio,bfox_14,2026-008,1,7,0,BN,0,20,J. Endries,Jack Endries,TE:jackendries,TE,0.0,18,216
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,QB,1,1,J. Allen,J. Allen,QB:jallen,QB,33.54,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,RB,1,2,C. Hubbard,Chuba Hubbard,RB:chubahubbard,RB,29.0,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,RB,1,3,B. Corum,Blake Corum,RB:blakecorum,RB,26.4,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,WR,1,4,D. Moore,D. Moore,WR:dmoore,WR,32.3,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,WR,1,5,J. Chase,Ja'Marr Chase,WR:jamarrchase,WR,30.1,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,WR,1,6,Z. Branch,Zachariah Branch,WR:zachariahbranch,WR,17.1,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,TE,1,7,B. Bowers,Brock Bowers,TE:brockbowers,TE,23.0,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,FLEX,1,8,J. Jacobs,Josh Jacobs,RB:joshjacobs,RB,17.5,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,BN,0,9,R. Stevenson,Rhamondre Stevenson,RB:rhamondrestevenson,RB,16.4,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,BN,0,10,M. Harrison Jr.,Marvin Harrison Jr.,WR:marvinharrisonjr,WR,15.8,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,BN,0,11,G. Kittle,George Kittle,TE:georgekittle,TE,13.8,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,BN,0,12,A. Jones Sr.,A. Jones Sr.,RB:ajonessr,RB,9.3,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,BN,0,13,P. Mahomes,Patrick Mahomes,QB:patrickmahomes,QB,6.46,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,BN,0,14,T. Allgeier,Tyler Allgeier,RB:tylerallgeier,RB,6.4,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,BN,0,15,T. Hurst III,Ted Hurst III,WR:tedhurstiii,WR,4.9,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,BN,0,16,C. Allen,Cyrus Allen,WR:cyrusallen,WR,2.5,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,BN,0,17,T. Harris,Tre' Harris,WR:treharris,WR,0.0,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,BN,0,18,D. Wicks,Dontayvion Wicks,WR:dontayvionwicks,WR,0.0,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,BN,0,19,D. Slayton,D. Slayton,WR:dslayton,WR,0.0,,
+2026-R02-03,2026,2,15,opponent,glighthallknowsball,,,1,1,BN,0,20,T. Thornton,Tyquan Thornton,WR:tyquanthornton,WR,0.0,,
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,QB,1,1,J. Love,Jordan Love,QB:jordanlove,QB,27.3,10,115
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,RB,1,2,C. McCaffrey,Christian McCaffrey,RB:christianmccaffrey,RB,31.2,1,6
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,RB,1,3,J. Coleman,Jonah Coleman,RB:jonahcoleman,RB,18.2,14,163
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,WR,1,4,J. Addison,Jordan Addison,WR:jordanaddison,WR,23.6,8,91
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,WR,1,5,C. Watson,Christian Watson,WR:christianwatson,WR,17.6,5,54
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,WR,1,6,X. Worthy,Xavier Worthy,WR:xavierworthy,WR,2.2,9,102
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,TE,1,7,T. McBride,Trey McBride,TE:treymcbride,TE,13.1,3,30
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,FLEX,1,8,R. Stevenson,Rhamondre Stevenson,RB:rhamondrestevenson,RB,16.4,7,78
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,BN,0,9,J. Daniels,Jayden Daniels,QB:jaydendaniels,QB,15.78,6,67
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,BN,0,10,T. Tracy Jr.,Tyrone Tracy Jr.,RB:tyronetracyjr,RB,13.1,12,139
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,BN,0,11,C. Stroud,C.J. Stroud,QB:cjstroud,QB,11.9,13,150
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,BN,0,12,D. Sampson,Dylan Sampson,RB:dylansampson,RB,8.2,15,174
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,BN,0,13,C. Otton,Cade Otton,TE:cadeotton,TE,5.2,16,187
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,BN,0,14,E. Johnson,Emmett Johnson,RB:emmettjohnson,RB,1.9,17,198
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,BN,0,15,C. Rodriguez Jr.,Chris Rodriguez Jr.,RB:chrisrodriguezjr,RB,1.5,11,126
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,BN,0,16,D. London,Drake London,WR:drakelondon,WR,0.0,2,19
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,BN,0,17,T. McLaurin,Terry McLaurin,WR:terrymclaurin,WR,0.0,4,43
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,BN,0,18,E. Sarratt,Elijah Sarratt,WR:elijahsarratt,WR,0.0,19,222
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,BN,0,19,D. Vele,Devaughn Vele,WR:devaughnvele,WR,0.0,20,235
+2026-R02-04,2026,2,15,portfolio,bfox_14,2026-018,6,7,0,BN,0,20,J. Noel,Jaylin Noel,WR:jaylinnoel,WR,0.0,18,211
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,QB,1,1,J. Allen,J. Allen,QB:jallen,QB,33.54,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,RB,1,2,J. Gibbs,Jahmyr Gibbs,RB:jahmyrgibbs,RB,33.2,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,RB,1,3,T. Pollard,Tony Pollard,RB:tonypollard,RB,20.8,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,WR,1,4,T. McMillan,Tetairoa McMillan,WR:tetairoamcmillan,WR,37.1,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,WR,1,5,D. Moore,D. Moore,WR:dmoore,WR,32.3,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,WR,1,6,M. Harrison Jr.,Marvin Harrison Jr.,WR:marvinharrisonjr,WR,15.8,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,TE,1,7,T. McBride,Trey McBride,TE:treymcbride,TE,13.1,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,FLEX,1,8,J. Hill,Justice Hill,RB:justicehill,RB,13.0,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,BN,0,9,B. Young,Bryce Young,QB:bryceyoung,QB,33.5,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,BN,0,10,T. Dell,Tank Dell,WR:tankdell,WR,11.8,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,BN,0,11,K. Coleman,Keon Coleman,WR:keoncoleman,WR,11.3,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,BN,0,12,C. Otton,Cade Otton,TE:cadeotton,TE,5.2,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,BN,0,13,J. McMillan,Jalen McMillan,WR:jalenmcmillan,WR,4.5,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,BN,0,14,I. Likely,Isaiah Likely,TE:isaiahlikely,TE,4.0,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,BN,0,15,K. Mitchell,K. Mitchell,RB:kmitchell,RB,1.9,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,BN,0,16,M. Pittman Jr.,Michael Pittman Jr.,WR:michaelpittmanjr,WR,0.9,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,BN,0,17,K. Gainwell,K. Gainwell,RB:kgainwell,RB,0.0,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,BN,0,18,T. Shough,Tyler Shough,QB:tylershough,QB,0.0,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,BN,0,19,T. Spears,T. Spears,RB:tspears,RB,0.0,,
+2026-R02-04,2026,2,15,opponent,youngkaiser740,,,1,1,BN,0,20,J. Tolbert,J. Tolbert,WR:jtolbert,WR,0.0,,
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,QB,1,1,D. Prescott,Dak Prescott,QB:dakprescott,QB,29.04,8,86
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,RB,1,2,C. Hubbard,Chuba Hubbard,RB:chubahubbard,RB,29.0,7,83
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,RB,1,3,A. Jeanty,Ashton Jeanty,RB:ashtonjeanty,RB,22.5,2,14
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,WR,1,4,A. Williams,Antonio Williams,WR:antoniowilliams,WR,14.6,16,182
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,WR,1,5,M. Golden,Matthew Golden,WR:matthewgolden,WR,8.4,10,110
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,WR,1,6,L. McConkey,Ladd McConkey,WR:laddmcconkey,WR,5.3,3,35
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,TE,1,7,T. Hockenson,T.J. Hockenson,TE:tjhockenson,TE,15.2,15,179
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,FLEX,1,8,J. Jacobs,Josh Jacobs,RB:joshjacobs,RB,17.5,4,38
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,BN,0,9,K. Sadiq,Kenyon Sadiq,TE:kenyonsadiq,TE,14.8,14,158
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,BN,0,10,M. Willis,Malik Willis,QB:malikwillis,QB,12.2,11,131
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,BN,0,11,C. Tate,Carnell Tate,WR:carnelltate,WR,5.1,5,59
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,BN,0,12,C. Lamb,CeeDee Lamb,WR:ceedeelamb,WR,4.1,1,11
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,BN,0,13,C. Ridley,Calvin Ridley,WR:calvinridley,WR,2.2,17,203
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,BN,0,14,K. Allen,Kaytron Allen,RB:kaytronallen,RB,0.7,18,206
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,BN,0,15,J. Dart,Jaxson Dart,QB:jaxsondart,QB,0.0,9,107
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,BN,0,16,J. Price,Jadarian Price,RB:jadarianprice,RB,0.0,6,62
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,BN,0,17,J. Higgins,Jayden Higgins,WR:jaydenhiggins,WR,0.0,12,134
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,BN,0,18,I. Pacheco,Isiah Pacheco,RB:isiahpacheco,RB,0.0,13,155
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,BN,0,19,D. Vele,Devaughn Vele,WR:devaughnvele,WR,0.0,20,230
+2026-R02-05,2026,2,15,portfolio,bfox_14,2026-021,11,9,0,BN,0,20,M. Gesicki,Mike Gesicki,TE:mikegesicki,TE,0.0,19,227
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,QB,1,1,C. Williams,Caleb Williams,QB:calebwilliams,QB,35.54,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,RB,1,2,J. Gibbs,Jahmyr Gibbs,RB:jahmyrgibbs,RB,33.2,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,RB,1,3,B. Corum,Blake Corum,RB:blakecorum,RB,26.4,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,WR,1,4,T. McMillan,Tetairoa McMillan,WR:tetairoamcmillan,WR,37.1,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,WR,1,5,L. Burden III,L. Burden III,WR:lburdeniii,WR,21.2,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,WR,1,6,C. Kupp,Cooper Kupp,WR:cooperkupp,WR,16.6,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,TE,1,7,T. McBride,Trey McBride,TE:treymcbride,TE,13.1,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,FLEX,1,8,J. Coleman,Jonah Coleman,RB:jonahcoleman,RB,18.2,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,BN,0,9,M. Willis,Malik Willis,QB:malikwillis,QB,12.2,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,BN,0,10,C. Stroud,C.J. Stroud,QB:cjstroud,QB,11.9,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,BN,0,11,N. Collins,Nico Collins,WR:nicocollins,WR,8.7,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,BN,0,12,D. Schultz,Dalton Schultz,TE:daltonschultz,TE,8.6,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,BN,0,13,J. Warren,Jaylen Warren,RB:jaylenwarren,RB,4.9,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,BN,0,14,C. Bell,Chris Bell,WR:chrisbell,WR,4.9,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,BN,0,15,J. Coker,Jalen Coker,WR:jalencoker,WR,4.8,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,BN,0,16,M. Pittman Jr.,Michael Pittman Jr.,WR:michaelpittmanjr,WR,0.9,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,BN,0,17,J. Meyers,J. Meyers,WR:jmeyers,WR,0.0,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,BN,0,18,M. Gesicki,Mike Gesicki,TE:mikegesicki,TE,0.0,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,BN,0,19,M. Lloyd,M. Lloyd,RB:mlloyd,RB,0.0,,
+2026-R02-05,2026,2,15,opponent,BabyDaisy,,,1,1,BN,0,20,D. Giddens,DJ Giddens,RB:djgiddens,RB,0.0,,
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,QB,1,1,J. Love,Jordan Love,QB:jordanlove,QB,27.3,10,111
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,RB,1,2,K. Walker III,Kenneth Walker III,RB:kennethwalkeriii,RB,27.8,2,15
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,RB,1,3,J. Cook III,James Cook III,RB:jamescookiii,RB,14.5,1,10
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,WR,1,4,M. Evans,Mike Evans,WR:mikeevans,WR,18.6,6,63
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,WR,1,5,C. Watson,Christian Watson,WR:christianwatson,WR,17.6,4,39
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,WR,1,6,A. Williams,Antonio Williams,WR:antoniowilliams,WR,14.6,20,231
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,TE,1,7,H. Fannin Jr.,Harold Fannin Jr.,TE:haroldfanninjr,TE,21.4,9,106
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,FLEX,1,8,D. Metcalf,DK Metcalf,WR:dkmetcalf,WR,12.7,8,87
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,BN,0,9,J. Daniels,Jayden Daniels,QB:jaydendaniels,QB,15.78,7,82
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,BN,0,10,S. McGowan,Seth McGowan,RB:sethmcgowan,RB,11.5,17,202
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,BN,0,11,D. Schultz,Dalton Schultz,TE:daltonschultz,TE,8.6,14,159
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,BN,0,12,R. Flournoy,Ryan Flournoy,WR:ryanflournoy,WR,8.2,15,178
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,BN,0,13,J. Tyson,Jordyn Tyson,WR:jordyntyson,WR,7.8,13,154
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,BN,0,14,E. Engram,Evan Engram,TE:evanengram,TE,5.0,19,226
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,BN,0,15,C. Douglas,Caleb Douglas,WR:calebdouglas,WR,3.6,16,183
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,BN,0,16,C. Rodriguez Jr.,Chris Rodriguez Jr.,RB:chrisrodriguezjr,RB,1.5,11,130
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,BN,0,17,J. Love,Jeremiyah Love,RB:jeremiyahlove,RB,0.0,3,34
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,BN,0,18,T. McLaurin,Terry McLaurin,WR:terrymclaurin,WR,0.0,5,58
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,BN,0,19,T. Shough,Tyler Shough,QB:tylershough,QB,0.0,12,135
+2026-R02-06,2026,2,15,portfolio,bfox_14,2026-041,10,8,0,BN,0,20,N. Harris,Najee Harris,RB:najeeharris,RB,0.0,18,207
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,QB,1,1,J. Allen,J. Allen,QB:jallen,QB,33.54,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,RB,1,2,J. Gibbs,Jahmyr Gibbs,RB:jahmyrgibbs,RB,33.2,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,RB,1,3,J. Coleman,Jonah Coleman,RB:jonahcoleman,RB,18.2,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,WR,1,4,D. Moore,D. Moore,WR:dmoore,WR,32.3,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,WR,1,5,K. Shakir,Khalil Shakir,WR:khalilshakir,WR,28.0,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,WR,1,6,C. Watson,Christian Watson,WR:christianwatson,WR,17.6,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,TE,1,7,H. Fannin Jr.,Harold Fannin Jr.,TE:haroldfanninjr,TE,21.4,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,FLEX,1,8,C. Parkinson,Colby Parkinson,TE:colbyparkinson,TE,15.1,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,BN,0,9,B. Nix,Bo Nix,QB:bonix,QB,26.04,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,BN,0,10,M. Stafford,Matthew Stafford,QB:matthewstafford,QB,15.0,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,BN,0,11,T. Franklin,T. Franklin,WR:tfranklin,WR,14.6,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,BN,0,12,K. Williams,K. Williams,RB:kwilliams,RB,13.9,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,BN,0,13,K. Coleman,Keon Coleman,WR:keoncoleman,WR,11.3,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,BN,0,14,M. Washington,Mike Washington Jr.,RB:mikewashingtonjr,RB,6.4,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,BN,0,15,J. McMillan,Jalen McMillan,WR:jalenmcmillan,WR,4.5,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,BN,0,16,T. Horton,Tory Horton,WR:toryhorton,WR,1.9,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,BN,0,17,T. Kraft,Tucker Kraft,TE:tuckerkraft,TE,0.0,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,BN,0,18,D. Goedert,Dallas Goedert,TE:dallasgoedert,TE,0.0,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,BN,0,19,G. Holani,George Holani,RB:georgeholani,RB,0.0,,
+2026-R02-06,2026,2,15,opponent,Welcome_2RB_City,,,1,1,BN,0,20,M. Lloyd,M. Lloyd,RB:mlloyd,RB,0.0,,
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,QB,1,1,C. Williams,Caleb Williams,QB:calebwilliams,QB,35.54,8,86
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,RB,1,2,C. Brown,Chase Brown,RB:chasebrown,RB,11.1,2,14
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,RB,1,3,J. Williams,Javonte Williams,RB:javontewilliams,RB,9.8,4,38
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,WR,1,4,C. Watson,Christian Watson,WR:christianwatson,WR,17.6,5,59
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,WR,1,5,M. Golden,Matthew Golden,WR:matthewgolden,WR,8.4,10,110
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,WR,1,6,L. McConkey,Ladd McConkey,WR:laddmcconkey,WR,5.3,3,35
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,TE,1,7,B. Strange,Brenton Strange,TE:brentonstrange,TE,4.0,13,155
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,FLEX,1,8,B. Robinson Jr.,Brian Robinson Jr.,RB:brianrobinsonjr,RB,6.8,16,182
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,BN,0,9,J. Herbert,Justin Herbert,QB:justinherbert,QB,22.44,7,83
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,BN,0,10,C. Tate,Carnell Tate,WR:carnelltate,WR,5.1,6,62
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,BN,0,11,C. Lamb,CeeDee Lamb,WR:ceedeelamb,WR,4.1,1,11
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,BN,0,12,C. Allen,Cyrus Allen,WR:cyrusallen,WR,2.5,19,227
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,BN,0,13,D. Washington,Darnell Washington,TE:darnellwashington,TE,2.0,20,230
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,BN,0,14,J. Downs,Josh Downs,WR:joshdowns,WR,1.6,9,107
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,BN,0,15,C. Rodriguez Jr.,Chris Rodriguez Jr.,RB:chrisrodriguezjr,RB,1.5,12,134
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,BN,0,16,T. Bigsby,Tank Bigsby,RB:tankbigsby,RB,1.3,15,179
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,BN,0,17,J. Ferguson,Jake Ferguson,TE:jakeferguson,TE,0.0,11,131
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,BN,0,18,J. Nailor,Jalen Nailor,WR:jalennailor,WR,0.0,14,158
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,BN,0,19,T. Tagovailoa,Tua Tagovailoa,QB:tuatagovailoa,QB,0.0,18,206
+2026-R02-07,2026,2,15,portfolio,bfox_14,2026-029,11,12,0,BN,0,20,D. Giddens,DJ Giddens,RB:djgiddens,RB,0.0,17,203
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,QB,1,1,J. Allen,J. Allen,QB:jallen,QB,33.54,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,RB,1,2,T. Pollard,Tony Pollard,RB:tonypollard,RB,20.8,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,RB,1,3,J. Cook III,James Cook III,RB:jamescookiii,RB,14.5,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,WR,1,4,D. Moore,D. Moore,WR:dmoore,WR,32.3,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,WR,1,5,K. Shakir,Khalil Shakir,WR:khalilshakir,WR,28.0,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,WR,1,6,M. Evans,Mike Evans,WR:mikeevans,WR,18.6,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,TE,1,7,H. Fannin Jr.,Harold Fannin Jr.,TE:haroldfanninjr,TE,21.4,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,FLEX,1,8,D. Metcalf,DK Metcalf,WR:dkmetcalf,WR,12.7,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,BN,0,9,J. Burrow,Joe Burrow,QB:joeburrow,QB,17.18,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,BN,0,10,D. Sampson,Dylan Sampson,RB:dylansampson,RB,8.2,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,BN,0,11,Ke. Allen,Ke. Allen,WR:keallen,WR,3.3,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,BN,0,12,D. Achane,De'Von Achane,RB:devonachane,RB,0.0,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,BN,0,13,W. Robinson,W. Robinson,WR:wrobinson,WR,0.0,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,BN,0,14,J. Meyers,J. Meyers,WR:jmeyers,WR,0.0,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,BN,0,15,T. Harris,Tre' Harris,WR:treharris,WR,0.0,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,BN,0,16,K. Vidal,K. Vidal,RB:kvidal,RB,0.0,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,BN,0,17,R. Bateman,Rashod Bateman,WR:rashodbateman,WR,0.0,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,BN,0,18,M. Gesicki,Mike Gesicki,TE:mikegesicki,TE,0.0,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,BN,0,19,D. Waller,Darren Waller,TE:darrenwaller,TE,0.0,,
+2026-R02-07,2026,2,15,opponent,Cheeseteam,,,1,1,BN,0,20,R. Davis,Ray Davis,RB:raydavis,RB,-0.3,,
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,QB,1,1,B. Mayfield,Baker Mayfield,QB:bakermayfield,QB,6.88,11,127
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,RB,1,2,B. Corum,Blake Corum,RB:blakecorum,RB,26.4,8,90
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,RB,1,3,B. Allen,Braelon Allen,RB:braelonallen,RB,20.6,16,186
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,WR,1,4,T. Higgins,Tee Higgins,WR:teehiggins,WR,21.6,4,42
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,WR,1,5,J. Smith-Njigba,Jaxon Smith-Njigba,WR:jaxonsmithnjigba,WR,17.5,1,7
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,WR,1,6,Z. Branch,Zachariah Branch,WR:zachariahbranch,WR,17.1,18,210
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,TE,1,7,H. Fannin Jr.,Harold Fannin Jr.,TE:haroldfanninjr,TE,21.4,10,114
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,FLEX,1,8,B. Tuten,Bhayshul Tuten,RB:bhayshultuten,RB,13.9,5,55
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,BN,0,9,Z. Flowers,Zay Flowers,WR:zayflowers,WR,10.4,3,31
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,BN,0,10,R. Flournoy,Ryan Flournoy,WR:ryanflournoy,WR,8.2,14,162
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,BN,0,11,R. Dowdle,Rico Dowdle,RB:ricodowdle,RB,7.8,7,79
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,BN,0,12,C. Otton,Cade Otton,TE:cadeotton,TE,5.2,17,199
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,BN,0,13,B. Strange,Brenton Strange,TE:brentonstrange,TE,4.0,13,151
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,BN,0,14,C. Allen,Cyrus Allen,WR:cyrusallen,WR,2.5,15,175
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,BN,0,15,A. Iosivas,Andrei Iosivas,WR:andreiiosivas,WR,2.2,20,234
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,BN,0,16,C. Rodriguez Jr.,Chris Rodriguez Jr.,RB:chrisrodriguezjr,RB,1.5,12,138
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,BN,0,17,A. Brown,A.J. Brown,WR:ajbrown,WR,0.0,2,18
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,BN,0,18,T. Henderson,TreVeyon Henderson,RB:treveyonhenderson,RB,0.0,6,66
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,BN,0,19,T. Lawrence,Trevor Lawrence,QB:trevorlawrence,QB,0.0,9,103
+2026-R02-08,2026,2,15,portfolio,bfox_14,2026-042,7,7,0,BN,0,20,D. Watson,Deshaun Watson,QB:deshaunwatson,QB,0.0,19,223
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,QB,1,1,B. Young,Bryce Young,QB:bryceyoung,QB,33.5,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,RB,1,2,C. Hubbard,Chuba Hubbard,RB:chubahubbard,RB,29.0,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,RB,1,3,B. Robinson,Bijan Robinson,RB:bijanrobinson,RB,12.5,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,WR,1,4,T. McMillan,Tetairoa McMillan,WR:tetairoamcmillan,WR,37.1,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,WR,1,5,J. Addison,Jordan Addison,WR:jordanaddison,WR,23.6,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,WR,1,6,C. Olave,Chris Olave,WR:chrisolave,WR,22.4,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,TE,1,7,C. Parkinson,Colby Parkinson,TE:colbyparkinson,TE,15.1,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,FLEX,1,8,D. Metcalf,DK Metcalf,WR:dkmetcalf,WR,12.7,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,BN,0,9,J. Johnson,Juwan Johnson,TE:juwanjohnson,TE,11.5,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,BN,0,10,T. Tucker,T. Tucker,WR:ttucker,WR,9.5,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,BN,0,11,D. Sampson,Dylan Sampson,RB:dylansampson,RB,8.2,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,BN,0,12,J. Coker,Jalen Coker,WR:jalencoker,WR,4.8,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,BN,0,13,B. Irving,Bucky Irving,RB:buckyirving,RB,0.0,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,BN,0,14,Q. Judkins,Quinshon Judkins,RB:quinshonjudkins,RB,0.0,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,BN,0,15,J. Dart,Jaxson Dart,QB:jaxsondart,QB,0.0,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,BN,0,16,T. Shough,Tyler Shough,QB:tylershough,QB,0.0,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,BN,0,17,Ty. Hill,Ty. Hill,WR:tyhill,WR,0.0,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,BN,0,18,N. Singleton,Nicholas Singleton,RB:nicholassingleton,RB,0.0,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,BN,0,19,J. Tonges,J. Tonges,TE:jtonges,TE,0.0,,
+2026-R02-08,2026,2,15,opponent,doyler101085,,,1,1,BN,0,20,J. Mixon,J. Mixon,RB:jmixon,RB,0.0,,
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,QB,1,1,B. Nix,Bo Nix,QB:bonix,QB,26.04,10,120
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,RB,1,2,J. Gibbs,Jahmyr Gibbs,RB:jahmyrgibbs,RB,33.2,1,1
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,RB,1,3,C. Hubbard,Chuba Hubbard,RB:chubahubbard,RB,29.0,7,73
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,WR,1,4,J. Addison,Jordan Addison,WR:jordanaddison,WR,23.6,8,96
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,WR,1,5,D. Smith,DeVonta Smith,WR:devontasmith,WR,19.9,3,25
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,WR,1,6,C. Watson,Christian Watson,WR:christianwatson,WR,17.6,5,49
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,TE,1,7,T. McBride,Trey McBride,TE:treymcbride,TE,13.1,2,24
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,FLEX,1,8,Z. Branch,Zachariah Branch,WR:zachariahbranch,WR,17.1,17,193
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,BN,0,9,J. Daniels,Jayden Daniels,QB:jaydendaniels,QB,15.78,6,72
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,BN,0,10,A. Williams,Antonio Williams,WR:antoniowilliams,WR,14.6,16,192
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,BN,0,11,R. Dowdle,Rico Dowdle,RB:ricodowdle,RB,7.8,9,97
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,BN,0,12,K. Concepcion,KC Concepcion,WR:kcconcepcion,WR,5.6,11,121
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,BN,0,13,D. Boston,Denzel Boston,WR:denzelboston,WR,2.6,14,168
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,BN,0,14,O. Gadsden II,Oronde Gadsden II,TE:orondegadsdenii,TE,1.7,13,145
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,BN,0,15,C. Rodriguez Jr.,Chris Rodriguez Jr.,RB:chrisrodriguezjr,RB,1.5,12,144
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,BN,0,16,T. Bigsby,Tank Bigsby,RB:tankbigsby,RB,1.3,15,169
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,BN,0,17,D. Adams,Davante Adams,WR:davanteadams,WR,0.0,4,48
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,BN,0,18,N. Singleton,Nicholas Singleton,RB:nicholassingleton,RB,0.0,18,216
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,BN,0,19,D. Watson,Deshaun Watson,QB:deshaunwatson,QB,0.0,20,240
+2026-R02-09,2026,2,15,portfolio,bfox_14,2026-028,1,3,0,BN,0,20,D. Giddens,DJ Giddens,RB:djgiddens,RB,0.0,19,217
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,QB,1,1,D. Prescott,Dak Prescott,QB:dakprescott,QB,29.04,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,RB,1,2,C. Hubbard,Chuba Hubbard,RB:chubahubbard,RB,29.0,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,RB,1,3,B. Allen,Braelon Allen,RB:braelonallen,RB,20.6,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,WR,1,4,J. Chase,Ja'Marr Chase,WR:jamarrchase,WR,30.1,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,WR,1,5,J. Addison,Jordan Addison,WR:jordanaddison,WR,23.6,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,WR,1,6,P. Bryant,Pat Bryant,WR:patbryant,WR,21.4,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,TE,1,7,B. Bowers,Brock Bowers,TE:brockbowers,TE,23.0,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,FLEX,1,8,D. Swift,D'Andre Swift,RB:dandreswift,RB,16.5,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,BN,0,9,M. Harrison Jr.,Marvin Harrison Jr.,WR:marvinharrisonjr,WR,15.8,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,BN,0,10,T. Hockenson,T.J. Hockenson,TE:tjhockenson,TE,15.2,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,BN,0,11,T. Etienne Jr.,Travis Etienne Jr.,RB:travisetiennejr,RB,14.4,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,BN,0,12,G. Pickens,George Pickens,WR:georgepickens,WR,14.0,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,BN,0,13,J. Lane,J. Lane,WR:jlane,WR,10.3,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,BN,0,14,M. Washington,Mike Washington Jr.,RB:mikewashingtonjr,RB,6.4,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,BN,0,15,D. Boston,Denzel Boston,WR:denzelboston,WR,2.6,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,BN,0,16,J. Croskey-Merritt,J. Croskey-Merritt,RB:jcroskeymerritt,RB,2.4,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,BN,0,17,K. Mitchell,K. Mitchell,RB:kmitchell,RB,1.9,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,BN,0,18,K. Murray,Kyler Murray,QB:kylermurray,QB,0.0,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,BN,0,19,J. Jennings,Jauan Jennings,WR:jauanjennings,WR,0.0,,
+2026-R02-09,2026,2,15,opponent,Ostey,,,1,1,BN,0,20,E. All Jr.,E. All Jr.,TE:ealljr,TE,0.0,,
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,QB,1,1,C. Williams,Caleb Williams,QB:calebwilliams,QB,35.54,7,73
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,RB,1,2,J. Gibbs,Jahmyr Gibbs,RB:jahmyrgibbs,RB,33.2,1,1
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,RB,1,3,B. Allen,Braelon Allen,RB:braelonallen,RB,20.6,17,193
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,WR,1,4,J. Addison,Jordan Addison,WR:jordanaddison,WR,23.6,8,96
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,WR,1,5,G. Pickens,George Pickens,WR:georgepickens,WR,14.0,2,24
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,WR,1,6,J. Williams,Jameson Williams,WR:jamesonwilliams,WR,13.8,5,49
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,TE,1,7,T. Warren,Tyler Warren,TE:tylerwarren,TE,13.5,6,72
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,FLEX,1,8,M. Golden,Matthew Golden,WR:matthewgolden,WR,8.4,10,120
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,BN,0,9,C. Stroud,C.J. Stroud,QB:cjstroud,QB,11.9,12,144
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,BN,0,10,D. Sampson,Dylan Sampson,RB:dylansampson,RB,8.2,15,169
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,BN,0,11,B. Robinson Jr.,Brian Robinson Jr.,RB:brianrobinsonjr,RB,6.8,14,168
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,BN,0,12,J. Goff,Jared Goff,QB:jaredgoff,QB,6.58,11,121
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,BN,0,13,M. Washington,Mike Washington Jr.,RB:mikewashingtonjr,RB,6.4,18,216
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,BN,0,14,S. LaPorta,Sam LaPorta,TE:samlaporta,TE,6.3,9,97
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,BN,0,15,O. Cooper Jr.,Omar Cooper Jr.,WR:omarcooperjr,WR,2.4,13,145
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,BN,0,16,K. Allen,Kaytron Allen,RB:kaytronallen,RB,0.7,16,192
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,BN,0,17,J. Love,Jeremiyah Love,RB:jeremiyahlove,RB,0.0,3,25
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,BN,0,18,D. Adams,Davante Adams,WR:davanteadams,WR,0.0,4,48
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,BN,0,19,C. Kirk,Christian Kirk,WR:christiankirk,WR,0.0,19,217
+2026-R02-10,2026,2,15,portfolio,bfox_14,2026-010,1,2,0,BN,0,20,J. Endries,Jack Endries,TE:jackendries,TE,0.0,20,240
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,QB,1,1,J. Allen,J. Allen,QB:jallen,QB,33.54,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,RB,1,2,K. Walker III,Kenneth Walker III,RB:kennethwalkeriii,RB,27.8,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,RB,1,3,B. Corum,Blake Corum,RB:blakecorum,RB,26.4,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,WR,1,4,D. Moore,D. Moore,WR:dmoore,WR,32.3,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,WR,1,5,M. Evans,Mike Evans,WR:mikeevans,WR,18.6,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,WR,1,6,T. Dell,Tank Dell,WR:tankdell,WR,11.8,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,TE,1,7,H. Henry,Hunter Henry,TE:hunterhenry,TE,15.0,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,FLEX,1,8,J. Cook III,James Cook III,RB:jamescookiii,RB,14.5,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,BN,0,9,B. Nix,Bo Nix,QB:bonix,QB,26.04,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,BN,0,10,G. Kittle,George Kittle,TE:georgekittle,TE,13.8,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,BN,0,11,K. Coleman,Keon Coleman,WR:keoncoleman,WR,11.3,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,BN,0,12,J. Lane,J. Lane,WR:jlane,WR,10.3,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,BN,0,13,Z. Charbonnet,Zach Charbonnet,RB:zachcharbonnet,RB,7.7,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,BN,0,14,E. Engram,Evan Engram,TE:evanengram,TE,5.0,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,BN,0,15,J. Coker,Jalen Coker,WR:jalencoker,WR,4.8,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,BN,0,16,C. Sutton,Courtland Sutton,WR:courtlandsutton,WR,3.6,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,BN,0,17,B. Thomas Jr.,Brian Thomas Jr.,WR:brianthomasjr,WR,0.0,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,BN,0,18,N. Singleton,Nicholas Singleton,RB:nicholassingleton,RB,0.0,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,BN,0,19,D. Watson,Deshaun Watson,QB:deshaunwatson,QB,0.0,,
+2026-R02-10,2026,2,15,opponent,jakebeaver1,,,1,1,BN,0,20,R. Davis,Ray Davis,RB:raydavis,RB,-0.3,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,QB,1,1,J. Love,Jordan Love,QB:jordanlove,QB,27.3,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,RB,1,2,B. Allen,Braelon Allen,RB:braelonallen,RB,20.6,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,RB,1,3,K. Monangai,Kyle Monangai,RB:kylemonangai,RB,12.9,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,WR,1,4,J. Chase,Ja'Marr Chase,WR:jamarrchase,WR,30.1,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,WR,1,5,C. Olave,Chris Olave,WR:chrisolave,WR,22.4,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,WR,1,6,P. Bryant,Pat Bryant,WR:patbryant,WR,21.4,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,TE,1,7,K. Pitts Sr.,Kyle Pitts Sr.,TE:kylepittssr,TE,17.7,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,FLEX,1,8,C. Watson,Christian Watson,WR:christianwatson,WR,17.6,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,BN,0,9,K. Sadiq,Kenyon Sadiq,TE:kenyonsadiq,TE,14.8,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,BN,0,10,M. Willis,Malik Willis,QB:malikwillis,QB,12.2,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,BN,0,11,C. Stroud,C.J. Stroud,QB:cjstroud,QB,11.9,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,BN,0,12,R. Harvey,RJ Harvey,RB:rjharvey,RB,11.7,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,BN,0,13,K. Black,Kaelon Black,RB:kaelonblack,RB,9.1,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,BN,0,14,N. Collins,Nico Collins,WR:nicocollins,WR,8.7,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,BN,0,15,T. Hurst III,Ted Hurst III,WR:tedhurstiii,WR,4.9,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,BN,0,16,I. TeSlaa,Isaac TeSlaa,WR:isaacteslaa,WR,1.8,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,BN,0,17,B. Irving,Bucky Irving,RB:buckyirving,RB,0.0,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,BN,0,18,T. Kraft,Tucker Kraft,TE:tuckerkraft,TE,0.0,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,BN,0,19,M. Lloyd,M. Lloyd,RB:mlloyd,RB,0.0,,
+2026-R02-11,2026,2,15,portfolio,bfox_14,,,2,0,BN,0,20,J. Sturdivant,J. Michael Sturdivant,WR:jmichaelsturdivant,WR,0.0,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,QB,1,1,C. Ward,Cam Ward,QB:camward,QB,18.76,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,RB,1,2,C. Hubbard,Chuba Hubbard,RB:chubahubbard,RB,29.0,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,RB,1,3,A. Jeanty,Ashton Jeanty,RB:ashtonjeanty,RB,22.5,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,WR,1,4,T. McMillan,Tetairoa McMillan,WR:tetairoamcmillan,WR,37.1,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,WR,1,5,T. Higgins,Tee Higgins,WR:teehiggins,WR,21.6,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,WR,1,6,M. Nabers,Malik Nabers,WR:maliknabers,WR,21.4,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,TE,1,7,H. Fannin Jr.,Harold Fannin Jr.,TE:haroldfanninjr,TE,21.4,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,FLEX,1,8,C. Parkinson,Colby Parkinson,TE:colbyparkinson,TE,15.1,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,BN,0,9,J. Daniels,Jayden Daniels,QB:jaydendaniels,QB,15.78,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,BN,0,10,A. Jones Sr.,A. Jones Sr.,RB:ajonessr,RB,9.3,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,BN,0,11,R. Flournoy,Ryan Flournoy,WR:ryanflournoy,WR,8.2,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,BN,0,12,P. Mahomes,Patrick Mahomes,QB:patrickmahomes,QB,6.46,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,BN,0,13,R. White,Rachaad White,RB:rachaadwhite,RB,5.4,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,BN,0,14,G. Dulcich,G. Dulcich,TE:gdulcich,TE,5.2,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,BN,0,15,W. Marks,Woody Marks,RB:woodymarks,RB,4.6,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,BN,0,16,M. Mayer,M. Mayer,TE:mmayer,TE,3.8,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,BN,0,17,J. Jeudy,J. Jeudy,WR:jjeudy,WR,2.4,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,BN,0,18,P. Nacua,Puka Nacua,WR:pukanacua,WR,0.0,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,BN,0,19,M. Wilson,M. Wilson,WR:mwilson,WR,0.0,,
+2026-R02-11,2026,2,15,opponent,mosiaatunya,,,1,1,BN,0,20,R. Bateman,Rashod Bateman,WR:rashodbateman,WR,0.0,,
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,QB,1,1,J. Love,Jordan Love,QB:jordanlove,QB,27.3,10,118
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,RB,1,2,C. Hubbard,Chuba Hubbard,RB:chubahubbard,RB,29.0,6,70
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,RB,1,3,B. Corum,Blake Corum,RB:blakecorum,RB,26.4,9,99
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,WR,1,4,J. Chase,Ja'Marr Chase,WR:jamarrchase,WR,30.1,1,3
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,WR,1,5,C. Watson,Christian Watson,WR:christianwatson,WR,17.6,5,51
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,WR,1,6,Z. Branch,Zachariah Branch,WR:zachariahbranch,WR,17.1,17,195
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,TE,1,7,T. McBride,Trey McBride,TE:treymcbride,TE,13.1,3,27
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,FLEX,1,8,R. Stevenson,Rhamondre Stevenson,RB:rhamondrestevenson,RB,16.4,7,75
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,BN,0,9,C. Ward,Cam Ward,QB:camward,QB,18.76,12,142
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,BN,0,10,N. Collins,Nico Collins,WR:nicocollins,WR,8.7,2,22
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,BN,0,11,D. Sampson,Dylan Sampson,RB:dylansampson,RB,8.2,16,190
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,BN,0,12,B. Robinson Jr.,Brian Robinson Jr.,RB:brianrobinsonjr,RB,6.8,15,171
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,BN,0,13,J. Brissett,Jacoby Brissett,QB:jacobybrissett,QB,6.34,14,166
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,BN,0,14,O. Gadsden II,Oronde Gadsden II,TE:orondegadsdenii,TE,1.7,13,147
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,BN,0,15,C. Rodriguez Jr.,Chris Rodriguez Jr.,RB:chrisrodriguezjr,RB,1.5,11,123
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,BN,0,16,T. McLaurin,Terry McLaurin,WR:terrymclaurin,WR,0.0,4,46
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,BN,0,17,J. Reed,Jayden Reed,WR:jaydenreed,WR,0.0,8,94
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,BN,0,18,C. Kirk,Christian Kirk,WR:christiankirk,WR,0.0,20,238
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,BN,0,19,D. Giddens,DJ Giddens,RB:djgiddens,RB,0.0,18,214
+2026-R02-12,2026,2,15,portfolio,bfox_14,2026-025,3,3,0,BN,0,20,J. Noel,Jaylin Noel,WR:jaylinnoel,WR,0.0,19,219
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,QB,1,1,J. Love,Jordan Love,QB:jordanlove,QB,27.3,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,RB,1,2,T. Pollard,Tony Pollard,RB:tonypollard,RB,20.8,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,RB,1,3,J. Cook III,James Cook III,RB:jamescookiii,RB,14.5,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,WR,1,4,T. McMillan,Tetairoa McMillan,WR:tetairoamcmillan,WR,37.1,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,WR,1,5,D. Moore,D. Moore,WR:dmoore,WR,32.3,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,WR,1,6,K. Shakir,Khalil Shakir,WR:khalilshakir,WR,28.0,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,TE,1,7,J. Johnson,Juwan Johnson,TE:juwanjohnson,TE,11.5,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,FLEX,1,8,T. Higgins,Tee Higgins,WR:teehiggins,WR,21.6,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,BN,0,9,K. Cousins,Kirk Cousins,QB:kirkcousins,QB,20.78,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,BN,0,10,D. Metcalf,DK Metcalf,WR:dkmetcalf,WR,12.7,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,BN,0,11,J. Taylor,Jonathan Taylor,RB:jonathantaylor,RB,9.6,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,BN,0,12,A. Jones Sr.,A. Jones Sr.,RB:ajonessr,RB,9.3,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,BN,0,13,A. Barner,A. Barner,TE:abarner,TE,8.0,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,BN,0,14,Z. Charbonnet,Zach Charbonnet,RB:zachcharbonnet,RB,7.7,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,BN,0,15,C. Sutton,Courtland Sutton,WR:courtlandsutton,WR,3.6,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,BN,0,16,D. Washington,Darnell Washington,TE:darnellwashington,TE,2.0,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,BN,0,17,C. Rodriguez Jr.,Chris Rodriguez Jr.,RB:chrisrodriguezjr,RB,1.5,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,BN,0,18,M. Penix Jr.,M. Penix Jr.,QB:mpenixjr,QB,0.0,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,BN,0,19,J. Tonges,J. Tonges,TE:jtonges,TE,0.0,,
+2026-R02-12,2026,2,15,opponent,SteinDizzy,,,1,1,BN,0,20,D. Watson,Deshaun Watson,QB:deshaunwatson,QB,0.0,,
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,QB,1,1,B. Young,Bryce Young,QB:bryceyoung,QB,33.5,15,169
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,RB,1,2,J. Gibbs,Jahmyr Gibbs,RB:jahmyrgibbs,RB,33.2,1,1
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,RB,1,3,C. Hubbard,Chuba Hubbard,RB:chubahubbard,RB,29.0,7,73
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,WR,1,4,P. Bryant,Pat Bryant,WR:patbryant,WR,21.4,19,217
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,WR,1,5,C. Watson,Christian Watson,WR:christianwatson,WR,17.6,5,49
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,WR,1,6,M. Harrison Jr.,Marvin Harrison Jr.,WR:marvinharrisonjr,WR,15.8,6,72
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,TE,1,7,T. McBride,Trey McBride,TE:treymcbride,TE,13.1,3,25
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,FLEX,1,8,B. Corum,Blake Corum,RB:blakecorum,RB,26.4,8,96
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,BN,0,9,J. Love,Jordan Love,QB:jordanlove,QB,27.3,10,120
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,BN,0,10,J. Williams,Jameson Williams,WR:jamesonwilliams,WR,13.8,4,48
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,BN,0,11,N. Collins,Nico Collins,WR:nicocollins,WR,8.7,2,24
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,BN,0,12,B. Robinson Jr.,Brian Robinson Jr.,RB:brianrobinsonjr,RB,6.8,14,168
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,BN,0,13,W. Marks,Woody Marks,RB:woodymarks,RB,4.6,13,145
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,BN,0,14,E. Johnson,Emmett Johnson,RB:emmettjohnson,RB,1.9,16,192
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,BN,0,15,T. Lawrence,Trevor Lawrence,QB:trevorlawrence,QB,0.0,9,97
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,BN,0,16,J. Ferguson,Jake Ferguson,TE:jakeferguson,TE,0.0,11,121
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,BN,0,17,J. Jennings,Jauan Jennings,WR:jauanjennings,WR,0.0,12,144
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,BN,0,18,D. Wicks,Dontayvion Wicks,WR:dontayvionwicks,WR,0.0,17,193
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,BN,0,19,D. Giddens,DJ Giddens,RB:djgiddens,RB,0.0,20,240
+2026-R02-13,2026,2,15,portfolio,bfox_14,2026-013,1,1,1,BN,0,20,J. Noel,Jaylin Noel,WR:jaylinnoel,WR,0.0,18,216
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,QB,1,1,B. Young,Bryce Young,QB:bryceyoung,QB,33.5,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,RB,1,2,C. Hubbard,Chuba Hubbard,RB:chubahubbard,RB,29.0,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,RB,1,3,J. Taylor,Jonathan Taylor,RB:jonathantaylor,RB,9.6,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,WR,1,4,D. Moore,D. Moore,WR:dmoore,WR,32.3,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,WR,1,5,J. Addison,Jordan Addison,WR:jordanaddison,WR,23.6,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,WR,1,6,D. Smith,DeVonta Smith,WR:devontasmith,WR,19.9,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,TE,1,7,B. Bowers,Brock Bowers,TE:brockbowers,TE,23.0,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,FLEX,1,8,G. Bernard,Germie Bernard,WR:germiebernard,WR,10.6,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,BN,0,9,M. Stafford,Matthew Stafford,QB:matthewstafford,QB,15.0,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,BN,0,10,T. Allgeier,Tyler Allgeier,RB:tylerallgeier,RB,6.4,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,BN,0,11,K. Concepcion,KC Concepcion,WR:kcconcepcion,WR,5.6,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,BN,0,12,J. Warren,Jaylen Warren,RB:jaylenwarren,RB,4.9,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,BN,0,13,C. Ridley,Calvin Ridley,WR:calvinridley,WR,2.2,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,BN,0,14,D. Washington,Darnell Washington,TE:darnellwashington,TE,2.0,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,BN,0,15,K. Mitchell,K. Mitchell,RB:kmitchell,RB,1.9,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,BN,0,16,D. Adams,Davante Adams,WR:davanteadams,WR,0.0,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,BN,0,17,J. Price,Jadarian Price,RB:jadarianprice,RB,0.0,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,BN,0,18,A. Rodgers,Aaron Rodgers,QB:aaronrodgers,QB,0.0,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,BN,0,19,T. Ferguson,T. Ferguson,TE:tferguson,TE,0.0,,
+2026-R02-13,2026,2,15,opponent,jackieramhorn,,,2,0,BN,0,20,J. Noel,Jaylin Noel,WR:jaylinnoel,WR,0.0,,
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,QB,1,1,C. Williams,Caleb Williams,QB:calebwilliams,QB,35.54,7,76
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,RB,1,2,B. Corum,Blake Corum,RB:blakecorum,RB,26.4,8,93
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,RB,1,3,T. Pollard,Tony Pollard,RB:tonypollard,RB,20.8,6,69
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,WR,1,4,J. Chase,Ja'Marr Chase,WR:jamarrchase,WR,30.1,1,4
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,WR,1,5,C. Olave,Chris Olave,WR:chrisolave,WR,22.4,3,28
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,WR,1,6,C. Watson,Christian Watson,WR:christianwatson,WR,17.6,5,52
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,TE,1,7,B. Bowers,Brock Bowers,TE:brockbowers,TE,23.0,2,21
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,FLEX,1,8,J. Jacobs,Josh Jacobs,RB:joshjacobs,RB,17.5,4,45
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,BN,0,9,C. Ward,Cam Ward,QB:camward,QB,18.76,12,141
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,BN,0,10,Z. Branch,Zachariah Branch,WR:zachariahbranch,WR,17.1,16,189
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,BN,0,11,E. Stowers,Eli Stowers,TE:elistowers,TE,7.8,20,237
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,BN,0,12,K. Concepcion,KC Concepcion,WR:kcconcepcion,WR,5.6,11,124
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,BN,0,13,D. Boston,Denzel Boston,WR:denzelboston,WR,2.6,14,165
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,BN,0,14,O. Gadsden II,Oronde Gadsden II,TE:orondegadsdenii,TE,1.7,13,148
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,BN,0,15,T. Bigsby,Tank Bigsby,RB:tankbigsby,RB,1.3,15,172
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,BN,0,16,K. Allen,Kaytron Allen,RB:kaytronallen,RB,0.7,17,196
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,BN,0,17,R. Pearsall,Ricky Pearsall,WR:rickypearsall,WR,0.0,10,117
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,BN,0,18,K. Murray,Kyler Murray,QB:kylermurray,QB,0.0,9,100
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,BN,0,19,B. Aiyuk,Brandon Aiyuk,WR:brandonaiyuk,WR,0.0,19,220
+2026-R02-14,2026,2,15,portfolio,bfox_14,2026-033,4,1,1,BN,0,20,D. Giddens,DJ Giddens,RB:djgiddens,RB,0.0,18,213
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,QB,1,1,J. Allen,J. Allen,QB:jallen,QB,33.54,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,RB,1,2,C. Skattebo,Cam Skattebo,RB:camskattebo,RB,22.2,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,RB,1,3,B. Allen,Braelon Allen,RB:braelonallen,RB,20.6,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,WR,1,4,J. Chase,Ja'Marr Chase,WR:jamarrchase,WR,30.1,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,WR,1,5,J. Addison,Jordan Addison,WR:jordanaddison,WR,23.6,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,WR,1,6,T. Franklin,T. Franklin,WR:tfranklin,WR,14.6,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,TE,1,7,H. Fannin Jr.,Harold Fannin Jr.,TE:haroldfanninjr,TE,21.4,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,FLEX,1,8,Q. Johnston,Q. Johnston,WR:qjohnston,WR,12.2,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,BN,0,9,K. Cousins,Kirk Cousins,QB:kirkcousins,QB,20.78,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,BN,0,10,T. Kelce,T. Kelce,TE:tkelce,TE,11.2,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,BN,0,11,A. Barner,A. Barner,TE:abarner,TE,8.0,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,BN,0,12,T. Allgeier,Tyler Allgeier,RB:tylerallgeier,RB,6.4,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,BN,0,13,M. Andrews,M. Andrews,TE:mandrews,TE,5.3,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,BN,0,14,J. Warren,Jaylen Warren,RB:jaylenwarren,RB,4.9,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,BN,0,15,E. Egbuka,Emeka Egbuka,WR:emekaegbuka,WR,4.1,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,BN,0,16,I. Likely,Isaiah Likely,TE:isaiahlikely,TE,4.0,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,BN,0,17,J. Jeudy,J. Jeudy,WR:jjeudy,WR,2.4,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,BN,0,18,A. Kamara,A. Kamara,RB:akamara,RB,1.9,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,BN,0,19,D. London,Drake London,WR:drakelondon,WR,0.0,,
+2026-R02-14,2026,2,15,opponent,spiderjr,,,2,0,BN,0,20,I. Pacheco,Isiah Pacheco,RB:isiahpacheco,RB,0.0,,

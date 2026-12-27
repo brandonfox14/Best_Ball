@@ -1,0 +1,40 @@
+{
+  "season": 2026,
+  "draft_id": 2,
+  "draft_date": "2026-05-09",
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "my_slot": 6,
+  "my_final_rank": 8,
+  "winner_slot_reported": 4,
+  "second_slot_reported": 7,
+  "third_slot": 2,
+  "third_slot_status": "reported",
+  "third_points": 2042.1,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores": [
+    {"slot":6,"username":"bfox_14","rank_reported":8,"rank_by_consistent_evidence":8,"total":1686.54,"weekly_points":[145,119,101,94,137,130,142,137,142,78,73,135,105,140],"weekly_ranks":[6,8,11,12,6,3,4,5,3,12,12,5,10,5]},
+    {"slot":4,"username":"opher","rank_in_weekly_heading":1,"rank_by_consistent_evidence":1,"total":2155.62,"weekly_points":[166,200,152,140,123,155,165,128,114,198,132,172,123,180],"weekly_ranks":[4,1,4,9,10,1,1,8,9,1,5,3,5,1]},
+    {"slot":7,"username":"thepaintrain8","rank_in_weekly_heading":2,"rank_by_consistent_evidence":2,"total":2083.26,"weekly_points":[115,168,167,156,148,106,159,213,116,164,88,203,121,152],"weekly_ranks":[8,2,2,4,3,10,2,1,8,3,11,1,6,2]},
+    {"slot":2,"username":"riverrat64","rank_in_weekly_heading":3,"rank_by_consistent_evidence":3,"total":2042.10,"weekly_points":[204,160,152,179,148,108,125,140,124,121,96,185,142,151],"weekly_ranks":[1,4,5,2,2,9,7,3,7,8,10,2,4,3]}
+  ],
+  "notes":[
+    {"category":"early RB","subject":"Omarion Hampton","text":"Hampton bust"},
+    {"category":"TE","subject":"Oronde Gadsden II","text":"Gadsden worst pick possible"},
+    {"category":"rookie availability","subject":"Chris Brazzell II","text":"Brazzell never played"},
+    {"category":"injury","subject":"Jayden Reed","text":"Reed out for nearly the entire season"},
+    {"category":"suspension","subject":"Josh Jacobs","text":"Jacobs suspended most of the year"},
+    {"category":"roster structure","subject":"Slot 2 / Jahmyr Gibbs","text":"Gibbs team just missed from bad team structure"},
+    {"category":"late-season/playoff outlook","subject":"Slot 4 / opher","text":"Pick 4 terrible late in season, will struggle in playoffs but made the playoffs"},
+    {"category":"WR core/late RB depth","subject":"Slot 7 / thepaintrain8","text":"Pick 7 is amazing WR core leading to them being so strong. Great RB depth for late round picks, injuries created booms"}
+  ],
+  "additional_list_raw":"TAYLOR, HAMPTON, JACOBS, MCCONKEY, WATSON, WILLIAMS, SUTTON, LEMON, LOVE",
+  "quality_notes":[
+    "Final ranks and exact totals reported for four teams; all 12 roster constructions captured. Notes reflect user observations, including playoff outlook rather than actual playoff results.",
+    "Second-place username entered as PaintTrain in notes and displayed as thepaintrain8 on draft board. Board spelling retained.",
+    "Weekly scores are floor-rounded snapshots; independently supplied final exact totals are authoritative. Rookie logos reflect screenshot proxy, not independently verified rookie status."
+  ],
+  "my_adp":[7.6,19.8,30.0,46.0,60.2,67.1,83.1,79.3,108.7,93.3,120.4,127.4,146.3,169.6,146.8,182.6,196.1,191.5,218.0,221.7],
+  "users":["bmccree30...","riverrat64","Squirt007","opher","weisy81","bfox_14","thepaintrain8","bslovelace...","gravyman8","bigballa3232","waffles1962","sap012"],
+  "reported_roster_counts":[[4,6,7,3],[3,7,7,3],[4,6,7,3],[3,4,10,3],[3,4,10,3],[2,7,9,2],[2,7,8,3],[4,6,7,3],[2,7,8,3],[3,5,9,3],[2,7,8,3],[3,7,8,2]]
+}

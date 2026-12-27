@@ -1,0 +1,322 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 22,
+  "draft_date": "2026-07-16",
+  "my_slot": 7,
+  "my_final_rank": 2,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 3,
+  "second_slot_reported": 7,
+  "third_slot": 2,
+  "third_slot_status": "reported",
+  "third_points": 1857.46,
+  "scores": [
+    {
+      "slot": 7,
+      "username": "bfox_14",
+      "rank_reported": 2,
+      "total": 2026.34,
+      "weekly_points": [
+        149,
+        127,
+        124,
+        191,
+        155,
+        137,
+        147,
+        135,
+        154,
+        137,
+        113,
+        179,
+        123,
+        149
+      ],
+      "weekly_ranks": [
+        7,
+        8,
+        8,
+        1,
+        5,
+        3,
+        3,
+        6,
+        2,
+        4,
+        8,
+        1,
+        4,
+        3
+      ]
+    },
+    {
+      "slot": 3,
+      "username": "re_wcb",
+      "rank_reported": 1,
+      "total": 2128.26,
+      "weekly_points": [
+        170,
+        148,
+        164,
+        175,
+        128,
+        112,
+        121,
+        208,
+        138,
+        189,
+        139,
+        158,
+        114,
+        159
+      ],
+      "weekly_ranks": [
+        4,
+        4,
+        2,
+        4,
+        8,
+        8,
+        6,
+        1,
+        4,
+        2,
+        3,
+        3,
+        5,
+        2
+      ]
+    },
+    {
+      "slot": 2,
+      "username": "CheddaMa...",
+      "rank_reported": 3,
+      "total": 1857.46,
+      "weekly_points": [
+        163,
+        140,
+        174,
+        118,
+        105,
+        109,
+        80,
+        158,
+        95,
+        192,
+        156,
+        154,
+        103,
+        104
+      ],
+      "weekly_ranks": [
+        5,
+        7,
+        1,
+        8,
+        11,
+        9,
+        12,
+        2,
+        10,
+        1,
+        1,
+        4,
+        8,
+        10
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "early RB impact",
+      "subject": "Jahmyr Gibbs / slot 2",
+      "text": "Gibbs carried pick 2"
+    },
+    {
+      "category": "QB availability / subjective draft value",
+      "subject": "Drake Maye",
+      "text": "Maye injured, definitely was a reach of a pick. Felt wrong."
+    },
+    {
+      "category": "QB availability",
+      "subject": "Jalen Hurts",
+      "text": "Hurts out for season after week 5"
+    },
+    {
+      "category": "core success",
+      "subject": "Matthew Golden / Tee Higgins / Mike Evans / Carnell Tate / Chase Brown / Jonathan Taylor / Javonte Williams / Blake Corum",
+      "text": "Golden, Higgins, Evans, Tate, Brown, Taylor, Williams, Corum all huge core"
+    },
+    {
+      "category": "depth weakness",
+      "subject": "Slot 7",
+      "text": "Bad depth"
+    },
+    {
+      "category": "QB value",
+      "subject": "C.J. Stroud",
+      "text": "Stroud somehow carried QB room."
+    },
+    {
+      "category": "TE weakness",
+      "subject": "Slot 7",
+      "text": "TEs terrible too"
+    },
+    {
+      "category": "stack / RB value",
+      "subject": "Slot 3 / Ja\u2019Marr Chase / Joe Burrow / Chuba Hubbard",
+      "text": "Pick 3 benefited with chase and burrow stack, as well as chuba. Was not outstanding outside."
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "J. Michael Sturdivant has no displayed ADP (dash), stored as missing. Maye characterized as subjective reach in user note, but actual pick 79 was 15.6 selections later than displayed ADP 63.4. Injury and production statements are user observations, not independently verified."
+  ],
+  "my_adp": [
+    8.5,
+    16.9,
+    37.1,
+    35.1,
+    51.3,
+    62.4,
+    63.4,
+    74.5,
+    103.3,
+    115.8,
+    128.3,
+    147.4,
+    141.0,
+    153.4,
+    167.7,
+    194.2,
+    172.5,
+    223.6,
+    191.4,
+    null
+  ],
+  "users": [
+    "JakeD1ckL1...",
+    "CheddaMa...",
+    "re_wcb",
+    "baines01",
+    "Ybucks",
+    "Stooopsy",
+    "bfox_14",
+    "Smilinjoe",
+    "NoNines",
+    "cjc3388",
+    "McOne",
+    "dmhull2"
+  ],
+  "reported_roster_counts": [
+    [
+      2,
+      8,
+      7,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      2,
+      7,
+      7,
+      4
+    ],
+    [
+      4,
+      5,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      3,
+      6,
+      9,
+      2
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ]
+  ]
+}

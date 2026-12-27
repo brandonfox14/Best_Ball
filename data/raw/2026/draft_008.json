@@ -1,0 +1,25 @@
+{
+  "season":2026,"draft_id":8,"draft_date":"2026-06-07",
+  "contest":"NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)","entry_fee":25,
+  "my_slot":1,"my_final_rank":1,"my_rank_status":"reported",
+  "winner_slot_reported":1,"second_slot_reported":7,"third_slot":2,"third_slot_status":"reported","third_points":1995.50,
+  "weekly_precision":"rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores":[
+    {"slot":1,"username":"bfox_14","rank_reported":1,"total":2152.88,"weekly_points":[192,115,182,147,176,113,134,139,189,141,110,190,154,163],"weekly_ranks":[1,11,2,7,1,10,7,5,1,4,8,2,2,2]},
+    {"slot":7,"username":"nscoyner","rank_in_weekly_heading":2,"total":2135.98,"weekly_points":[156,163,189,139,155,151,142,151,114,180,117,192,103,177],"weekly_ranks":[5,1,2,8,4,1,2,4,7,2,5,2,8,1]},
+    {"slot":2,"username":"grahamfam5","rank_in_weekly_heading":3,"total":1995.50,"weekly_points":[142,130,124,150,134,132,141,156,133,174,157,157,120,139],"weekly_ranks":[7,6,8,5,6,3,4,2,4,3,2,3,5,6]}
+  ],
+  "notes":[
+    {"category":"early RB/counterfactual","subject":"Bijan Robinson / Jahmyr Gibbs","text":"Skipped on Gibbs pick 1 and it could have been the best team I had by a mile."},
+    {"category":"injury/early roster","subject":"Jordyn Tyson / Zach Charbonnet","text":"Very injured team to start peaking early. Tyson, Charbonnet both out for a while to start the season"},
+    {"category":"depth/late selections","subject":"My roster","text":"Everything but last 3 picks were solid and played well."},
+    {"category":"roster structure","subject":"Slot 7 / nscoyner","text":"7 was a great lineup too"},
+    {"category":"late TE value","subject":"Slot 7 / Isaiah Likely","text":"Likely was a great value pick for pick 7 as well"}
+  ],
+  "additional_list_raw":"NIX, BIJAN, BUCKY, PICKENS, OLAVE, WATSON, JOHNSON, HARVEY, TYSON, CORUM, GOLDEN",
+  "quality_notes":["My roster is first place; weekly results entered once. Gibbs alternative at pick 1 is an untested counterfactual.","All three top teams have exact totals and 14 weekly results. Weekly scores are floor-rounded snapshots; exact totals remain authoritative. Rookie logos reflect screenshot proxy."],
+  "my_adp":[1.9,23.8,26.7,55.5,58.6,79.4,67.9,99.8,114.6,110.7,118.9,148.7,153.0,169.4,147.1,201.8,209.1,225.8,208.5,230.9],
+  "team_byes":{"ARI":14,"ATL":11,"BAL":13,"BUF":7,"CAR":5,"CHI":10,"CIN":6,"CLE":11,"DAL":14,"DEN":10,"DET":6,"GB":11,"HOU":8,"IND":13,"JAX":7,"KC":5,"LAC":7,"LAR":11,"LV":13,"MIA":6,"MIN":6,"NE":11,"NO":8,"NYG":8,"NYJ":13,"PHI":10,"PIT":9,"SEA":11,"SF":8,"TB":10,"TEN":9,"WAS":7},
+  "users":["bfox_14","grahamfam5","stalkdog2","haynesd39","BlakeThund...","mpfahey1","nscoyner","23kyyy","rrwertziii","swisha_hou...","Notoriousdoz","dbzy37"],
+  "reported_roster_counts":[[3,6,8,3],[3,6,8,3],[3,6,7,4],[3,6,8,3],[3,6,8,3],[3,6,7,4],[3,6,8,3],[3,5,10,2],[3,6,8,3],[3,6,8,3],[3,5,9,3],[2,7,8,3]]
+}

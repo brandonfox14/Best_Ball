@@ -1,0 +1,24 @@
+{
+  "season":2026,"draft_id":5,"draft_date":"2026-05-21",
+  "contest":"NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)","entry_fee":25,
+  "my_slot":5,"my_final_rank":2,"my_rank_status":"reported",
+  "winner_slot_reported":2,"second_slot_reported":5,"third_slot":4,"third_slot_status":"reported","third_points":1995.58,
+  "weekly_precision":"rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores":[
+    {"slot":5,"username":"bfox_14","rank_reported":2,"total":2039.26,"weekly_points":[127,101,115,180,168,174,163,150,168,153,113,123,155,143],"weekly_ranks":[10,11,10,1,2,1,2,3,1,4,7,8,3,4]},
+    {"slot":2,"username":"whoisjohng...","rank_in_weekly_heading":1,"total":2058.16,"weekly_points":[161,130,180,171,142,129,114,165,110,160,152,199,84,154],"weekly_ranks":[3,6,1,2,6,5,9,1,9,2,2,1,11,1]},
+    {"slot":4,"username":"Cannonball...","rank_in_weekly_heading":3,"total":1995.58,"weekly_points":[],"weekly_ranks":[]}
+  ],
+  "notes":[
+    {"category":"QB room","subject":"My roster","text":"Best QB room"},
+    {"category":"mid-round WR value","subject":"Matthew Golden","text":"Golden definitely drafted higher than closer to season but was the right move"},
+    {"category":"depth","subject":"My roster","text":"Not a ton of depth"},
+    {"category":"RB core","subject":"Slot 2 / Jahmyr Gibbs / Chuba Hubbard","text":"Gibbs and Chuba Top team"}
+  ],
+  "additional_list_raw":"BURROW, CMC, BUCKY, NABERS, COLLINS, GOLDEN, KRAFT, HARVEY, LOVE",
+  "quality_notes":["My roster is the second-place team; weekly results entered once, not duplicated.","Third-place slot and exact points reported; weekly scores unavailable.","Bye week data is based on displayed draft-day team bye values; FA has no bye week. Team assignments and bye weeks are snapshots.","Weekly scores are floor-rounded snapshots; exact final totals remain authoritative. Rookie logos reflect screenshot proxy."],
+  "my_adp":[6.2,24.8,26.0,47.7,55.4,76.9,77.9,114.8,109.2,139.0,122.4,134.1,149.2,171.2,172.0,193.1,208.6,203.1,220.4,229.4],
+  "team_byes":{"ARI":14,"ATL":11,"BAL":13,"BUF":7,"CAR":5,"CHI":10,"CIN":6,"CLE":11,"DAL":14,"DEN":10,"DET":6,"GB":11,"HOU":8,"IND":13,"JAX":7,"KC":5,"LAC":7,"LAR":11,"LV":13,"MIA":6,"MIN":6,"NE":11,"NO":8,"NYG":8,"NYJ":13,"PHI":10,"PIT":9,"SEA":11,"SF":8,"TB":10,"TEN":9,"WAS":7},
+  "users":["DavisMattek","whoisjohng...","limitless88","Cannonball...","bfox_14","emfeldman","mattblake51","derekreybig","bertminatti","csullivan33...","tamarack","sirmalcolm"],
+  "reported_roster_counts":[[3,7,7,3],[3,6,8,3],[2,5,10,3],[3,6,8,3],[3,6,8,3],[3,7,7,3],[3,6,8,3],[3,6,8,3],[4,5,8,3],[3,6,8,3],[3,5,9,3],[3,5,9,3]]
+}

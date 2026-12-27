@@ -1,0 +1,257 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 21,
+  "draft_date": "2026-07-15",
+  "my_slot": 11,
+  "my_final_rank": 1,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 11,
+  "second_slot_reported": 4,
+  "third_slot": 9,
+  "third_slot_status": "reported",
+  "third_points": 1898.66,
+  "scores": [
+    {
+      "slot": 11,
+      "username": "bfox_14",
+      "rank_reported": 1,
+      "total": 2099.7,
+      "weekly_points": [
+        175,
+        126,
+        144,
+        196,
+        81,
+        121,
+        142,
+        147,
+        143,
+        140,
+        204,
+        173,
+        148,
+        152
+      ],
+      "weekly_ranks": [
+        2,
+        6,
+        5,
+        1,
+        12,
+        5,
+        4,
+        4,
+        2,
+        5,
+        1,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "slot": 4,
+      "username": "bruinsxba...",
+      "rank_reported": 2,
+      "total": 1917.06,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 9,
+      "username": "jwb9958",
+      "rank_reported": 3,
+      "total": 1898.66,
+      "weekly_points": [],
+      "weekly_ranks": []
+    }
+  ],
+  "notes": [
+    {
+      "category": "stack success",
+      "subject": "Dak Prescott / CeeDee Lamb",
+      "text": "Dak Ceedee stack was incredible"
+    },
+    {
+      "category": "availability",
+      "subject": "Josh Jacobs",
+      "text": "Jacobs out most of the season with suspension and injury"
+    },
+    {
+      "category": "rookie WR success",
+      "subject": "Carnell Tate",
+      "text": "Tate did fabulous"
+    },
+    {
+      "category": "rookie RB / availability",
+      "subject": "Jadarian Price",
+      "text": "Price was a slightly overrated RB with injuries"
+    },
+    {
+      "category": "RB value",
+      "subject": "Chuba Hubbard",
+      "text": "Chuba helped"
+    },
+    {
+      "category": "WR value",
+      "subject": "Matthew Golden",
+      "text": "Golden Great"
+    },
+    {
+      "category": "QB availability",
+      "subject": "Dak Prescott / Jaxson Dart / Malik Willis",
+      "text": "Dak only qb after a while with Dart and Willis injured"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Second- and third-place totals and slots supplied but no weekly points/ranks; keep those weekly fields blank."
+  ],
+  "my_adp": [
+    10.5,
+    12.3,
+    34.5,
+    41.4,
+    62.4,
+    66.2,
+    79.2,
+    79.7,
+    102.4,
+    115.9,
+    131.0,
+    132.2,
+    143.8,
+    161.0,
+    165.3,
+    171.0,
+    195.2,
+    207.3,
+    210.0,
+    228.2
+  ],
+  "users": [
+    "TripleD317",
+    "bossier09",
+    "RonchiRon",
+    "bruinsxba...",
+    "WatchtheTh...",
+    "t_mohr_04",
+    "runberito",
+    "Protectyan...",
+    "jwb9958",
+    "BUBBZY23",
+    "bfox_14",
+    "racksinthes..."
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      9,
+      7,
+      2
+    ],
+    [
+      5,
+      5,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ]
+  ]
+}

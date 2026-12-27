@@ -1,0 +1,340 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 37,
+  "draft_date": "2026-08-23",
+  "my_slot": 6,
+  "my_final_rank": 9,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 9,
+  "second_slot_reported": 5,
+  "third_slot": 2,
+  "third_slot_status": "reported",
+  "third_points": 1950.8,
+  "scores": [
+    {
+      "slot": 6,
+      "username": "bfox_14",
+      "rank_reported": 9,
+      "total": 1712.86,
+      "weekly_points": [
+        132,
+        124,
+        101,
+        124,
+        106,
+        149,
+        99,
+        158,
+        124,
+        120,
+        95,
+        151,
+        90,
+        133
+      ],
+      "weekly_ranks": [
+        7,
+        9,
+        12,
+        9,
+        12,
+        1,
+        11,
+        4,
+        5,
+        9,
+        10,
+        4,
+        11,
+        6
+      ]
+    },
+    {
+      "slot": 9,
+      "username": "Brady",
+      "rank_reported": 1,
+      "total": 2135.26,
+      "weekly_points": [
+        172,
+        162,
+        162,
+        191,
+        113,
+        133,
+        160,
+        158,
+        99,
+        140,
+        144,
+        191,
+        99,
+        204
+      ],
+      "weekly_ranks": [
+        4,
+        1,
+        3,
+        1,
+        11,
+        5,
+        1,
+        3,
+        9,
+        5,
+        2,
+        1,
+        10,
+        1
+      ]
+    },
+    {
+      "slot": 5,
+      "username": "Sloan",
+      "rank_reported": 2,
+      "total": 1983.06,
+      "weekly_points": [
+        120,
+        154,
+        117,
+        173,
+        123,
+        145,
+        158,
+        168,
+        157,
+        146,
+        125,
+        121,
+        154,
+        116
+      ],
+      "weekly_ranks": [
+        9,
+        3,
+        10,
+        3,
+        9,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        9,
+        1,
+        8
+      ]
+    },
+    {
+      "slot": 2,
+      "username": "Hehaith",
+      "rank_reported": 3,
+      "total": 1950.8,
+      "weekly_points": [
+        167,
+        108,
+        169,
+        158,
+        159,
+        134,
+        152,
+        112,
+        121,
+        121,
+        93,
+        171,
+        144,
+        136
+      ],
+      "weekly_ranks": [
+        5,
+        11,
+        1,
+        5,
+        2,
+        4,
+        3,
+        10,
+        6,
+        8,
+        11,
+        2,
+        3,
+        5
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "availability / performance",
+      "subject": "Jalen Hurts / Omarion Hampton",
+      "text": "Hurts injured, Hampton bust"
+    },
+    {
+      "category": "WR performance",
+      "subject": "Brian Thomas Jr.",
+      "text": "Thomas dogshit"
+    },
+    {
+      "category": "core success",
+      "subject": "Chuba Hubbard / Jaxon Smith-Njigba / slot 9",
+      "text": "Chuba/JSN combo to carry 9"
+    },
+    {
+      "category": "roster benchmark",
+      "subject": "Slot 5 / Sloan",
+      "text": "Teams like pick 5 is what I want to emulate if possible. Well rounded"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Several team affiliations differ from earlier draft boards; retained the current board affiliations. Reported standings short usernames correspond to visible board slots: Brady22 (9), sloanformvp (5), HeHaithMe (2)."
+  ],
+  "my_adp": [
+    7.8,
+    17.8,
+    26.9,
+    46.6,
+    50.6,
+    67.8,
+    78.0,
+    89.3,
+    105.4,
+    103.4,
+    125.4,
+    150.6,
+    148.1,
+    159.8,
+    171.3,
+    175.1,
+    200.7,
+    190.6,
+    217.6,
+    229.1
+  ],
+  "users": [
+    "RedFlagWally",
+    "HeHaithMe",
+    "bbrig17",
+    "pkirk7896",
+    "sloanformvp",
+    "bfox_14",
+    "Thewheel...",
+    "BWJ82",
+    "Brady22",
+    "JMK529",
+    "Bdevil4life",
+    "bshofosho"
+  ],
+  "reported_roster_counts": [
+    [
+      2,
+      8,
+      7,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      2,
+      5,
+      10,
+      3
+    ],
+    [
+      3,
+      5,
+      10,
+      2
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ]
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "season": 2026,
+  "draft_id": 15,
+  "draft_date": "2026-07-09",
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "my_slot": 10,
+  "my_final_rank": 4,
+  "my_rank_status": "reported",
+  "drafter": "Izzy",
+  "winner_slot_reported": 4,
+  "second_slot_reported": 12,
+  "third_slot": 8,
+  "third_slot_status": "reported",
+  "third_points": 1998.98,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores": [
+    {
+      "slot": 10,
+      "username": "bfox_14",
+      "rank_reported": 4,
+      "total": 1969.86,
+      "weekly_points": [
+        150,
+        141,
+        127,
+        188,
+        115,
+        72,
+        173,
+        148,
+        158,
+        128,
+        125,
+        175,
+        119,
+        144
+      ],
+      "weekly_ranks": [
+        4,
+        4,
+        8,
+        1,
+        9,
+        11,
+        1,
+        3,
+        2,
+        6,
+        5,
+        2,
+        5,
+        4
+      ]
+    },
+    {
+      "slot": 4,
+      "username": "nikkiw23",
+      "rank_in_weekly_heading": 1,
+      "total": 2018.38,
+      "weekly_points": [
+        135,
+        126,
+        129,
+        160,
+        200,
+        146,
+        164,
+        141,
+        149,
+        164,
+        164,
+        126,
+        89,
+        134
+      ],
+      "weekly_ranks": [
+        9,
+        7,
+        7,
+        4,
+        1,
+        2,
+        2,
+        6,
+        3,
+        2,
+        2,
+        6,
+        9,
+        7
+      ]
+    },
+    {
+      "slot": 12,
+      "username": "jgeminn",
+      "rank_in_weekly_heading": 2,
+      "total": 2017.96,
+      "weekly_points": [
+        185,
+        157,
+        135,
+        169,
+        108,
+        147,
+        147,
+        132,
+        130,
+        116,
+        170,
+        184,
+        121,
+        108
+      ],
+      "weekly_ranks": [
+        1,
+        2,
+        6,
+        2,
+        11,
+        2,
+        3,
+        8,
+        5,
+        9,
+        1,
+        1,
+        4,
+        10
+      ]
+    },
+    {
+      "slot": 8,
+      "username": "SpasticToa...",
+      "rank_in_weekly_heading": 3,
+      "total": 1998.98,
+      "weekly_points": [],
+      "weekly_ranks": []
+    }
+  ],
+  "notes": [
+    {
+      "category": "QB availability",
+      "subject": "Lamar Jackson",
+      "text": "Jackson injured"
+    },
+    {
+      "category": "core construction",
+      "subject": "Izzy's roster",
+      "text": "Great core"
+    },
+    {
+      "category": "depth",
+      "subject": "Izzy's roster",
+      "text": "Solid depth"
+    },
+    {
+      "category": "QB depth / counterfactual",
+      "subject": "Lamar Jackson / Shedeur Sanders",
+      "text": "Needed a third QB to make up for Lamar going down. Sanders would make a massive difference."
+    },
+    {
+      "category": "QB / core construction",
+      "subject": "Slot 12 / jgeminn",
+      "text": "Pick 12 great core with 2 top end qbs"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Izzy (Brandon's fianc\u00e9e) selected the portfolio roster on bfox_14 to diversify drafting styles; record drafter separately from account owner. Other archive portfolio rosters assumed drafted by Brandon unless noted otherwise.",
+    "Third place has season total only. Player injury, alternative Shedeur Sanders and player contribution observations retained pending individual player-week data. Slot 12 actually drafted three QBs; two described as top-end by user."
+  ],
+  "my_adp": [
+    8.5,
+    15.1,
+    35.1,
+    43.6,
+    52.7,
+    60.4,
+    75.8,
+    83.4,
+    111.4,
+    89.7,
+    128.4,
+    126.8,
+    151.6,
+    175.5,
+    186.0,
+    192.0,
+    208.1,
+    198.6,
+    227.9,
+    220.2
+  ],
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "users": [
+    "ericfoster83",
+    "dung3501",
+    "xrenodogx",
+    "nikkiw23",
+    "youngchris...",
+    "Cooper01",
+    "Blainner",
+    "SpasticToa...",
+    "Imlup2life",
+    "bfox_14",
+    "Garlictoast23",
+    "jgeminn"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      3,
+      6,
+      9,
+      2
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      7,
+      7,
+      4
+    ],
+    [
+      2,
+      6,
+      8,
+      4
+    ],
+    [
+      3,
+      8,
+      7,
+      2
+    ],
+    [
+      2,
+      7,
+      9,
+      2
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      4,
+      10,
+      3
+    ],
+    [
+      2,
+      6,
+      8,
+      4
+    ],
+    [
+      2,
+      5,
+      10,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ]
+  ]
+}

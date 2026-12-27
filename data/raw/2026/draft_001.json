@@ -1,0 +1,308 @@
+{
+  "season": 2026,
+  "draft_id": 1,
+  "draft_date": "2026-05-01",
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "my_slot": 4,
+  "my_final_rank": 5,
+  "winner_slot_reported": 11,
+  "second_slot_reported": 5,
+  "third_slot": 12,
+  "third_points": 1888.62,
+  "scores": [
+    {
+      "slot": 4,
+      "username": "bfox_14",
+      "rank_reported": 5,
+      "rank_by_consistent_evidence": 5,
+      "total": 1847.36,
+      "weekly_points": [
+        123,
+        125,
+        124,
+        169,
+        135,
+        130,
+        126,
+        123,
+        169,
+        140,
+        128,
+        126,
+        100,
+        123
+      ],
+      "weekly_ranks": [
+        9,
+        7,
+        8,
+        4,
+        7,
+        5,
+        8,
+        7,
+        1,
+        5,
+        4,
+        6,
+        10,
+        8
+      ]
+    },
+    {
+      "slot": 11,
+      "username": "jamisonm17",
+      "rank_in_weekly_heading": 2,
+      "rank_by_consistent_evidence": 1,
+      "total": 2094.5,
+      "weekly_points": [
+        170,
+        141,
+        142,
+        206,
+        122,
+        106,
+        133,
+        189,
+        160,
+        108,
+        118,
+        167,
+        169,
+        145
+      ],
+      "weekly_ranks": [
+        2,
+        4,
+        5,
+        1,
+        8,
+        9,
+        6,
+        1,
+        2,
+        12,
+        5,
+        2,
+        1,
+        4
+      ]
+    },
+    {
+      "slot": 5,
+      "username": "moonpig",
+      "rank_in_weekly_heading": 1,
+      "rank_by_consistent_evidence": 2,
+      "total": 2084.22,
+      "weekly_points": [
+        165,
+        133,
+        165,
+        170,
+        156,
+        128,
+        175,
+        154,
+        138,
+        161,
+        107,
+        189,
+        84,
+        163
+      ],
+      "weekly_ranks": [
+        3,
+        6,
+        3,
+        3,
+        5,
+        6,
+        1,
+        4,
+        3,
+        2,
+        9,
+        1,
+        12,
+        1
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "injury",
+      "subject": "Puka Nacua",
+      "text": "Puka got injured"
+    },
+    {
+      "category": "early RB",
+      "subject": "Omarion Hampton",
+      "text": "Hampton was a bust"
+    },
+    {
+      "category": "injury",
+      "subject": "Ricky Pearsall",
+      "text": "Pearsall out for season before start of season"
+    },
+    {
+      "category": "early TE",
+      "subject": "Colston Loveland",
+      "text": "Loveland Bust"
+    },
+    {
+      "category": "rookie injury",
+      "subject": "Jadarian Price",
+      "text": "Price rookie too injured"
+    },
+    {
+      "category": "late RB",
+      "subject": "Emmett Johnson",
+      "text": "Johnson good pick"
+    },
+    {
+      "category": "availability",
+      "subject": "Chase Claypool",
+      "text": "Claypool never played because he wasn't on a roster"
+    },
+    {
+      "category": "QB room",
+      "subject": "Slot 4",
+      "text": "Qb room good"
+    },
+    {
+      "category": "late RB",
+      "subject": "Ollie Gordon II",
+      "text": "Ollie Gordon good pick"
+    },
+    {
+      "category": "core/QB",
+      "subject": "Slot 5",
+      "text": "Pick 5 solid without good QBs, 1 injured, 2 decent for their draft spot. Top end core for first 4 picks. 7-10 also great core picks"
+    },
+    {
+      "category": "WR core/RB injuries",
+      "subject": "Slot 11",
+      "text": "Pick 11 was best core for WRs by a mile. Solid Qbs and doable TEs made up for poor RBs and RB injuries"
+    }
+  ],
+  "additional_list_raw": "PUKA, HAMPTON, OLVAVE, LOVELAND, PRICE, HARVEY, PRESCOTT, STAFFORD, GOLDEN",
+  "quality_notes": [
+    "Winner/second slots stated explicitly as 11/5, but weekly result heading labels Jamison second and Moonpig first. Board usernames and supplied totals agree with slot 11 first, slot 5 second. Both labels retained; provisional rank assignment used.",
+    "Rookie indicator is the team-logo proxy on the draft board. Opponent names use visible board labels where full name is truncated; canonical matching pending.",
+    "Third place provisionally assigned to slot 12 (Shadspotli...) with 1888.62 points; user is unsure of identity.",
+    "Each listed weekly points value is rounded down; ranks are weekly league ranks in NFL week order. Exact totals were collected at the end, so weekly snapshots may differ from final totals, especially week 14."
+  ],
+  "my_adp": [
+    4.1,
+    20.8,
+    29.9,
+    40.8,
+    61.6,
+    77.3,
+    73.5,
+    86.4,
+    114.5,
+    106.3,
+    126.0,
+    146.4,
+    166.8,
+    181.3,
+    181.8,
+    196.2,
+    216.6,
+    215.3,
+    221.2,
+    null
+  ],
+  "users": [
+    "jedsteiner",
+    "LoganGrew...",
+    "Mr.Shampoo1",
+    "bfox_14",
+    "moonpig",
+    "tykibus",
+    "Binmoob",
+    "BUSSIN777",
+    "DAN20122",
+    "nvachani",
+    "jamisonm17",
+    "Shadspotli..."
+  ],
+  "reported_roster_counts": [
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      2,
+      7,
+      9,
+      2
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      4,
+      5,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      4,
+      6,
+      7,
+      3
+    ],
+    [
+      2,
+      8,
+      7,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ]
+  ],
+  "third_slot_status": "estimated by user; not independently confirmed",
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score"
+}

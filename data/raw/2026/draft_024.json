@@ -1,0 +1,312 @@
+{
+  "season": 2026,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "contest": "NFL Best Ball $400K Chain-Mover [10 Entry Max, $100K to 1st] (Tournament)",
+  "entry_fee": null,
+  "draft_id": 24,
+  "draft_date": "2026-07-17",
+  "my_slot": 6,
+  "my_final_rank": 3,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 5,
+  "second_slot_reported": 1,
+  "third_slot": 6,
+  "third_slot_status": "reported",
+  "third_points": 2080.78,
+  "scores": [
+    {
+      "slot": 6,
+      "username": "bfox_14",
+      "rank_reported": 3,
+      "total": 2080.78,
+      "weekly_points": [
+        146,
+        129,
+        169,
+        141,
+        157,
+        171,
+        157,
+        160,
+        175,
+        154,
+        93,
+        152,
+        128,
+        141
+      ],
+      "weekly_ranks": [
+        7,
+        7,
+        1,
+        6,
+        5,
+        1,
+        3,
+        2,
+        2,
+        4,
+        10,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "slot": 5,
+      "username": "sdbolts7",
+      "rank_reported": 1,
+      "total": 2233.64,
+      "weekly_points": [
+        171,
+        141,
+        152,
+        168,
+        170,
+        156,
+        126,
+        143,
+        165,
+        189,
+        168,
+        171,
+        146,
+        160
+      ],
+      "weekly_ranks": [
+        2,
+        6,
+        4,
+        3,
+        3,
+        2,
+        6,
+        3,
+        2,
+        1,
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "slot": 1,
+      "username": "tomcatjone...",
+      "rank_reported": 2,
+      "total": 2089.78,
+      "weekly_points": [
+        156,
+        165,
+        163,
+        155,
+        209,
+        118,
+        171,
+        137,
+        121,
+        166,
+        149,
+        148,
+        107,
+        117
+      ],
+      "weekly_ranks": [
+        5,
+        2,
+        3,
+        5,
+        1,
+        5,
+        1,
+        6,
+        5,
+        2,
+        3,
+        5,
+        10,
+        7
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "early RB impact",
+      "subject": "Jahmyr Gibbs / slot 1",
+      "text": "Gibbs carrying the team in front of me"
+    },
+    {
+      "category": "WR evaluation",
+      "subject": "Brian Thomas Jr.",
+      "text": "Brian Thomas will suck until he changes team"
+    },
+    {
+      "category": "stack evaluation",
+      "subject": "Chris Olave / Tyler Shough",
+      "text": "Olave and Shough only stack and not a powerful stack"
+    },
+    {
+      "category": "WR draft miss",
+      "subject": "Jauan Jennings",
+      "text": "Jennings wasted pick"
+    },
+    {
+      "category": "core / availability",
+      "subject": "Slot 1 / Malik Nabers",
+      "text": "Pick 1 had best possible way for things to fall with nabers injury concerns."
+    },
+    {
+      "category": "early TE opportunity cost",
+      "subject": "Brock Bowers / George Pickens / Jauan Jennings",
+      "text": "Bowers way too high of a pick for a TE. Get Pickens and then a TE instead of Jennings would have done so much more"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Contest differs from preceding drafts: Chain-Mover, $400K prize pool, 10 entry max, $100K to first. Entry fee not shown; leave missing. Olave/Shough only stack is the user\u2019s qualitative description; board also contains Caleb Williams/Kalif Raymond as a same-team QB/WR pair. Counterfactual player substitutions and production statements are not verified."
+  ],
+  "my_adp": [
+    6.1,
+    20.1,
+    28.8,
+    41.4,
+    60.4,
+    64.7,
+    76.2,
+    70.8,
+    103.2,
+    115.6,
+    117.7,
+    128.4,
+    153.5,
+    152.7,
+    163.8,
+    177.0,
+    188.8,
+    227.3,
+    215.7,
+    228.2
+  ],
+  "users": [
+    "tomcatjone...",
+    "50Cal919",
+    "JornViggo",
+    "Znice1073",
+    "sdbolts7",
+    "bfox_14",
+    "whentheLE...",
+    "jockimc",
+    "Eirikson1981",
+    "supremelink",
+    "3kindir",
+    "matforte88"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      5,
+      8,
+      4
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ]
+  ]
+}

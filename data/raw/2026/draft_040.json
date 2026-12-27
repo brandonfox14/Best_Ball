@@ -1,0 +1,340 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 40,
+  "draft_date": "2026-09-02",
+  "my_slot": 3,
+  "my_final_rank": 11,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 1,
+  "second_slot_reported": 4,
+  "third_slot": 2,
+  "third_slot_status": "reported",
+  "third_points": 1979.38,
+  "scores": [
+    {
+      "slot": 3,
+      "username": "bfox_14",
+      "rank_reported": 11,
+      "total": 1591.08,
+      "weekly_points": [
+        128,
+        130,
+        122,
+        149,
+        156,
+        128,
+        65,
+        111,
+        144,
+        124,
+        102,
+        62,
+        68,
+        97
+      ],
+      "weekly_ranks": [
+        9,
+        8,
+        9,
+        5,
+        3,
+        4,
+        12,
+        9,
+        2,
+        9,
+        8,
+        12,
+        12,
+        11
+      ]
+    },
+    {
+      "slot": 1,
+      "username": "Zephyr",
+      "rank_reported": 1,
+      "total": 2280.5,
+      "weekly_points": [
+        142,
+        117,
+        190,
+        151,
+        225,
+        130,
+        158,
+        159,
+        114,
+        253,
+        178,
+        177,
+        115,
+        165
+      ],
+      "weekly_ranks": [
+        6,
+        11,
+        1,
+        4,
+        1,
+        3,
+        3,
+        3,
+        10,
+        1,
+        1,
+        2,
+        8,
+        1
+      ]
+    },
+    {
+      "slot": 4,
+      "username": "jmac",
+      "rank_reported": 2,
+      "total": 2057.68,
+      "weekly_points": [
+        180,
+        171,
+        172,
+        134,
+        152,
+        168,
+        155,
+        184,
+        104,
+        132,
+        94,
+        124,
+        116,
+        165
+      ],
+      "weekly_ranks": [
+        2,
+        1,
+        2,
+        8,
+        4,
+        1,
+        4,
+        1,
+        11,
+        4,
+        10,
+        9,
+        7,
+        2
+      ]
+    },
+    {
+      "slot": 2,
+      "username": "leelee",
+      "rank_reported": 3,
+      "total": 1979.38,
+      "weekly_points": [
+        164,
+        171,
+        161,
+        169,
+        117,
+        131,
+        130,
+        126,
+        136,
+        132,
+        149,
+        161,
+        90,
+        136
+      ],
+      "weekly_ranks": [
+        4,
+        2,
+        3,
+        3,
+        8,
+        2,
+        5,
+        7,
+        5,
+        5,
+        2,
+        3,
+        11,
+        5
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "availability / draft cost",
+      "subject": "Puka Nacua / Jonathon Brooks / Breece Hall / draft reaches",
+      "text": "Injuries suck. Round 1 out. 2nd rb taken out for most of the season. Rb 1 taken out for multiple weeks. Reached a lot"
+    },
+    {
+      "category": "weekly scoring peak",
+      "subject": "Slot 1 / Zephyr / Week 10",
+      "text": "Pick 1 253 point week is one of the highest I have seen. 2 40+ points, 3 30-39, all double digit in starting lineup"
+    },
+    {
+      "category": "early RB impact",
+      "subject": "Jahmyr Gibbs",
+      "text": "Gibbs won"
+    },
+    {
+      "category": "draft room comparison",
+      "subject": "Slots 1, 2, 4 surrounding slot 3",
+      "text": "Surrounded by the best players in draft and did not step it up"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Winner slot 1, runner-up slot 4, third slot 2 align with board accounts Zephyr, jmac52 and leelee620. Some affiliations changed from earlier draft boards and are retained as shown. User-reported individual Week 10 scoring remains qualitative (no player-specific totals provided)."
+  ],
+  "my_adp": [
+    4.4,
+    25.0,
+    27.5,
+    41.0,
+    55.9,
+    77.8,
+    72.0,
+    97.8,
+    104.0,
+    105.8,
+    130.0,
+    125.4,
+    151.1,
+    161.9,
+    167.0,
+    189.3,
+    211.4,
+    226.9,
+    215.0,
+    221.7
+  ],
+  "users": [
+    "Zephyr",
+    "leelee620",
+    "bfox_14",
+    "jmac52",
+    "Hitlag",
+    "footballmo...",
+    "djandre3",
+    "tj34bearsfan",
+    "djens15",
+    "TeddyonFetti",
+    "johnnyjjone...",
+    "Shockmain"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      5,
+      8,
+      4
+    ],
+    [
+      3,
+      6,
+      7,
+      4
+    ],
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ]
+  ]
+}

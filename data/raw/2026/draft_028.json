@@ -1,0 +1,262 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 28,
+  "draft_date": "2026-07-21",
+  "my_slot": 1,
+  "my_final_rank": 1,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 1,
+  "second_slot_reported": 8,
+  "third_slot": 9,
+  "third_slot_status": "reported",
+  "third_points": 1964.92,
+  "scores": [
+    {
+      "slot": 1,
+      "username": "bfox_14",
+      "rank_reported": 1,
+      "total": 2141.56,
+      "weekly_points": [
+        178,
+        183,
+        176,
+        114,
+        176,
+        112,
+        144,
+        148,
+        134,
+        151,
+        129,
+        229,
+        136,
+        124
+      ],
+      "weekly_ranks": [
+        1,
+        1,
+        2,
+        10,
+        2,
+        9,
+        3,
+        4,
+        3,
+        3,
+        5,
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "slot": 8,
+      "username": "numbersdo...",
+      "rank_reported": 2,
+      "total": 2050.92,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 9,
+      "username": "jamiesimps...",
+      "rank_reported": 3,
+      "total": 1964.92,
+      "weekly_points": [],
+      "weekly_ranks": []
+    }
+  ],
+  "notes": [
+    {
+      "category": "early RB impact",
+      "subject": "Jahmyr Gibbs",
+      "text": "Gibbs carried me"
+    },
+    {
+      "category": "WR evaluation",
+      "subject": "DeVonta Smith",
+      "text": "Devonta was a WR1 with a little much hype but solid"
+    },
+    {
+      "category": "RB value",
+      "subject": "Chuba Hubbard",
+      "text": "Chuba had a great season"
+    },
+    {
+      "category": "availability",
+      "subject": "Davante Adams",
+      "text": "Adams on IR week 7 and beyond"
+    },
+    {
+      "category": "TE miss",
+      "subject": "Oronde Gadsden II",
+      "text": "Gadsden was a bad pick that I was high on"
+    },
+    {
+      "category": "late WR value",
+      "subject": "Denzel Boston",
+      "text": "Boston great later pick"
+    },
+    {
+      "category": "availability / performance",
+      "subject": "Watson (likely Christian, not explicitly identified)",
+      "text": "Watson helped get a fair amount of points before going on IR"
+    },
+    {
+      "category": "core success",
+      "subject": "Jahmyr Gibbs / Trey McBride / Watson (likely Christian)",
+      "text": "Gibbs McBride and Watson made most of starting lineups"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Drafts 26 and 27 have not been provided. No weekly scores/ranks given for second or third place, totals preserved. Watson surname appears twice on this roster (Christian and Deshaun); notes likely refer to Christian Watson but preserve wording and ambiguity. All availability and player-scoring claims are user observations."
+  ],
+  "my_adp": [
+    1.2,
+    25.0,
+    28.2,
+    48.7,
+    54.6,
+    69.3,
+    80.7,
+    98.9,
+    90.6,
+    110.4,
+    126.5,
+    138.1,
+    147.3,
+    165.7,
+    173.7,
+    174.2,
+    188.8,
+    203.9,
+    227.3,
+    218.2
+  ],
+  "users": [
+    "bfox_14",
+    "pepon2633",
+    "daltonreece",
+    "BudW5",
+    "davldzucker",
+    "JBlack100",
+    "GrabEmBy...",
+    "numbersdo...",
+    "jamiesimps...",
+    "Skillbert",
+    "waynewag...",
+    "BigMarley3"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      7,
+      4
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      7,
+      4
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      5,
+      10,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ]
+  ]
+}

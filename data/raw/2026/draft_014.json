@@ -1,0 +1,340 @@
+{
+  "season": 2026,
+  "draft_id": 14,
+  "draft_date": "2026-07-06",
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "my_slot": 12,
+  "my_final_rank": 6,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 7,
+  "second_slot_reported": 11,
+  "third_slot": 1,
+  "third_slot_status": "reported",
+  "third_points": 1923.34,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores": [
+    {
+      "slot": 12,
+      "username": "bfox_14",
+      "rank_reported": 6,
+      "total": 1846.22,
+      "weekly_points": [
+        163,
+        125,
+        131,
+        110,
+        165,
+        110,
+        146,
+        139,
+        149,
+        87,
+        116,
+        132,
+        125,
+        141
+      ],
+      "weekly_ranks": [
+        4,
+        7,
+        7,
+        10,
+        1,
+        9,
+        3,
+        5,
+        3,
+        11,
+        5,
+        8,
+        4,
+        5
+      ]
+    },
+    {
+      "slot": 7,
+      "username": "yourmother",
+      "rank_in_weekly_heading": 1,
+      "total": 2110.06,
+      "weekly_points": [
+        174,
+        157,
+        153,
+        170,
+        159,
+        120,
+        141,
+        130,
+        147,
+        130,
+        145,
+        198,
+        106,
+        173
+      ],
+      "weekly_ranks": [
+        3,
+        1,
+        2,
+        4,
+        5,
+        6,
+        5,
+        8,
+        4,
+        7,
+        2,
+        2,
+        9,
+        2
+      ]
+    },
+    {
+      "slot": 11,
+      "username": "Dave",
+      "rank_in_weekly_heading": 2,
+      "total": 1955.7,
+      "weekly_points": [
+        153,
+        154,
+        145,
+        176,
+        88,
+        151,
+        142,
+        150,
+        159,
+        164,
+        145,
+        116,
+        123,
+        84
+      ],
+      "weekly_ranks": [
+        6,
+        2,
+        4,
+        2,
+        12,
+        2,
+        4,
+        3,
+        1,
+        4,
+        1,
+        9,
+        5,
+        11
+      ]
+    },
+    {
+      "slot": 1,
+      "username": "Red_Tape",
+      "rank_in_weekly_heading": 3,
+      "total": 1923.34,
+      "weekly_points": [
+        107,
+        140,
+        151,
+        145,
+        162,
+        117,
+        172,
+        197,
+        144,
+        105,
+        130,
+        133,
+        101,
+        114
+      ],
+      "weekly_ranks": [
+        11,
+        5,
+        3,
+        7,
+        3,
+        7,
+        1,
+        1,
+        5,
+        10,
+        4,
+        7,
+        10,
+        10
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "availability / cuts",
+      "subject": "Lamar Jackson / Daniel Jones / Jayden Reed / Jauan Jennings",
+      "text": "Jackson injured, Jones cut, Reed injured, Jennings cut"
+    },
+    {
+      "category": "player ceiling",
+      "subject": "My roster",
+      "text": "Just did not hit any home runs"
+    },
+    {
+      "category": "early RB impact",
+      "subject": "Jahmyr Gibbs / slot 2",
+      "text": "No Gibbs in playoff contention"
+    },
+    {
+      "category": "room scoring context",
+      "subject": "Draft 14",
+      "text": "All around ugly, not sure how it turned out so bad for everyone"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Dave's full username truncated on draft board; use supplied name. Injuries, player roster cuts, weekly production and absence from contention are user observations; Gibbs is outside reported top three, exact rank unknown."
+  ],
+  "my_adp": [
+    13.3,
+    12.0,
+    31.4,
+    39.1,
+    60.3,
+    52.3,
+    93.5,
+    82.5,
+    115.9,
+    113.2,
+    138.2,
+    126.7,
+    153.3,
+    143.8,
+    171.1,
+    186.3,
+    188.5,
+    193.5,
+    225.6,
+    216.1
+  ],
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "users": [
+    "Red_Tape",
+    "reed.burns14",
+    "Kcostanzo44",
+    "Jgam3386",
+    "themead",
+    "MerE",
+    "yourmother",
+    "zuker44",
+    "mcastellow",
+    "mojo1-34",
+    "Dave",
+    "bfox_14"
+  ],
+  "reported_roster_counts": [
+    [
+      2,
+      6,
+      10,
+      2
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      5,
+      10,
+      2
+    ],
+    [
+      3,
+      5,
+      8,
+      4
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ],
+    [
+      4,
+      6,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ]
+  ]
+}

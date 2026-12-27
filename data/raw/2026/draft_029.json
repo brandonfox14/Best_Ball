@@ -1,0 +1,302 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 29,
+  "draft_date": "2026-07-23",
+  "my_slot": 11,
+  "my_final_rank": 2,
+  "my_rank_status": "conditional\u2014pending adjustment",
+  "winner_slot_reported": 9,
+  "second_slot_reported": 11,
+  "second_slot_source_text": 2,
+  "second_slot_status": "conditional\u2014conflicting supplied slot 2; personal roster slot 11",
+  "third_slot": 12,
+  "third_slot_status": "conditional",
+  "third_points": 2013.78,
+  "pending_second_third": true,
+  "cutoff_lower_bound": 2017.68,
+  "scores": [
+    {
+      "slot": 11,
+      "username": "bfox_14",
+      "rank_reported": 2,
+      "total": 2017.68,
+      "total_status": "pending adjustment",
+      "pending_adjustment": {
+        "nfl_week": 14,
+        "expression": "2017.68 + Strange + max(C. Rodriguez Jr. - 1.8, 0)",
+        "week_points_expression": "143 + Strange + max(C. Rodriguez Jr. - 1.8, 0)"
+      },
+      "weekly_points": [
+        176,
+        129,
+        135,
+        186,
+        119,
+        120,
+        122,
+        125,
+        179,
+        121,
+        137,
+        168,
+        151,
+        143
+      ],
+      "weekly_ranks": [
+        2,
+        6,
+        6,
+        1,
+        9,
+        7,
+        9,
+        8,
+        1,
+        9,
+        3,
+        2,
+        2,
+        5
+      ]
+    },
+    {
+      "slot": 9,
+      "username": "BlueDevils09",
+      "rank_reported": 1,
+      "total": 2040.02,
+      "weekly_points": [
+        182,
+        170,
+        118,
+        118,
+        119,
+        148,
+        103,
+        158,
+        169,
+        150,
+        135
+      ],
+      "weekly_ranks": [
+        1,
+        2,
+        8,
+        10,
+        10,
+        3,
+        9,
+        3,
+        2,
+        4,
+        5
+      ],
+      "weekly_alignment_status": "11 entries assumed weeks 1\u201311; weeks 12\u201314 missing; alignment provisional"
+    },
+    {
+      "slot": 12,
+      "username": "rhinola",
+      "rank_reported": 3,
+      "total": 2013.78,
+      "total_status": "pending adjustment",
+      "pending_adjustment": {
+        "nfl_week": 14,
+        "expression": "2013.78 + max(Dowdle - 16.5, 0)"
+      },
+      "weekly_points": [],
+      "weekly_ranks": []
+    }
+  ],
+  "notes": [
+    {
+      "category": "QB draft miss / counterfactual",
+      "subject": "Tua Tagovailoa / Shedeur Sanders / Deshaun Watson",
+      "text": "Tua never played, sanders or Watson would have been better for that pick, would have made me move into 1st, sanders would have been better for the playoffs."
+    },
+    {
+      "category": "early RB impact",
+      "subject": "Jahmyr Gibbs / slot 1",
+      "text": "Leefer6584 was in third with pick 1. Gibbs carried him"
+    },
+    {
+      "category": "weekly performance",
+      "subject": "Slot 11",
+      "text": "Worst week was 9th at 121 points. 2 weeks being first, 3 weeks being second."
+    },
+    {
+      "category": "stack value",
+      "subject": "Justin Herbert / Ladd McConkey",
+      "text": "Herbert not the best pick but the stack with mcconkey made a couple of weeks worth it."
+    },
+    {
+      "category": "WR draft miss",
+      "subject": "Cyrus Allen",
+      "text": "Cyrus allen was a wasted pick"
+    },
+    {
+      "category": "TE value",
+      "subject": "Darnell Washington",
+      "text": "Washington huge for touchdowns"
+    },
+    {
+      "category": "conditional advancement",
+      "subject": "Slots 11 and 12 / Brenton Strange / Chris Rodriguez Jr. / Rico Dowdle",
+      "text": "Moves on if Strange + (C Rod - 1.8 (if C Rod scores more than 1.8)) >  Dowdle (if dowdle scores 16.5 or more) - 16.5"
+    },
+    {
+      "category": "late comeback",
+      "subject": "Slot 12",
+      "text": "Pick 12 made a last week run, but fell just short"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "User listed second mover Pick 2 but personal roster screenshot is slot 11; provisional second assigned to personal slot 11, consistent with reported place and conditional score formula (Strange and Rodriguez are on slot 11; Dowdle is on slot 12). Raw supplied second-slot text 2 retained. User-reported winner slot 9 retained. Both slot 11 and slot 12 totals are unadjusted snapshots and advancement unresolved. Slot 11 leads slot 12 by 3.90 at snapshot. User condition compares adjustments without the existing lead; preserve verbatim. The lower-bound cutoff assumes nonnegative adjustments as described. Slot 1 described as third at some time, not assigned a final rank. Winner has 11 weekly entries assumed sequential weeks 1\u201311; no invented weeks 12\u201314. User note says lowest/worst week 121 at rank 9; scores also show 119 at rank 9 (week 5) and 122 (week 7); preserve both. Two RBs share J. Taylor initial/surname; JAX rookie disambiguated from Jonathan Taylor (IND) without inventing a full name. Injury/production and roster-counterfactual notes are user observations."
+  ],
+  "my_adp": [
+    10.4,
+    16.8,
+    34.5,
+    36.1,
+    54.4,
+    62.2,
+    83.0,
+    71.3,
+    96.6,
+    115.7,
+    128.0,
+    138.2,
+    147.6,
+    149.1,
+    172.8,
+    177.1,
+    226.7,
+    193.2,
+    227.4,
+    227.0
+  ],
+  "users": [
+    "leefer6584",
+    "posey_um",
+    "TW61",
+    "bhs15l",
+    "krutches93",
+    "timwats25",
+    "Matt3392",
+    "39681",
+    "BlueDevils09",
+    "FantasyProfit",
+    "bfox_14",
+    "rhinola"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      5,
+      8,
+      4
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      8,
+      7,
+      2
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      2,
+      8,
+      7,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      4,
+      3,
+      10,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ]
+  ]
+}

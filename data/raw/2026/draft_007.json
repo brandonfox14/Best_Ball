@@ -1,0 +1,28 @@
+{
+  "season":2026,"draft_id":7,"draft_date":"2026-06-07",
+  "contest":"NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)","entry_fee":25,
+  "my_slot":7,"my_final_rank":4,"my_rank_status":"reported",
+  "winner_slot_reported":5,"second_slot_reported":6,"third_slot":11,"third_slot_status":"reported","third_points":1938.58,
+  "weekly_precision":"rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores":[
+    {"slot":7,"username":"bfox_14","rank_reported":4,"total":1932.06,"weekly_points":[177,157,122,111,134,123,145,155,115,125,128,191,107,135],"weekly_ranks":[1,4,8,10,7,4,4,3,8,7,4,1,7,6]},
+    {"slot":5,"username":"dpoutz","rank_in_weekly_heading":1,"total":2114.14,"weekly_points":[159,173,124,164,183,125,207,126,144,109,113,188,128,165],"weekly_ranks":[4,2,7,3,1,3,1,7,2,9,8,2,4,2]},
+    {"slot":6,"username":"cfurcht","rank_in_weekly_heading":2,"total":1982.38,"weekly_points":[161,144,151,129,151,165,164,102,125,200,111,132,102,139],"weekly_ranks":[3,5,4,9,5,1,2,11,6,1,9,6,8,5]},
+    {"slot":11,"username":"zesty181818","rank_in_weekly_heading":3,"total":1938.58,"weekly_points":[127,133,121,162,100,121,156,150,137,162,148,163,167,87],"weekly_ranks":[11,7,8,4,11,4,3,4,4,3,3,3,1,11]}
+  ],
+  "notes":[
+    {"category":"elite RB","subject":"Jahmyr Gibbs","text":"NO GIBBS WINNING?!?!?!?"},
+    {"category":"balanced construction/late value","subject":"Slot 5 / dpoutz","text":"Pick 5 made well rounded work. Definitely has good later on draft picks."},
+    {"category":"early core/depth","subject":"Slot 11 / zesty181818","text":"Pick 11 has amazing core. Missed on some picks but depth of core really worked."},
+    {"category":"QB injuries/early core","subject":"Slot 6 / cfurcht","text":"Pick 6 downfall is QBs. Hurts injured and Purdy missed a couple of weeks. First 5 drove him to a top 3."},
+    {"category":"early RB","subject":"Omarion Hampton","text":"Hampton was a bust which is my downfall"},
+    {"category":"early picks/counterfactual","subject":"My roster","text":"Needed a solid first or second rounder and would have won it"}
+  ],
+  "additional_list_raw":"WILLIAMS, TAYLOR, HAMPTON, WILSON, WATSON, LEMON, KITTLE, JACOBS, MAHOMES",
+  "quality_notes":["Draft 7 board screenshot is unfinished: slot 2 on the clock at overall pick 239; slot 1 at pick 240 also blank. Both missing picks are explicitly left unknown. Other 10 rosters are complete.","Weekly scores are floor-rounded snapshots; exact final totals remain authoritative. Rookie logos reflect screenshot proxy."],
+  "my_adp":[7.7,17.5,44.4,39.1,55.5,68.8,80.2,93.0,105.2,111.1,132.1,136.7,141.2,146.0,167.4,198.7,201.8,209.1,224.6,228.8],
+  "team_byes":{"ARI":14,"ATL":11,"BAL":13,"BUF":7,"CAR":5,"CHI":10,"CIN":6,"CLE":11,"DAL":14,"DEN":10,"DET":6,"GB":11,"HOU":8,"IND":13,"JAX":7,"KC":5,"LAC":7,"LAR":11,"LV":13,"MIA":6,"MIN":6,"NE":11,"NO":8,"NYG":8,"NYJ":13,"PHI":10,"PIT":9,"SEA":11,"SF":8,"TB":10,"TEN":9,"WAS":7},
+  "missing_picks":[239,240],
+  "users":["jcohen75","jgpackerfan1","bobsaget_51","PtrZee","dpoutz","cfurcht","bfox_14","cadenelwel...","WisdomToo...","Johnnyp135","zesty181818","kevinabbot..."],
+  "reported_roster_counts":[[3,5,9,2],[3,5,8,3],[3,6,7,4],[3,6,9,2],[3,7,8,2],[2,6,9,3],[3,6,8,3],[3,6,8,3],[2,6,9,3],[3,7,7,3],[3,6,8,3],[3,4,10,3]]
+}

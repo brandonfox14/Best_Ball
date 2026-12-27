@@ -1,0 +1,323 @@
+{
+  "season": 2026,
+  "draft_id": 9,
+  "draft_date": "2026-06-07",
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "my_slot": 10,
+  "my_final_rank": 3,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 1,
+  "second_slot_reported": 9,
+  "third_slot": 10,
+  "third_slot_status": "reported",
+  "third_points": 1989.38,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores": [
+    {
+      "slot": 10,
+      "username": "bfox_14",
+      "rank_reported": 3,
+      "total": 1989.38,
+      "weekly_points": [
+        135,
+        158,
+        136,
+        180,
+        141,
+        133,
+        131,
+        147,
+        197,
+        94,
+        102,
+        171,
+        140,
+        119
+      ],
+      "weekly_ranks": [
+        8,
+        3,
+        6,
+        2,
+        6,
+        2,
+        6,
+        3,
+        1,
+        12,
+        10,
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "slot": 1,
+      "username": "DrCunningham",
+      "rank_in_weekly_heading": 1,
+      "total": 2088.22,
+      "weekly_points": [
+        138,
+        163,
+        190,
+        126,
+        182,
+        123,
+        136,
+        114,
+        91,
+        216,
+        179,
+        189,
+        115,
+        122
+      ],
+      "weekly_ranks": [
+        6,
+        1,
+        1,
+        10,
+        1,
+        5,
+        4,
+        11,
+        10,
+        1,
+        1,
+        1,
+        5,
+        5
+      ]
+    },
+    {
+      "slot": 9,
+      "username": "CEntableau",
+      "rank_in_weekly_heading": 2,
+      "total": 2054.48,
+      "weekly_points": [
+        128,
+        132,
+        170,
+        159,
+        160,
+        109,
+        156,
+        164,
+        85,
+        174,
+        143,
+        137,
+        136,
+        194
+      ],
+      "weekly_ranks": [
+        10,
+        6,
+        2,
+        3,
+        2,
+        8,
+        1,
+        2,
+        11,
+        2,
+        2,
+        6,
+        4,
+        1
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "early RB impact",
+      "subject": "Jahmyr Gibbs / slot 1",
+      "text": "Gibbs Carried pick 1"
+    },
+    {
+      "category": "QB value",
+      "subject": "Justin Herbert / Cam Ward / Bryce Young",
+      "text": "My 2 and 3 qbs are doing doing better than the higher pick 1st qb drafted for me"
+    },
+    {
+      "category": "RB value",
+      "subject": "Kyle Monangai",
+      "text": "Monangai is again a bad early on choice"
+    },
+    {
+      "category": "WR value",
+      "subject": "Matthew Golden",
+      "text": "Golden is huge"
+    },
+    {
+      "category": "late-round depth",
+      "subject": "My roster",
+      "text": "Limited late round depth."
+    },
+    {
+      "category": "late QB/TE hypothesis",
+      "subject": "Roster construction",
+      "text": "Honestly QB and TE to close draft might be better"
+    },
+    {
+      "category": "early TE opportunity cost",
+      "subject": "Brock Bowers",
+      "text": "Bowers TE round 2 is the difference in 2nd and 3rd. Or at least made it more difficult."
+    },
+    {
+      "category": "bye-week concentration",
+      "subject": "Weeks 10 and 11",
+      "text": "Week 10 had 6 WR/RB with a bye. 2 players sub 2 points killer. Followed up with week 11 another bye week killer with 3 players sub 4."
+    }
+  ],
+  "additional_list_raw": "HERBERT, JUDKINS, IRVING, LAMB, SMITH, EGBUKA, BOWERS, HARVEY, MONANGAI, GOLDEN",
+  "quality_notes": [
+    "My roster finished third; weekly results entered once. Relative QB production, individual low scores, and Bowers alternative are user observations pending player-week scoring data.",
+    "All three top teams have exact totals and 14 weekly results. Weekly scores are floor-rounded snapshots; exact totals remain authoritative."
+  ],
+  "my_adp": [
+    10.9,
+    19.3,
+    28.2,
+    32.3,
+    53.5,
+    58.7,
+    79.6,
+    82.5,
+    96.1,
+    114.5,
+    127.8,
+    136.6,
+    140.4,
+    148.9,
+    179.3,
+    176.1,
+    204.4,
+    208.4,
+    223.8,
+    222.1
+  ],
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "users": [
+    "DrCunningham",
+    "TheodoreSt...",
+    "Anreco23",
+    "dean78904",
+    "mdhines2",
+    "visserlc",
+    "TKWinsome",
+    "tkoceg",
+    "CEntableau",
+    "bfox_14",
+    "glueeaterr",
+    "dearmand"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      6,
+      9,
+      2
+    ],
+    [
+      3,
+      4,
+      10,
+      3
+    ],
+    [
+      2,
+      5,
+      10,
+      3
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      8,
+      6,
+      3
+    ],
+    [
+      3,
+      6,
+      7,
+      4
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      5,
+      9,
+      4
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ]
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "season": 2026,
+  "draft_id": 12,
+  "draft_date": "2026-07-04",
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "my_slot": 11,
+  "my_final_rank": 7,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 5,
+  "second_slot_reported": 6,
+  "third_slot": 3,
+  "third_slot_status": "reported",
+  "third_points": 1973.04,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores": [
+    {
+      "slot": 11,
+      "username": "bfox_14",
+      "rank_reported": 7,
+      "total": 1915.44,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 5,
+      "username": "Wmgriebel",
+      "rank_in_weekly_heading": 1,
+      "total": 1993.32,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 6,
+      "username": "johndr231",
+      "rank_in_weekly_heading": 2,
+      "total": 1979.62,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 3,
+      "username": "BigRedMac...",
+      "rank_in_weekly_heading": 3,
+      "total": 1973.04,
+      "weekly_points": [],
+      "weekly_ranks": []
+    }
+  ],
+  "notes": [
+    {
+      "category": "early RB impact / value",
+      "subject": "Jahmyr Gibbs / slot 1 (not top three; lineup reference unspecified)",
+      "text": "Gibbs carried lineup. But did have some good value picks."
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "All four regular-season totals supplied, but no weekly scores or weekly ranks; leave missing, not zero. Winner total written 1993;32, interpreted as 1993.32.",
+    "Gibbs was drafted at slot 1, outside the reported top three. The note does not imply advancement or confirm that slot's exact finish."
+  ],
+  "my_adp": [
+    10.4,
+    16.6,
+    34.8,
+    38.1,
+    54.8,
+    66.6,
+    81.1,
+    82.0,
+    93.3,
+    113.1,
+    137.8,
+    132.9,
+    160.2,
+    149.7,
+    178.0,
+    175.9,
+    223.9,
+    205.0,
+    223.3,
+    226.9
+  ],
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "users": [
+    "woogs203",
+    "boscomake...",
+    "BigRedMac...",
+    "Luke1010",
+    "Wmgriebel",
+    "johndr231",
+    "LakerSeth50",
+    "Dlux2k",
+    "Trav0716",
+    "stonecoldw...",
+    "bfox_14",
+    "JudyBooty..."
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      2,
+      6,
+      10,
+      2
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      8,
+      4
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      2,
+      5,
+      10,
+      3
+    ],
+    [
+      4,
+      6,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ]
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 31,
+  "draft_date": "2026-07-25",
+  "my_slot": 9,
+  "my_final_rank": 9,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 2,
+  "second_slot_reported": 1,
+  "third_slot": 6,
+  "third_slot_status": "reported",
+  "third_points": 1963,
+  "scores": [
+    {
+      "slot": 9,
+      "username": "bfox_14",
+      "rank_reported": 9,
+      "total": 1696.76,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 2,
+      "username": "kamiro",
+      "rank_reported": 1,
+      "total": 2153.06,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 1,
+      "username": "Bears",
+      "rank_reported": 2,
+      "total": 2129.7,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 6,
+      "username": "rstowe",
+      "rank_reported": 3,
+      "total": 1963,
+      "weekly_points": [],
+      "weekly_ranks": []
+    }
+  ],
+  "notes": [
+    {
+      "category": "analysis status",
+      "subject": "Draft 31",
+      "text": "Did not analyze"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "No weekly scores or ranks supplied for any roster. Third-place total supplied as whole-number 1963; retained as reported, no additional precision implied. Several board portraits are placeholders; rookie-logo tags reflect visible team logos rather than assuming unseen portraits. Username for second place is reported as Bears; board label is truncated as gobearsso...."
+  ],
+  "my_adp": [
+    9.3,
+    16.8,
+    34.7,
+    41.5,
+    54.7,
+    60.5,
+    82.9,
+    83.2,
+    92.2,
+    113.7,
+    128.4,
+    132.3,
+    147.6,
+    165.5,
+    169.0,
+    177.3,
+    209.0,
+    197.9,
+    229.2,
+    227.0
+  ],
+  "users": [
+    "gobearsso...",
+    "kamiro",
+    "moreweap...",
+    "Pacers306",
+    "Stoicheion",
+    "rstowe",
+    "tvv2",
+    "archiea",
+    "bfox_14",
+    "boastarr1",
+    "capnbucko",
+    "Lawkan"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      9,
+      2
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      4,
+      9,
+      4
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      4,
+      9,
+      4
+    ],
+    [
+      3,
+      5,
+      8,
+      4
+    ],
+    [
+      3,
+      7,
+      8,
+      2
+    ]
+  ]
+}

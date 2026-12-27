@@ -1,0 +1,345 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 38,
+  "draft_date": "2026-08-29",
+  "my_slot": 12,
+  "my_final_rank": 9,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 5,
+  "second_slot_reported": 7,
+  "third_slot": 1,
+  "third_slot_status": "reported",
+  "third_points": 2069.54,
+  "scores": [
+    {
+      "slot": 12,
+      "username": "bfox_14",
+      "rank_reported": 9,
+      "total": 1746.86,
+      "weekly_points": [
+        130,
+        106,
+        112,
+        165,
+        128,
+        95,
+        149,
+        122,
+        103,
+        105,
+        125,
+        140,
+        143,
+        118
+      ],
+      "weekly_ranks": [
+        11,
+        12,
+        10,
+        2,
+        9,
+        10,
+        4,
+        8,
+        10,
+        9,
+        5,
+        6,
+        4,
+        8
+      ]
+    },
+    {
+      "slot": 5,
+      "username": "Willyclevi",
+      "rank_reported": 1,
+      "total": 2160.6,
+      "weekly_points": [
+        160,
+        141,
+        151,
+        134,
+        156,
+        133,
+        176,
+        158,
+        112,
+        157,
+        142,
+        173,
+        167,
+        193
+      ],
+      "weekly_ranks": [
+        3,
+        4,
+        4,
+        8,
+        3,
+        6,
+        1,
+        3,
+        8,
+        4,
+        2,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "slot": 7,
+      "username": "Bobby",
+      "rank_reported": 2,
+      "total": 2101.48,
+      "weekly_points": [
+        141,
+        129,
+        151,
+        172,
+        136,
+        117,
+        165,
+        155,
+        135,
+        143,
+        141,
+        172,
+        132,
+        206
+      ],
+      "weekly_ranks": [
+        7,
+        7,
+        5,
+        1,
+        7,
+        8,
+        2,
+        4,
+        5,
+        6,
+        3,
+        2,
+        5,
+        1
+      ]
+    },
+    {
+      "slot": 1,
+      "username": "Spliff",
+      "rank_reported": 3,
+      "total": 2069.54,
+      "weekly_points": [
+        167,
+        137,
+        155,
+        165,
+        200,
+        141,
+        115,
+        125,
+        156,
+        163,
+        143,
+        159,
+        117,
+        119
+      ],
+      "weekly_ranks": [
+        1,
+        6,
+        3,
+        3,
+        1,
+        4,
+        9,
+        6,
+        2,
+        3,
+        1,
+        3,
+        7,
+        7
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "early RB impact",
+      "subject": "Jahmyr Gibbs / slot 1",
+      "text": "Gibbs carried pick 1. Could not beat 2 better drafted teams."
+    },
+    {
+      "category": "player misses",
+      "subject": "Kyler Murray / Saquon Barkley / Jadarian Price / Michael Pittman Jr.",
+      "text": "Murray, Saquon, Price, Pittman all terrible picks"
+    },
+    {
+      "category": "roster construction / RB value",
+      "subject": "Slot 7 / Chuba Hubbard",
+      "text": "7 starting with 5 WR is bold but worked better than expected, mainly with Chuba having a top end season"
+    },
+    {
+      "category": "roster construction",
+      "subject": "Slot 5",
+      "text": "5 was built all around, still no clue how it ended up being best."
+    },
+    {
+      "category": "weekly performance",
+      "subject": "Draft 38",
+      "text": "Not even a single top week"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Reported abbreviated usernames correspond to board slots 5 (willyclevi), 7 (BobbyHaw...), and 1 (Spliff45). User note about no top week is consistent with no first-place weeks, but Week 4 was second."
+  ],
+  "my_adp": [
+    12.4,
+    13.0,
+    30.4,
+    37.3,
+    68.0,
+    55.9,
+    89.1,
+    104.4,
+    118.2,
+    106.5,
+    124.8,
+    133.6,
+    151.6,
+    154.8,
+    191.5,
+    175.0,
+    217.5,
+    218.7,
+    229.9,
+    225.9
+  ],
+  "users": [
+    "Spliff45",
+    "pocktchnge",
+    "Irishluck32",
+    "kylehilleshe...",
+    "willyclevi",
+    "jaredg8181",
+    "BobbyHaw...",
+    "PhenomPo...",
+    "fs4513",
+    "BacinoFamily",
+    "Halladurg",
+    "bfox_14"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      3,
+      5,
+      8,
+      4
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      5,
+      10,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      5,
+      10,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ]
+  ]
+}

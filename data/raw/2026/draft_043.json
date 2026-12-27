@@ -1,0 +1,335 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 43,
+  "draft_date": "2026-09-05",
+  "my_slot": 10,
+  "my_final_rank": 4,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 1,
+  "second_slot_reported": 2,
+  "third_slot": 4,
+  "third_slot_status": "reported",
+  "third_points": 2030.3,
+  "scores": [
+    {
+      "slot": 10,
+      "username": "bfox_14",
+      "rank_reported": 4,
+      "total": 2007.1,
+      "weekly_points": [
+        141,
+        160,
+        133,
+        138,
+        141,
+        129,
+        126,
+        140,
+        128,
+        183,
+        135,
+        154,
+        136,
+        156
+      ],
+      "weekly_ranks": [
+        8,
+        2,
+        7,
+        7,
+        4,
+        6,
+        8,
+        5,
+        6,
+        1,
+        4,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "slot": 1,
+      "username": "jeffery",
+      "rank_reported": 1,
+      "total": 2046.52,
+      "weekly_points": [
+        177,
+        146,
+        152,
+        121,
+        181,
+        108,
+        168,
+        171,
+        145,
+        122,
+        128,
+        172,
+        113,
+        134
+      ],
+      "weekly_ranks": [
+        1,
+        6,
+        4,
+        10,
+        2,
+        10,
+        2,
+        2,
+        1,
+        8,
+        6,
+        2,
+        7,
+        7
+      ]
+    },
+    {
+      "slot": 2,
+      "username": "arlindhorst",
+      "rank_reported": 2,
+      "total": 2035.72,
+      "weekly_points": [
+        137,
+        111,
+        158,
+        134,
+        220,
+        153,
+        171,
+        187,
+        131,
+        160,
+        101,
+        95,
+        163,
+        110
+      ],
+      "weekly_ranks": [
+        9,
+        10,
+        2,
+        8,
+        1,
+        1,
+        1,
+        1,
+        5,
+        4,
+        8,
+        11,
+        1,
+        9
+      ]
+    },
+    {
+      "slot": 4,
+      "username": "itstyler",
+      "rank_reported": 3,
+      "total": 2030.3,
+      "weekly_points": [
+        148,
+        116,
+        125,
+        161,
+        149,
+        154,
+        167,
+        165,
+        139,
+        133,
+        132,
+        158,
+        119,
+        158
+      ],
+      "weekly_ranks": [
+        6,
+        9,
+        9,
+        3,
+        3,
+        1,
+        3,
+        3,
+        3,
+        6,
+        4,
+        3,
+        6,
+        3
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "availability",
+      "subject": "Draft 43 / QB room",
+      "text": "Stayed fairly healthy. QB injuries late"
+    },
+    {
+      "category": "availability",
+      "subject": "Slot 1 / slot 4",
+      "text": "Jeffery and itstyler first round pick injured last week"
+    },
+    {
+      "category": "roster construction",
+      "subject": "Slot 2 / arlindhorst",
+      "text": "Love pick 2. Late round picks of guys out early. Good core strength top end. Good balance"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Board uses player headshots rather than rookie team logos; visible logo counts do not measure rookie exposure. User-provided short standings names correspond to jefferyh21, arlindhorst and ItsTylerJac...."
+  ],
+  "my_adp": [
+    8.7,
+    12.9,
+    34.5,
+    53.8,
+    60.8,
+    72.1,
+    81.9,
+    88.2,
+    108.7,
+    104.3,
+    125.2,
+    133.8,
+    144.4,
+    160.1,
+    167.9,
+    184.2,
+    205.2,
+    206.7,
+    222.6,
+    228.4
+  ],
+  "users": [
+    "jefferyh21",
+    "arlindhorst",
+    "jregensb52",
+    "ItsTylerJac...",
+    "eortega0917",
+    "PatTD3",
+    "rcalli15",
+    "davidstrou...",
+    "bob1preston",
+    "bfox_14",
+    "Notoriousdoz",
+    "epark3"
+  ],
+  "reported_roster_counts": [
+    [
+      4,
+      5,
+      7,
+      4
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      4,
+      11,
+      3
+    ],
+    [
+      3,
+      6,
+      7,
+      4
+    ],
+    [
+      2,
+      7,
+      6,
+      5
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      9,
+      2
+    ],
+    [
+      2,
+      6,
+      10,
+      2
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ]
+  ]
+}

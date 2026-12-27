@@ -1,0 +1,199 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 32,
+  "draft_date": "2026-07-26",
+  "my_slot": 6,
+  "my_final_rank": 4,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 1,
+  "second_slot_reported": 3,
+  "third_slot": 4,
+  "third_slot_status": "reported",
+  "third_points": 1962.44,
+  "scores": [
+    {
+      "slot": 6,
+      "username": "bfox_14",
+      "rank_reported": 4,
+      "total": 1958.54,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 1,
+      "username": "foulkeswag...",
+      "rank_reported": 1,
+      "total": 1998.9,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 3,
+      "username": "ChiefJustice",
+      "rank_reported": 2,
+      "total": 1971.7,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 4,
+      "username": "deroyce1982",
+      "rank_reported": 3,
+      "total": 1962.44,
+      "weekly_points": [],
+      "weekly_ranks": []
+    }
+  ],
+  "notes": [],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "No weekly scores or ranks supplied for any roster. Notes explicitly state None; no substantive observation inferred. Winner username truncated on board."
+  ],
+  "my_adp": [
+    7.1,
+    19.4,
+    34.8,
+    45.8,
+    55.0,
+    69.0,
+    72.3,
+    83.4,
+    112.0,
+    103.5,
+    128.4,
+    139.8,
+    142.5,
+    165.5,
+    177.5,
+    171.7,
+    194.2,
+    209.5,
+    224.6,
+    229.3
+  ],
+  "users": [
+    "foulkeswag...",
+    "Chiliray",
+    "ChiefJustice",
+    "deroyce1982",
+    "xpokerplaya7",
+    "bfox_14",
+    "LionHeath85",
+    "ziggy103",
+    "LeGod",
+    "TheWolfan...",
+    "KGMlBeer",
+    "kcube"
+  ],
+  "reported_roster_counts": [
+    [
+      2,
+      6,
+      8,
+      4
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ],
+    [
+      4,
+      7,
+      7,
+      2
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      5,
+      8,
+      4
+    ],
+    [
+      2,
+      5,
+      9,
+      4
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      8,
+      4
+    ]
+  ]
+}

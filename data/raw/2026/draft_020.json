@@ -1,0 +1,297 @@
+{
+  "season": 2026,
+  "draft_id": 20,
+  "draft_date": "2026-07-14",
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "my_slot": 4,
+  "my_final_rank": 6,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 7,
+  "second_slot_reported": 1,
+  "third_slot": null,
+  "third_slot_status": "unknown",
+  "third_points": 1922.6,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores": [
+    {
+      "slot": 4,
+      "username": "bfox_14",
+      "rank_reported": 6,
+      "total": 1827.24,
+      "weekly_points": [
+        140,
+        114,
+        129,
+        127,
+        120,
+        76,
+        170,
+        173,
+        135,
+        130,
+        107,
+        129,
+        135,
+        134
+      ],
+      "weekly_ranks": [
+        7,
+        11,
+        9,
+        10,
+        10,
+        12,
+        1,
+        1,
+        3,
+        7,
+        7,
+        6,
+        4,
+        5
+      ]
+    },
+    {
+      "slot": 7,
+      "username": "TheClash1",
+      "rank_in_weekly_heading": 1,
+      "total": 2089.2,
+      "weekly_points": [
+        159,
+        138,
+        154,
+        171,
+        173,
+        120,
+        140,
+        125,
+        119,
+        149,
+        134,
+        180,
+        137,
+        183
+      ],
+      "weekly_ranks": [
+        5,
+        4,
+        4,
+        2,
+        2,
+        8,
+        5,
+        7,
+        7,
+        4,
+        3,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "slot": 1,
+      "username": "jack2686",
+      "rank_in_weekly_heading": 2,
+      "total": 1928.98,
+      "weekly_points": [
+        127,
+        169,
+        167,
+        143,
+        175,
+        84,
+        111,
+        137,
+        94,
+        162,
+        169,
+        156,
+        112,
+        118
+      ],
+      "weekly_ranks": [
+        8,
+        1,
+        1,
+        5,
+        1,
+        11,
+        10,
+        6,
+        12,
+        2,
+        1,
+        4,
+        7,
+        9
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "early RB impact",
+      "subject": "Jahmyr Gibbs / slot 1 (second place)",
+      "text": "Gibbs win"
+    },
+    {
+      "category": "core construction",
+      "subject": "Slot 7 / TheClash1",
+      "text": "7 was a good enough core to succeed"
+    },
+    {
+      "category": "room scoring context",
+      "subject": "Draft 20",
+      "text": "All numbers in this league were down"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Third-place exact total 1922.60 supplied with no slot, username or weekly data; retain as unassigned result, do not designate a roster. Gibbs note means advancing here; slot 1 finished second per explicit standings."
+  ],
+  "my_adp": [
+    3.1,
+    22.7,
+    24.9,
+    41.4,
+    60.3,
+    66.4,
+    71.5,
+    94.4,
+    98.6,
+    109.9,
+    117.5,
+    147.4,
+    150.5,
+    153.3,
+    168.6,
+    194.4,
+    207.0,
+    219.8,
+    218.5,
+    228.1
+  ],
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "users": [
+    "jack2686",
+    "JakeUpp",
+    "Perry2fly",
+    "bfox_14",
+    "rose99c",
+    "FHomer",
+    "TheClash1",
+    "Memphis.S...",
+    "matt1356",
+    "jnordman12",
+    "westigers",
+    "kidpvp"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      4,
+      5,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      9,
+      2
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      8,
+      6,
+      3
+    ],
+    [
+      2,
+      8,
+      7,
+      3
+    ],
+    [
+      3,
+      5,
+      8,
+      4
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ]
+  ]
+}

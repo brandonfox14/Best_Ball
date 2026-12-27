@@ -1,0 +1,241 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 33,
+  "draft_date": "2026-07-29",
+  "my_slot": 4,
+  "my_final_rank": 2,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 3,
+  "second_slot_reported": 4,
+  "third_slot": 2,
+  "third_slot_status": "reported",
+  "third_points": 1911.78,
+  "scores": [
+    {
+      "slot": 4,
+      "username": "bfox_14",
+      "rank_reported": 2,
+      "total": 1913.48,
+      "weekly_points": [
+        141,
+        135,
+        137,
+        111,
+        143,
+        88,
+        170,
+        191,
+        163,
+        133,
+        70,
+        127,
+        145,
+        154
+      ],
+      "weekly_ranks": [
+        6,
+        6,
+        6,
+        11,
+        5,
+        10,
+        2,
+        1,
+        1,
+        7,
+        11,
+        9,
+        1,
+        4
+      ]
+    },
+    {
+      "slot": 3,
+      "username": "holmsa08",
+      "rank_reported": 1,
+      "total": 1922.98,
+      "weekly_points": [],
+      "weekly_ranks": []
+    },
+    {
+      "slot": 2,
+      "username": "hockeman1...",
+      "rank_reported": 3,
+      "total": 1911.78,
+      "weekly_points": [],
+      "weekly_ranks": [],
+      "weekly_observations": [
+        {
+          "nfl_week": 14,
+          "points_reported": 54,
+          "weekly_rank": null,
+          "precision": "whole points as reported in notes",
+          "alignment_status": "explicit Week 14 in notes"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "final-week comeback",
+      "subject": "Draft 33 / slot 2",
+      "text": "Beat 3rd place with a 154 point final week vs his 54 due to byes and injuries"
+    },
+    {
+      "category": "availability",
+      "subject": "Ricky Pearsall / Josh Jacobs / Brock Bowers",
+      "text": "Pearsall never played, Jacobs suspended multiple weeks, bowers injured a couple weeks."
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Winner weekly scores and ranks not supplied. Third-place Week 14 points (54) are supplied in notes, without a weekly rank; no other third-place weekly observations provided."
+  ],
+  "my_adp": [
+    3.1,
+    19.5,
+    28.9,
+    41.0,
+    55.2,
+    72.5,
+    71.6,
+    100.1,
+    112.6,
+    99.4,
+    126.5,
+    140.9,
+    147.1,
+    166.9,
+    171.5,
+    190.3,
+    210.6,
+    226.7,
+    225.3,
+    223.2
+  ],
+  "users": [
+    "mbench33",
+    "hockeman1...",
+    "holmsa08",
+    "bfox_14",
+    "CMSpear_3",
+    "BossmanB...",
+    "maltman37",
+    "jbloo0080",
+    "lazshuwa",
+    "b735player",
+    "hogann14",
+    "Hbranch5"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      9,
+      2
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      4,
+      6,
+      6,
+      4
+    ],
+    [
+      3,
+      5,
+      8,
+      4
+    ],
+    [
+      2,
+      6,
+      8,
+      4
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      9,
+      2
+    ]
+  ]
+}

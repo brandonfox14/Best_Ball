@@ -1,0 +1,355 @@
+player_key,player,position,selected,first,second,top2,third,known_outcomes,pending_outcomes,advance_rate,complete_room_selected,complete_room_known_outcomes,complete_room_top2,advance_rate_complete_rooms,top2_rounds_1_4,top2_rounds_5_8,top2_rounds_9_12,top2_rounds_13_16,top2_rounds_17_20
+QB:aaronrodgers,Aaron Rodgers,QB,39,2,1,3,5,39,0,0.076923,38,38,3,0.078947,0,0,0,3,0
+QB:bakermayfield,Baker Mayfield,QB,39,7,3,10,2,39,0,0.25641,38,38,10,0.263158,0,0,9,1,0
+QB:bonix,Bo Nix,QB,39,4,1,5,0,39,0,0.128205,38,38,5,0.131579,0,0,5,0,0
+QB:brockpurdy,Brock Purdy,QB,39,4,6,10,0,39,0,0.25641,38,38,9,0.236842,0,3,7,0,0
+QB:bryceyoung,Bryce Young,QB,39,6,2,8,6,38,1,0.210526,38,37,8,0.216216,0,0,2,6,0
+QB:calebwilliams,Caleb Williams,QB,39,1,4,5,3,38,1,0.131579,38,37,5,0.135135,0,5,0,0,0
+QB:camward,Cam Ward,QB,39,4,3,7,5,39,0,0.179487,38,38,7,0.184211,0,0,6,1,0
+QB:cbeck,C. Beck,QB,6,0,0,0,1,6,0,0.0,6,6,0,0.0,0,0,0,0,0
+QB:cjstroud,C.J. Stroud,QB,39,4,4,8,8,39,0,0.205128,38,38,8,0.210526,0,0,4,4,0
+QB:cklubnik,C. Klubnik,QB,1,0,0,0,0,1,0,0.0,0,0,0,,0,0,0,0,0
+QB:dakprescott,Dak Prescott,QB,39,7,4,11,4,39,0,0.282051,38,38,11,0.289474,1,10,0,0,0
+QB:danieljones,Daniel Jones,QB,39,2,3,5,1,39,0,0.128205,38,38,5,0.131579,0,0,5,0,0
+QB:deshaunwatson,Deshaun Watson,QB,26,3,3,6,3,26,0,0.230769,25,25,5,0.2,0,0,0,2,4
+QB:drakemaye,Drake Maye,QB,39,2,3,5,2,39,0,0.128205,38,38,5,0.131579,0,5,0,0,0
+QB:drewallar,Drew Allar,QB,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+QB:fernandomendoza,Fernando Mendoza,QB,39,3,4,7,5,39,0,0.179487,38,38,7,0.184211,0,0,0,7,0
+QB:genosmith,Geno Smith,QB,39,3,5,8,3,39,0,0.205128,38,38,8,0.210526,0,0,0,6,2
+QB:gminshewii,G. Minshew II,QB,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+QB:jacobybrissett,Jacoby Brissett,QB,39,2,1,3,4,39,0,0.076923,38,38,3,0.078947,0,0,0,3,0
+QB:jalenhurts,Jalen Hurts,QB,39,1,5,6,3,39,0,0.153846,38,38,5,0.131579,0,6,0,0,0
+QB:jallen,J. Allen,QB,39,2,1,3,2,38,1,0.078947,38,37,3,0.081081,3,0,0,0,0
+QB:jaredgoff,Jared Goff,QB,39,4,7,11,5,39,0,0.282051,38,38,11,0.289474,0,0,11,0,0
+QB:jaxsondart,Jaxson Dart,QB,39,2,0,2,0,39,0,0.051282,38,38,2,0.052632,0,0,2,0,0
+QB:jaydendaniels,Jayden Daniels,QB,39,4,4,8,2,38,1,0.210526,38,37,7,0.189189,0,8,0,0,0
+QB:jfields,J. Fields,QB,3,0,0,0,0,3,0,0.0,3,3,0,0.0,0,0,0,0,0
+QB:jflacco,J. Flacco,QB,2,0,0,0,0,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+QB:jmccarthy,J. McCarthy,QB,4,0,0,0,0,4,0,0.0,4,4,0,0.0,0,0,0,0,0
+QB:joeburrow,Joe Burrow,QB,39,1,6,7,3,39,0,0.179487,38,38,7,0.184211,0,7,0,0,0
+QB:jordanlove,Jordan Love,QB,39,5,5,10,2,38,1,0.263158,38,37,10,0.27027,0,2,8,0,0
+QB:justinherbert,Justin Herbert,QB,39,2,2,4,2,38,1,0.105263,38,37,4,0.108108,0,4,0,0,0
+QB:kirkcousins,Kirk Cousins,QB,18,1,2,3,0,17,1,0.176471,18,17,3,0.176471,0,0,0,0,3
+QB:kyleallen,Kyle Allen,QB,1,1,0,1,0,1,0,1.0,1,1,1,1.0,0,0,0,0,1
+QB:kylermurray,Kyler Murray,QB,39,1,3,4,4,37,2,0.108108,38,36,4,0.111111,0,0,4,0,0
+QB:lamarjackson,Lamar Jackson,QB,39,3,1,4,1,39,0,0.102564,38,38,4,0.105263,0,4,0,0,0
+QB:malikwillis,Malik Willis,QB,39,4,2,6,4,39,0,0.153846,38,38,5,0.131579,0,0,6,0,0
+QB:matthewstafford,Matthew Stafford,QB,39,2,3,5,3,39,0,0.128205,38,38,5,0.131579,0,4,1,0,0
+QB:mjones,M. Jones,QB,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+QB:mmoss,M. Moss,QB,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+QB:mpenixjr,M. Penix Jr.,QB,23,2,2,4,2,22,1,0.181818,22,21,4,0.190476,0,0,0,0,4
+QB:patrickmahomes,Patrick Mahomes,QB,39,5,5,10,3,39,0,0.25641,38,38,10,0.263158,0,4,6,0,0
+QB:samdarnold,Sam Darnold,QB,39,7,3,10,2,39,0,0.25641,38,38,10,0.263158,0,0,5,5,0
+QB:shedeursanders,Shedeur Sanders,QB,22,4,2,6,1,22,0,0.272727,22,22,6,0.272727,0,0,0,0,6
+QB:thuntley,T. Huntley,QB,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+QB:trevorlawrence,Trevor Lawrence,QB,39,3,3,6,3,39,0,0.153846,38,38,6,0.157895,0,4,2,0,0
+QB:tuatagovailoa,Tua Tagovailoa,QB,32,1,2,3,1,30,2,0.1,31,29,3,0.103448,0,0,0,0,3
+QB:tylershough,Tyler Shough,QB,39,1,3,4,3,38,1,0.105263,38,37,4,0.108108,0,0,4,0,0
+RB:aekeler,A. Ekeler,RB,3,0,0,0,0,3,0,0.0,3,3,0,0.0,0,0,0,0,0
+RB:ajonessr,A. Jones Sr.,RB,39,1,4,5,6,39,0,0.128205,38,38,5,0.131579,0,0,5,0,0
+RB:akamara,A. Kamara,RB,39,0,3,3,4,38,1,0.078947,38,37,2,0.054054,0,0,0,2,1
+RB:arandall,A. Randall,RB,3,0,0,0,2,3,0,0.0,3,3,0,0.0,0,0,0,0,0
+RB:ashtonjeanty,Ashton Jeanty,RB,39,1,3,4,3,38,1,0.105263,38,37,4,0.108108,4,0,0,0,0
+RB:bhayshultuten,Bhayshul Tuten,RB,39,3,7,10,5,39,0,0.25641,38,38,10,0.263158,1,9,0,0,0
+RB:bijanrobinson,Bijan Robinson,RB,39,2,2,4,4,39,0,0.102564,38,38,4,0.105263,4,0,0,0,0
+RB:blakecorum,Blake Corum,RB,39,4,4,8,5,39,0,0.205128,38,38,8,0.210526,0,5,3,0,0
+RB:braelonallen,Braelon Allen,RB,39,2,6,8,5,39,0,0.205128,38,38,8,0.210526,0,0,0,7,1
+RB:breecehall,Breece Hall,RB,39,0,2,2,0,38,1,0.052632,38,37,2,0.054054,2,0,0,0,0
+RB:brianrobinsonjr,Brian Robinson Jr.,RB,39,2,4,6,3,38,1,0.157895,38,37,6,0.162162,0,0,0,6,0
+RB:buckyirving,Bucky Irving,RB,39,6,3,9,5,37,2,0.243243,38,36,8,0.222222,5,4,0,0,0
+RB:camskattebo,Cam Skattebo,RB,39,2,0,2,5,39,0,0.051282,38,38,2,0.052632,1,1,0,0,0
+RB:chasebrown,Chase Brown,RB,39,2,3,5,2,38,1,0.131579,38,37,5,0.135135,5,0,0,0,0
+RB:chrisbrooks,Chris Brooks,RB,9,1,1,2,1,9,0,0.222222,8,8,2,0.25,0,0,0,0,2
+RB:chrisrodriguezjr,Chris Rodriguez Jr.,RB,39,5,5,10,2,38,1,0.263158,38,37,10,0.27027,0,0,10,0,0
+RB:christianmccaffrey,Christian McCaffrey,RB,39,1,5,6,3,39,0,0.153846,38,38,5,0.131579,6,0,0,0,0
+RB:chubahubbard,Chuba Hubbard,RB,39,22,5,27,4,38,1,0.710526,38,37,27,0.72973,0,21,6,0,0
+RB:dandreswift,D'Andre Swift,RB,39,5,3,8,3,38,1,0.210526,38,37,7,0.189189,2,6,0,0,0
+RB:demondclaiborne,Demond Claiborne,RB,27,1,4,5,0,27,0,0.185185,26,26,5,0.192308,0,0,0,0,5
+RB:derrickhenry,Derrick Henry,RB,39,3,3,6,4,39,0,0.153846,38,38,6,0.157895,6,0,0,0,0
+RB:devinneal,Devin Neal,RB,2,0,0,0,0,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+RB:devonachane,De'Von Achane,RB,39,3,1,4,0,39,0,0.102564,38,38,4,0.105263,4,0,0,0,0
+RB:djgiddens,DJ Giddens,RB,18,4,1,5,1,17,1,0.294118,18,17,5,0.294118,0,0,0,0,5
+RB:dmontgomery,D. Montgomery,RB,39,2,3,5,3,38,1,0.131579,38,37,5,0.135135,1,4,0,0,0
+RB:dylansampson,Dylan Sampson,RB,39,4,5,9,2,39,0,0.230769,38,38,9,0.236842,0,0,0,8,1
+RB:edemercado,E. Demercado,RB,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+RB:emanuelwilson,Emanuel Wilson,RB,23,3,3,6,4,23,0,0.26087,22,22,5,0.227273,0,0,0,2,4
+RB:emmettjohnson,Emmett Johnson,RB,39,6,2,8,3,39,0,0.205128,38,38,8,0.210526,0,0,0,4,4
+RB:georgeholani,George Holani,RB,26,4,2,6,0,26,0,0.230769,26,26,6,0.230769,0,0,0,0,6
+RB:idavis,I. Davis,RB,1,0,1,1,0,1,0,1.0,1,1,1,1.0,0,0,0,0,1
+RB:iguerendo,I. Guerendo,RB,2,1,0,1,0,1,1,1.0,2,1,1,1.0,0,0,0,0,1
+RB:isiahpacheco,Isiah Pacheco,RB,38,9,4,13,1,37,1,0.351351,37,36,13,0.361111,0,0,3,7,3
+RB:jadarianprice,Jadarian Price,RB,39,2,1,3,3,39,0,0.076923,38,38,3,0.078947,1,2,0,0,0
+RB:jahmyrgibbs,Jahmyr Gibbs,RB,39,13,5,18,5,38,1,0.473684,38,37,18,0.486486,18,0,0,0,0
+RB:jamescookiii,James Cook III,RB,39,1,2,3,5,38,1,0.078947,38,37,3,0.081081,3,0,0,0,0
+RB:javontewilliams,Javonte Williams,RB,39,4,4,8,4,38,1,0.210526,38,37,8,0.216216,8,0,0,0,0
+RB:jaydonblue,Jaydon Blue,RB,34,0,1,1,4,34,0,0.029412,34,34,1,0.029412,0,0,0,0,1
+RB:jaylenwarren,Jaylen Warren,RB,39,7,6,13,5,38,1,0.342105,38,37,13,0.351351,0,13,0,0,0
+RB:jconner,J. Conner,RB,22,2,0,2,1,22,0,0.090909,21,21,2,0.095238,0,0,0,0,2
+RB:jcroskeymerritt,J. Croskey-Merritt,RB,39,3,2,5,1,39,0,0.128205,38,38,5,0.131579,0,0,5,0,0
+RB:jeremiyahlove,Jeremiyah Love,RB,39,1,3,4,1,39,0,0.102564,38,38,4,0.105263,4,0,0,0,0
+RB:jford,J. Ford,RB,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+RB:jjames,J. James,RB,22,2,1,3,2,22,0,0.136364,22,22,3,0.136364,0,0,0,0,3
+RB:jkdobbins,J.K. Dobbins,RB,39,1,2,3,2,39,0,0.076923,38,38,3,0.078947,0,0,3,0,0
+RB:jmclaughlin,J. McLaughlin,RB,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+RB:jmixon,J. Mixon,RB,4,0,0,0,0,4,0,0.0,4,4,0,0.0,0,0,0,0,0
+RB:jonahcoleman,Jonah Coleman,RB,39,3,3,6,7,39,0,0.153846,38,38,6,0.157895,0,0,0,6,0
+RB:jonathantaylor,Jonathan Taylor,RB,39,1,2,3,1,39,0,0.076923,38,38,3,0.078947,3,0,0,0,0
+RB:jonathonbrooks,Jonathon Brooks,RB,39,0,3,3,3,39,0,0.076923,38,38,3,0.078947,0,0,3,0,0
+RB:jordanmason,Jordan Mason,RB,39,3,3,6,5,39,0,0.153846,38,38,6,0.157895,0,1,5,0,0
+RB:joshjacobs,Josh Jacobs,RB,39,3,4,7,1,39,0,0.179487,38,38,7,0.184211,5,0,2,0,0
+RB:jsaylors,J. Saylors,RB,2,0,0,0,0,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+RB:jtaylorjaxrookie,J. Taylor (JAX rookie),RB,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+RB:justicehill,Justice Hill,RB,37,5,3,8,5,37,0,0.216216,36,36,8,0.222222,0,0,0,1,7
+RB:jwright,J. Wright,RB,7,1,0,1,1,7,0,0.142857,7,7,1,0.142857,0,0,0,0,1
+RB:kaelonblack,Kaelon Black,RB,25,1,2,3,1,25,0,0.12,24,24,2,0.083333,0,0,0,1,2
+RB:kaytronallen,Kaytron Allen,RB,34,1,3,4,1,34,0,0.117647,33,33,4,0.121212,0,0,0,1,3
+RB:kennethwalkeriii,Kenneth Walker III,RB,39,1,3,4,3,39,0,0.102564,38,38,4,0.105263,4,0,0,0,0
+RB:kgainwell,K. Gainwell,RB,39,3,3,6,2,38,1,0.157895,38,37,6,0.162162,0,3,3,0,0
+RB:khunt,K. Hunt,RB,3,0,0,0,0,3,0,0.0,3,3,0,0.0,0,0,0,0,0
+RB:kjohnson,K. Johnson,RB,6,0,0,0,0,6,0,0.0,6,6,0,0.0,0,0,0,0,0
+RB:kmitchell,K. Mitchell,RB,39,4,2,6,5,38,1,0.157895,38,37,6,0.162162,0,0,4,2,0
+RB:kvidal,K. Vidal,RB,37,2,1,3,2,37,0,0.081081,36,36,2,0.055556,0,0,0,2,1
+RB:kwilliams,K. Williams,RB,39,1,2,3,1,39,0,0.076923,38,38,3,0.078947,3,0,0,0,0
+RB:kylemonangai,Kyle Monangai,RB,39,7,1,8,4,39,0,0.205128,38,38,7,0.184211,0,1,7,0,0
+RB:lallenjr,L. Allen Jr.,RB,3,0,0,0,0,3,0,0.0,3,3,0,0.0,0,0,0,0,0
+RB:mdavis,M. Davis,RB,11,2,2,4,0,11,0,0.363636,11,11,4,0.363636,0,0,0,1,3
+RB:mikewashingtonjr,Mike Washington Jr.,RB,39,5,2,7,4,39,0,0.179487,38,38,7,0.184211,0,0,1,0,6
+RB:mlloyd,M. Lloyd,RB,34,3,1,4,1,34,0,0.117647,33,33,4,0.121212,0,0,0,0,4
+RB:najeeharris,Najee Harris,RB,11,1,1,2,1,11,0,0.181818,11,11,2,0.181818,0,0,0,0,2
+RB:nchubb,N. Chubb,RB,3,0,0,0,0,3,0,0.0,3,3,0,0.0,0,0,0,0,0
+RB:nicholassingleton,Nicholas Singleton,RB,37,3,2,5,2,36,1,0.138889,36,35,5,0.142857,0,0,0,1,4
+RB:olliegordonii,Ollie Gordon II,RB,8,0,0,0,0,8,0,0.0,7,7,0,0.0,0,0,0,0,0
+RB:omarionhampton,Omarion Hampton,RB,39,1,0,1,1,39,0,0.025641,38,38,1,0.026316,1,0,0,0,0
+RB:quinshonjudkins,Quinshon Judkins,RB,39,2,2,4,2,39,0,0.102564,38,38,4,0.105263,1,3,0,0,0
+RB:rachaadwhite,Rachaad White,RB,39,0,4,4,5,39,0,0.102564,38,38,3,0.078947,0,0,4,0,0
+RB:raydavis,Ray Davis,RB,39,2,2,4,2,39,0,0.102564,38,38,4,0.105263,0,0,0,2,2
+RB:rhamondrestevenson,Rhamondre Stevenson,RB,39,8,6,14,4,39,0,0.358974,38,38,14,0.368421,0,14,0,0,0
+RB:ricodowdle,Rico Dowdle,RB,39,2,4,6,3,38,1,0.157895,38,37,6,0.162162,0,5,1,0,0
+RB:rjharvey,RJ Harvey,RB,39,3,4,7,4,39,0,0.179487,38,38,6,0.157895,0,7,0,0,0
+RB:saquonbarkley,Saquon Barkley,RB,39,0,1,1,0,39,0,0.025641,38,38,1,0.026316,1,0,0,0,0
+RB:sethmcgowan,Seth McGowan,RB,7,0,1,1,1,7,0,0.142857,7,7,1,0.142857,0,0,0,0,1
+RB:sperine,S. Perine,RB,26,4,2,6,3,26,0,0.230769,26,26,6,0.230769,0,0,0,0,6
+RB:stucker,S. Tucker,RB,37,3,2,5,2,37,0,0.135135,36,36,5,0.138889,0,0,0,1,4
+RB:tankbigsby,Tank Bigsby,RB,39,4,4,8,6,38,1,0.210526,38,37,8,0.216216,0,0,0,7,1
+RB:tbenson,T. Benson,RB,2,0,0,0,0,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+RB:tetienne,T. Etienne,RB,2,0,0,0,0,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+RB:tjohnson,T. Johnson,RB,10,1,0,1,2,10,0,0.1,10,10,1,0.1,0,0,0,0,1
+RB:tonypollard,Tony Pollard,RB,39,5,7,12,4,38,1,0.315789,38,37,12,0.324324,0,12,0,0,0
+RB:travisetiennejr,Travis Etienne Jr.,RB,39,1,4,5,1,39,0,0.128205,38,38,5,0.131579,5,0,0,0,0
+RB:treveyonhenderson,TreVeyon Henderson,RB,39,3,1,4,4,39,0,0.102564,38,38,4,0.105263,0,4,0,0,0
+RB:tspears,T. Spears,RB,39,2,5,7,1,39,0,0.179487,38,38,6,0.157895,0,0,0,7,0
+RB:tylerallgeier,Tyler Allgeier,RB,39,2,7,9,4,39,0,0.230769,38,38,9,0.236842,0,0,3,6,0
+RB:tyronetracyjr,Tyrone Tracy Jr.,RB,39,0,4,4,3,39,0,0.102564,38,38,4,0.105263,0,0,3,1,0
+RB:woodymarks,Woody Marks,RB,39,5,2,7,1,39,0,0.179487,38,38,6,0.157895,0,0,3,4,0
+RB:wshipley,W. Shipley,RB,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+RB:zachcharbonnet,Zach Charbonnet,RB,39,5,3,8,2,39,0,0.205128,38,38,7,0.184211,0,0,1,7,0
+TE:abarner,A. Barner,TE,38,3,4,7,2,38,0,0.184211,37,37,7,0.189189,0,0,0,7,0
+TE:brentonstrange,Brenton Strange,TE,39,4,3,7,1,38,1,0.184211,38,37,7,0.189189,0,0,2,5,0
+TE:brockbowers,Brock Bowers,TE,39,2,2,4,4,39,0,0.102564,38,38,4,0.105263,4,0,0,0,0
+TE:bwright,B. Wright,TE,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+TE:cadeotton,Cade Otton,TE,39,1,5,6,1,37,2,0.162162,38,36,6,0.166667,0,0,0,4,2
+TE:ckolar,C. Kolar,TE,11,0,1,1,1,11,0,0.090909,11,11,1,0.090909,0,0,0,0,1
+TE:cokonkwo,C. Okonkwo,TE,39,2,4,6,3,39,0,0.153846,38,38,6,0.157895,0,0,4,2,0
+TE:colbyparkinson,Colby Parkinson,TE,38,1,3,4,6,38,0,0.105263,37,37,4,0.108108,0,0,0,0,4
+TE:colekmet,Cole Kmet,TE,6,1,0,1,0,6,0,0.166667,6,6,1,0.166667,0,0,0,0,1
+TE:colstonloveland,Colston Loveland,TE,39,1,1,2,2,39,0,0.051282,38,38,2,0.052632,2,0,0,0,0
+TE:dallasgoedert,Dallas Goedert,TE,39,5,3,8,3,39,0,0.205128,38,38,7,0.184211,0,0,8,0,0
+TE:daltonschultz,Dalton Schultz,TE,39,3,3,6,2,38,1,0.157895,38,37,6,0.162162,0,0,0,6,0
+TE:darnellwashington,Darnell Washington,TE,17,0,1,1,0,16,1,0.0625,17,16,1,0.0625,0,0,0,0,1
+TE:darrenwaller,Darren Waller,TE,8,0,0,0,1,8,0,0.0,8,8,0,0.0,0,0,0,0,0
+TE:dkincaid,D. Kincaid,TE,39,3,2,5,5,39,0,0.128205,38,38,5,0.131579,0,0,5,0,0
+TE:dknox,D. Knox,TE,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+TE:dnjoku,D. Njoku,TE,38,3,0,3,3,37,1,0.081081,37,36,3,0.083333,0,0,0,0,3
+TE:ealljr,E. All Jr.,TE,3,0,0,0,1,3,0,0.0,3,3,0,0.0,0,0,0,0,0
+TE:earroyo,E. Arroyo,TE,2,0,0,0,0,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+TE:elistowers,Eli Stowers,TE,26,0,2,2,3,26,0,0.076923,25,25,2,0.08,0,0,0,1,1
+TE:eraridon,E. Raridon,TE,5,0,0,0,0,5,0,0.0,5,5,0,0.0,0,0,0,0,0
+TE:evanengram,Evan Engram,TE,37,2,5,7,3,37,0,0.189189,36,36,7,0.194444,0,0,0,0,7
+TE:gdulcich,G. Dulcich,TE,38,4,2,6,1,38,0,0.157895,37,37,6,0.162162,0,0,0,4,2
+TE:georgekittle,George Kittle,TE,39,4,3,7,0,39,0,0.179487,38,38,7,0.184211,0,0,7,0,0
+TE:gunnarhelm,Gunnar Helm,TE,39,4,5,9,4,39,0,0.230769,38,38,8,0.210526,0,0,0,7,2
+TE:haroldfanninjr,Harold Fannin Jr.,TE,39,4,7,11,4,39,0,0.282051,38,38,11,0.289474,0,5,6,0,0
+TE:hunterhenry,Hunter Henry,TE,39,2,3,5,1,39,0,0.128205,38,38,5,0.131579,0,0,0,5,0
+TE:isaiahlikely,Isaiah Likely,TE,39,6,2,8,0,39,0,0.205128,38,38,8,0.210526,0,0,8,0,0
+TE:jackendries,Jack Endries,TE,2,1,1,2,0,2,0,1.0,2,2,2,1.0,0,0,0,0,2
+TE:jakeferguson,Jake Ferguson,TE,39,3,4,7,5,38,1,0.184211,38,37,7,0.189189,0,0,7,0,0
+TE:jatavionsanders,Ja'Tavion Sanders,TE,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+TE:jtonges,J. Tonges,TE,19,0,0,0,0,19,0,0.0,19,19,0,0.0,0,0,0,0,0
+TE:justinjoly,Justin Joly,TE,1,1,0,1,0,1,0,1.0,1,1,1,1.0,0,0,0,0,1
+TE:juwanjohnson,Juwan Johnson,TE,39,3,4,7,2,39,0,0.179487,38,38,7,0.184211,0,0,0,7,0
+TE:kenyonsadiq,Kenyon Sadiq,TE,39,6,2,8,1,39,0,0.205128,38,38,8,0.210526,0,0,1,7,0
+TE:kylepittssr,Kyle Pitts Sr.,TE,39,1,1,2,2,38,1,0.052632,38,37,2,0.054054,0,1,1,0,0
+TE:mandrews,M. Andrews,TE,39,2,1,3,2,38,1,0.078947,38,37,3,0.081081,0,0,2,1,0
+TE:mikegesicki,Mike Gesicki,TE,32,4,2,6,5,32,0,0.1875,31,31,6,0.193548,0,0,0,1,5
+TE:mmayer,M. Mayer,TE,11,3,1,4,0,11,0,0.363636,11,11,4,0.363636,0,0,0,0,4
+TE:mtrigg,M. Trigg,TE,3,0,0,0,1,3,0,0.0,3,3,0,0.0,0,0,0,0,0
+TE:nfant,N. Fant,TE,1,0,1,1,0,1,0,1.0,1,1,1,1.0,0,0,0,0,1
+TE:ngray,N. Gray,TE,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+TE:odelp,O. Delp,TE,3,0,0,0,0,3,0,0.0,3,3,0,0.0,0,0,0,0,0
+TE:orondegadsdenii,Oronde Gadsden II,TE,39,3,4,7,4,38,1,0.184211,38,37,7,0.189189,0,0,3,4,0
+TE:pfreiermuth,P. Freiermuth,TE,38,5,4,9,4,38,0,0.236842,37,37,9,0.243243,0,0,0,2,7
+TE:samlaporta,Sam LaPorta,TE,39,2,2,4,3,39,0,0.102564,38,38,3,0.078947,0,2,2,0,0
+TE:tferguson,T. Ferguson,TE,39,3,1,4,3,39,0,0.102564,38,38,4,0.105263,0,0,1,0,3
+TE:thigbee,T. Higbee,TE,3,0,1,1,0,3,0,0.333333,3,3,1,0.333333,0,0,0,0,1
+TE:thill,T. Hill,TE,2,0,0,0,1,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+TE:tjhockenson,T.J. Hockenson,TE,39,3,4,7,2,38,1,0.184211,38,37,7,0.189189,0,0,0,7,0
+TE:tjohnson,T. Johnson,TE,4,1,0,1,0,4,0,0.25,4,4,1,0.25,0,0,0,0,1
+TE:tkelce,T. Kelce,TE,39,4,4,8,7,39,0,0.205128,38,38,8,0.210526,0,0,8,0,0
+TE:tkoziol,T. Koziol,TE,2,0,1,1,0,2,0,0.5,2,2,1,0.5,0,0,0,0,1
+TE:treymcbride,Trey McBride,TE,39,11,3,14,6,39,0,0.358974,38,38,13,0.342105,14,0,0,0,0
+TE:ttremble,T. Tremble,TE,1,1,0,1,0,1,0,1.0,1,1,1,1.0,0,0,0,0,1
+TE:tuckerkraft,Tucker Kraft,TE,39,1,5,6,2,38,1,0.157895,38,37,6,0.162162,0,6,0,0,0
+TE:tylerwarren,Tyler Warren,TE,39,3,4,7,3,39,0,0.179487,38,38,6,0.157895,0,7,0,0,0
+TE:zertz,Z. Ertz,TE,1,0,0,0,0,0,1,,1,0,0,,0,0,0,0,0
+WR:adonaimitchell,Adonai Mitchell,WR,39,4,8,12,3,39,0,0.307692,38,38,11,0.289474,0,0,0,6,6
+WR:adulin,A. Dulin,WR,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:ajbrown,A.J. Brown,WR,39,3,2,5,0,39,0,0.128205,38,38,5,0.131579,5,0,0,0,0
+WR:alecpierce,Alec Pierce,WR,39,1,2,3,5,39,0,0.076923,38,38,3,0.078947,0,3,0,0,0
+WR:amonrastbrown,Amon-Ra St. Brown,WR,39,2,4,6,2,38,1,0.157895,38,37,6,0.162162,6,0,0,0,0
+WR:andreiiosivas,Andrei Iosivas,WR,10,1,2,3,0,10,0,0.3,10,10,3,0.3,0,0,0,0,3
+WR:antoniowilliams,Antonio Williams,WR,39,3,3,6,3,39,0,0.153846,38,38,6,0.157895,0,0,0,4,2
+WR:bbrown,B. Brown,WR,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:blance,B. Lance,WR,2,0,0,0,0,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+WR:brandonaiyuk,Brandon Aiyuk,WR,26,2,2,4,1,26,0,0.153846,25,25,4,0.16,0,0,0,2,2
+WR:brianthomasjr,Brian Thomas Jr.,WR,39,4,0,4,1,39,0,0.102564,38,38,4,0.105263,0,4,0,0,0
+WR:bthompson,B. Thompson,WR,4,0,0,0,1,4,0,0.0,4,4,0,0.0,0,0,0,0,0
+WR:calebdouglas,Caleb Douglas,WR,11,1,3,4,0,11,0,0.363636,11,11,4,0.363636,0,0,0,2,2
+WR:calvinridley,Calvin Ridley,WR,39,5,2,7,0,38,1,0.184211,38,37,7,0.189189,0,0,0,1,6
+WR:carnelltate,Carnell Tate,WR,39,2,2,4,2,38,1,0.105263,38,37,4,0.108108,0,4,0,0,0
+WR:caustiniii,C. Austin III,WR,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:cdaniels,C. Daniels,WR,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:cdike,C. Dike,WR,4,0,0,0,0,4,0,0.0,4,4,0,0.0,0,0,0,0,0
+WR:ceedeelamb,CeeDee Lamb,WR,39,4,4,8,4,38,1,0.210526,38,37,8,0.216216,8,0,0,0,0
+WR:cgodwinjr,C. Godwin Jr.,WR,39,2,3,5,5,39,0,0.128205,38,38,4,0.105263,0,5,0,0,0
+WR:chaseclaypool,Chase Claypool,WR,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:chrisbell,Chris Bell,WR,36,2,0,2,3,36,0,0.055556,35,35,2,0.057143,0,0,0,1,1
+WR:chrisbrazzellii,Chris Brazzell II,WR,15,2,1,3,2,15,0,0.2,14,14,3,0.214286,0,0,0,0,3
+WR:chrisolave,Chris Olave,WR,39,10,3,13,4,38,1,0.342105,38,37,13,0.351351,13,0,0,0,0
+WR:christiankirk,Christian Kirk,WR,30,4,4,8,2,30,0,0.266667,29,29,8,0.275862,0,0,0,1,7
+WR:christianwatson,Christian Watson,WR,39,8,6,14,2,38,1,0.368421,38,37,14,0.378378,3,11,0,0,0
+WR:cooperkupp,Cooper Kupp,WR,39,2,2,4,1,39,0,0.102564,38,38,4,0.105263,0,0,0,2,2
+WR:courtlandsutton,Courtland Sutton,WR,39,0,1,1,1,39,0,0.025641,38,38,1,0.026316,0,0,1,0,0
+WR:ctillman,C. Tillman,WR,2,0,0,0,0,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+WR:cyoung,C. Young,WR,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:cyrusallen,Cyrus Allen,WR,12,0,1,1,0,11,1,0.090909,12,11,1,0.090909,0,0,0,1,0
+WR:darnellmooney,Darnell Mooney,WR,35,3,3,6,6,35,0,0.171429,34,34,6,0.176471,0,0,0,0,6
+WR:davanteadams,Davante Adams,WR,39,6,5,11,6,39,0,0.282051,38,38,11,0.289474,7,4,0,0,0
+WR:dbrown,D. Brown,WR,1,0,0,0,1,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:ddouglas,D. Douglas,WR,5,1,2,3,0,5,0,0.6,5,5,3,0.6,0,0,0,0,3
+WR:deebosamuelsr,Deebo Samuel Sr.,WR,39,4,4,8,0,39,0,0.205128,38,38,8,0.210526,0,0,0,7,1
+WR:denzelboston,Denzel Boston,WR,39,4,5,9,2,39,0,0.230769,38,38,8,0.210526,0,0,0,9,0
+WR:devaughnvele,Devaughn Vele,WR,22,3,1,4,1,22,0,0.181818,21,21,3,0.142857,0,0,0,0,4
+WR:devontasmith,DeVonta Smith,WR,39,2,4,6,4,39,0,0.153846,38,38,5,0.131579,6,0,0,0,0
+WR:dhopkins,D. Hopkins,WR,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:dkmetcalf,DK Metcalf,WR,39,2,1,3,3,39,0,0.076923,38,38,3,0.078947,0,3,0,0,0
+WR:dmoore,D. Moore,WR,39,3,1,4,1,38,1,0.105263,38,37,4,0.108108,2,2,0,0,0
+WR:dontayvionwicks,Dontayvion Wicks,WR,39,4,3,7,2,38,1,0.184211,38,37,6,0.162162,0,0,0,1,6
+WR:drakelondon,Drake London,WR,39,6,11,17,1,38,1,0.447368,38,37,16,0.432432,17,0,0,0,0
+WR:dslayton,D. Slayton,WR,5,1,0,1,1,4,1,0.25,5,4,1,0.25,0,0,0,0,1
+WR:dstribling,D. Stribling,WR,39,2,1,3,3,39,0,0.076923,38,38,3,0.078947,0,0,0,3,0
+WR:dwalker,D. Walker,WR,2,0,0,0,0,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+WR:elicayomanor,Elic Ayomanor,WR,2,0,1,1,0,2,0,0.5,2,2,1,0.5,0,0,0,0,1
+WR:elijahsarratt,Elijah Sarratt,WR,27,4,2,6,1,27,0,0.222222,26,26,6,0.230769,0,0,0,0,6
+WR:emekaegbuka,Emeka Egbuka,WR,39,4,1,5,3,39,0,0.128205,38,38,5,0.131579,4,1,0,0,0
+WR:garrettwilson,Garrett Wilson,WR,39,0,1,1,1,38,1,0.026316,38,37,1,0.027027,1,0,0,0,0
+WR:gdortch,G. Dortch,WR,3,0,1,1,0,3,0,0.333333,3,3,1,0.333333,0,0,0,0,1
+WR:georgepickens,George Pickens,WR,39,8,6,14,4,38,1,0.368421,38,37,13,0.351351,14,0,0,0,0
+WR:germiebernard,Germie Bernard,WR,39,5,5,10,1,39,0,0.25641,38,38,10,0.263158,0,0,0,5,5
+WR:hollywoodbrown,Hollywood Brown,WR,8,0,2,2,0,8,0,0.25,8,8,2,0.25,0,0,0,0,2
+WR:ibond,I. Bond,WR,2,1,0,1,0,2,0,0.5,2,2,1,0.5,0,0,0,0,1
+WR:isaacteslaa,Isaac TeSlaa,WR,39,3,3,6,0,39,0,0.153846,38,38,6,0.157895,0,0,0,6,0
+WR:jahandotson,Jahan Dotson,WR,5,1,0,1,0,5,0,0.2,5,5,1,0.2,0,0,0,0,1
+WR:jalencoker,Jalen Coker,WR,39,1,4,5,4,37,2,0.135135,38,36,5,0.138889,0,0,5,0,0
+WR:jalenmcmillan,Jalen McMillan,WR,39,6,0,6,0,38,1,0.157895,38,37,6,0.162162,0,0,4,2,0
+WR:jalennailor,Jalen Nailor,WR,39,3,4,7,0,38,1,0.184211,38,37,7,0.189189,0,0,0,7,0
+WR:jamarrchase,Ja'Marr Chase,WR,39,6,6,12,2,39,0,0.307692,38,38,12,0.315789,12,0,0,0,0
+WR:jamesonwilliams,Jameson Williams,WR,39,8,5,13,3,39,0,0.333333,38,38,12,0.315789,4,9,0,0,0
+WR:jauanjennings,Jauan Jennings,WR,39,1,1,2,3,38,1,0.052632,38,37,2,0.054054,0,0,1,1,0
+WR:jaxonsmithnjigba,Jaxon Smith-Njigba,WR,39,7,5,12,3,39,0,0.307692,38,38,11,0.289474,12,0,0,0,0
+WR:jaydenhiggins,Jayden Higgins,WR,35,2,1,3,2,35,0,0.085714,34,34,3,0.088235,0,0,2,0,1
+WR:jaydenreed,Jayden Reed,WR,39,4,1,5,3,39,0,0.128205,38,38,5,0.131579,0,5,0,0,0
+WR:jaylenwaddle,Jaylen Waddle,WR,39,1,1,2,5,39,0,0.051282,38,38,2,0.052632,1,1,0,0,0
+WR:jaylinnoel,Jaylin Noel,WR,30,4,3,7,3,30,0,0.233333,30,30,7,0.233333,0,0,0,0,7
+WR:jbech,J. Bech,WR,5,0,0,0,1,5,0,0.0,4,4,0,0.0,0,0,0,0,0
+WR:jhornjr,J. Horn Jr.,WR,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:jjeudy,J. Jeudy,WR,39,2,3,5,5,39,0,0.128205,38,38,5,0.131579,0,0,0,3,2
+WR:jlane,J. Lane,WR,12,0,1,1,1,12,0,0.083333,12,12,1,0.083333,0,0,0,0,1
+WR:jmetchieiii,J. Metchie III,WR,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:jmeyers,J. Meyers,WR,39,6,2,8,2,39,0,0.205128,38,38,8,0.210526,0,0,8,0,0
+WR:jmichaelsturdivant,J. Michael Sturdivant,WR,2,0,1,1,0,2,0,0.5,2,2,1,0.5,0,0,0,0,1
+WR:jmingo,J. Mingo,WR,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:jordanaddison,Jordan Addison,WR,39,5,5,10,3,39,0,0.25641,38,38,10,0.263158,0,5,5,0,0
+WR:jordyntyson,Jordyn Tyson,WR,39,2,2,4,1,39,0,0.102564,38,38,4,0.105263,0,3,0,1,0
+WR:joshdowns,Josh Downs,WR,39,5,2,7,3,37,2,0.189189,38,36,7,0.194444,0,5,2,0,0
+WR:jsmithschuster,J. Smith-Schuster,WR,2,0,0,0,0,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+WR:jtolbert,J. Tolbert,WR,9,1,0,1,0,9,0,0.111111,9,9,1,0.111111,0,0,0,0,1
+WR:justinjefferson,Justin Jefferson,WR,39,1,2,3,2,39,0,0.076923,38,38,3,0.078947,3,0,0,0,0
+WR:jwalker,J. Walker,WR,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:kalifraymond,Kalif Raymond,WR,7,0,1,1,2,7,0,0.142857,7,7,1,0.142857,0,0,0,0,1
+WR:kayshonboutte,Kayshon Boutte,WR,39,5,1,6,2,38,1,0.157895,38,37,5,0.135135,0,0,0,1,5
+WR:kcconcepcion,KC Concepcion,WR,39,4,2,6,4,39,0,0.153846,38,38,5,0.131579,0,0,6,0,0
+WR:kcoleman,K. Coleman ...,WR,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:keallen,Ke. Allen,WR,22,1,0,1,2,21,1,0.047619,21,20,1,0.05,0,0,0,0,1
+WR:kendrickbourne,Kendrick Bourne,WR,5,0,0,0,1,5,0,0.0,4,4,0,0.0,0,0,0,0,0
+WR:keoncoleman,Keon Coleman,WR,37,2,0,2,3,37,0,0.054054,36,36,2,0.055556,0,0,0,0,2
+WR:khalilshakir,Khalil Shakir,WR,39,1,3,4,5,39,0,0.102564,38,38,4,0.105263,0,0,4,0,0
+WR:klambertsmith,K. Lambert-Smith,WR,2,0,0,0,0,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+WR:kturpin,K. Turpin,WR,3,0,0,0,1,3,0,0.0,3,3,0,0.0,0,0,0,0,0
+WR:kwilliams,K. Williams,WR,3,1,0,1,0,3,0,0.333333,3,3,1,0.333333,0,0,0,0,1
+WR:laddmcconkey,Ladd McConkey,WR,39,2,3,5,2,38,1,0.131579,38,37,5,0.135135,5,0,0,0,0
+WR:lburdeniii,L. Burden III,WR,39,4,6,10,4,39,0,0.25641,38,38,10,0.263158,8,2,0,0,0
+WR:lmccaffrey,L. McCaffrey,WR,3,1,1,2,0,3,0,0.666667,3,3,2,0.666667,0,0,0,0,2
+WR:makailemon,Makai Lemon,WR,39,0,5,5,4,39,0,0.128205,38,38,5,0.131579,0,4,1,0,0
+WR:malachifields,Malachi Fields,WR,32,1,3,4,2,32,0,0.125,31,31,4,0.129032,0,0,0,0,4
+WR:malikbenson,Malik Benson,WR,3,0,0,0,0,3,0,0.0,2,2,0,0.0,0,0,0,0,0
+WR:maliknabers,Malik Nabers,WR,39,1,4,5,6,39,0,0.128205,38,38,5,0.131579,5,0,0,0,0
+WR:malikwashington,Malik Washington,WR,39,1,0,1,2,38,1,0.026316,38,37,1,0.027027,0,0,0,1,0
+WR:marvinharrisonjr,Marvin Harrison Jr.,WR,39,3,1,4,1,39,0,0.102564,38,38,4,0.105263,0,4,0,0,0
+WR:matthewgolden,Matthew Golden,WR,39,9,5,14,2,37,2,0.378378,38,36,14,0.388889,0,2,12,0,0
+WR:mfosterjr,M. Foster Jr.,WR,1,0,1,1,0,1,0,1.0,1,1,1,1.0,0,0,0,0,1
+WR:mhollins,M. Hollins,WR,6,1,0,1,0,6,0,0.166667,6,6,1,0.166667,0,0,0,0,1
+WR:michaelpittmanjr,Michael Pittman Jr.,WR,39,2,2,4,2,39,0,0.102564,38,38,4,0.105263,0,1,3,0,0
+WR:mikeevans,Mike Evans,WR,39,2,4,6,2,39,0,0.153846,38,38,6,0.157895,1,5,0,0,0
+WR:mmimsjr,M. Mims Jr.,WR,6,0,1,1,0,6,0,0.166667,6,6,1,0.166667,0,0,0,0,1
+WR:mtinsley,M. Tinsley,WR,2,0,0,0,0,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+WR:mwilson,M. Wilson,WR,39,2,3,5,1,39,0,0.128205,38,38,5,0.131579,0,4,1,0,0
+WR:nicocollins,Nico Collins,WR,39,6,4,10,5,39,0,0.25641,38,38,10,0.263158,10,0,0,0,0
+WR:obeckhamjr,O. Beckham Jr.,WR,8,1,0,1,1,8,0,0.125,7,7,0,0.0,0,0,0,0,1
+WR:omarcooperjr,Omar Cooper Jr.,WR,39,2,6,8,3,39,0,0.205128,38,38,7,0.184211,0,0,2,6,0
+WR:ozaccheaus,O. Zaccheaus,WR,2,0,1,1,0,2,0,0.5,2,2,1,0.5,0,0,0,0,1
+WR:patbryant,Pat Bryant,WR,33,4,3,7,6,32,1,0.21875,32,31,7,0.225806,0,0,0,3,4
+WR:pukanacua,Puka Nacua,WR,39,1,0,1,5,39,0,0.025641,38,38,1,0.026316,1,0,0,0,0
+WR:pwashington,P. Washington,WR,39,2,1,3,4,39,0,0.076923,38,38,3,0.078947,0,3,0,0,0
+WR:qjohnston,Q. Johnston,WR,39,2,2,4,3,38,1,0.105263,38,37,4,0.108108,0,4,0,0,0
+WR:rasheerice,Rashee Rice,WR,39,5,1,6,6,39,0,0.153846,38,38,6,0.157895,6,0,0,0,0
+WR:rashidshaheed,Rashid Shaheed,WR,39,3,2,5,3,38,1,0.131579,38,37,5,0.135135,0,0,4,1,0
+WR:rashodbateman,Rashod Bateman,WR,26,1,0,1,7,26,0,0.038462,26,26,1,0.038462,0,0,0,0,1
+WR:rdoubs,R. Doubs,WR,39,1,3,4,3,39,0,0.102564,38,38,4,0.105263,0,0,4,0,0
+WR:rickypearsall,Ricky Pearsall,WR,31,1,4,5,1,31,0,0.16129,30,30,5,0.166667,0,1,3,1,0
+WR:romeodunze,Rome Odunze,WR,39,2,2,4,4,39,0,0.102564,38,38,4,0.105263,0,4,0,0,0
+WR:rwilson,R. Wilson,WR,2,0,0,0,1,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+WR:ryanflournoy,Ryan Flournoy,WR,39,4,3,7,5,39,0,0.179487,38,38,7,0.184211,0,0,0,7,0
+WR:savionwilliams,Savion Williams,WR,2,0,0,0,0,2,0,0.0,2,2,0,0.0,0,0,0,0,0
+WR:sbell,S. Bell,WR,6,0,0,0,1,6,0,0.0,6,6,0,0.0,0,0,0,0,0
+WR:sdiggs,S. Diggs,WR,39,3,1,4,2,39,0,0.102564,38,38,4,0.105263,0,0,3,1,0
+WR:tankdell,Tank Dell,WR,39,3,2,5,2,39,0,0.128205,38,38,4,0.105263,0,0,0,3,2
+WR:tatwell,T. Atwell,WR,1,0,0,0,0,1,0,0.0,1,1,0,0.0,0,0,0,0,0
+WR:tedhurstiii,Ted Hurst III,WR,38,5,5,10,2,38,0,0.263158,37,37,10,0.27027,0,0,0,0,10
+WR:teehiggins,Tee Higgins,WR,39,3,6,9,4,39,0,0.230769,38,38,9,0.236842,9,0,0,0,0
+WR:terrymclaurin,Terry McLaurin,WR,39,1,4,5,2,39,0,0.128205,38,38,5,0.131579,3,2,0,0,0
+WR:tetairoamcmillan,Tetairoa McMillan,WR,39,3,6,9,3,39,0,0.230769,38,38,9,0.236842,8,1,0,0,0
+WR:tfranklin,T. Franklin,WR,34,1,2,3,2,34,0,0.088235,33,33,3,0.090909,0,0,0,0,3
+WR:thunter,T. Hunter,WR,39,2,0,2,6,39,0,0.051282,38,38,2,0.052632,0,0,0,2,0
+WR:tjohnson,T. Johnson,WR,1,0,1,1,0,1,0,1.0,1,1,1,1.0,0,0,0,0,1
+WR:toryhorton,Tory Horton,WR,24,2,0,2,2,24,0,0.083333,23,23,2,0.086957,0,0,0,0,2
+WR:treharris,Tre' Harris,WR,39,2,3,5,2,38,1,0.131579,38,37,5,0.135135,0,0,0,4,1
+WR:ttucker,T. Tucker,WR,39,6,7,13,6,39,0,0.333333,38,38,12,0.315789,0,0,1,12,0
+WR:tyhill,Ty. Hill,WR,31,1,1,2,1,31,0,0.064516,30,30,2,0.066667,0,0,0,0,2
+WR:tyquanthornton,Tyquan Thornton,WR,24,4,0,4,0,24,0,0.166667,24,24,4,0.166667,0,0,0,0,4
+WR:wrobinson,W. Robinson,WR,39,2,1,3,2,39,0,0.076923,38,38,3,0.078947,0,0,3,0,0
+WR:xavierworthy,Xavier Worthy,WR,39,0,2,2,2,39,0,0.051282,38,38,2,0.052632,0,0,2,0,0
+WR:xhutchinson,X. Hutchinson,WR,4,0,0,0,0,4,0,0.0,4,4,0,0.0,0,0,0,0,0
+WR:xlegette,X. Legette,WR,5,0,0,0,0,5,0,0.0,5,5,0,0.0,0,0,0,0,0
+WR:zachariahbranch,Zachariah Branch,WR,39,3,4,7,1,39,0,0.179487,38,38,7,0.184211,0,0,0,3,4
+WR:zavionthomas,Zavion Thomas,WR,11,1,1,2,0,11,0,0.181818,10,10,2,0.2,0,0,0,0,2
+WR:zayflowers,Zay Flowers,WR,39,2,6,8,6,39,0,0.205128,38,38,7,0.184211,8,0,0,0,0

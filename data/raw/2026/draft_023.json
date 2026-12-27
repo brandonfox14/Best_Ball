@@ -1,0 +1,297 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 23,
+  "draft_date": "2026-07-17",
+  "my_slot": 11,
+  "my_final_rank": 11,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 1,
+  "second_slot_reported": 8,
+  "third_slot": null,
+  "third_slot_status": "unknown",
+  "third_points": 1996.92,
+  "scores": [
+    {
+      "slot": 11,
+      "username": "bfox_14",
+      "rank_reported": 11,
+      "total": 1630.8,
+      "weekly_points": [
+        136,
+        107,
+        112,
+        115,
+        112,
+        122,
+        109,
+        113,
+        104,
+        98,
+        99,
+        147,
+        120,
+        130
+      ],
+      "weekly_ranks": [
+        7,
+        10,
+        10,
+        10,
+        10,
+        8,
+        9,
+        9,
+        9,
+        10,
+        10,
+        5,
+        7,
+        6
+      ]
+    },
+    {
+      "slot": 1,
+      "username": "ramtor",
+      "rank_reported": 1,
+      "total": 2219.74,
+      "weekly_points": [
+        156,
+        147,
+        152,
+        138,
+        199,
+        129,
+        127,
+        176,
+        108,
+        234,
+        144,
+        198,
+        129,
+        178
+      ],
+      "weekly_ranks": [
+        5,
+        4,
+        4,
+        5,
+        1,
+        3,
+        7,
+        2,
+        8,
+        1,
+        3,
+        1,
+        5,
+        2
+      ]
+    },
+    {
+      "slot": 8,
+      "username": "MossBoss84",
+      "rank_reported": 2,
+      "total": 2047.56,
+      "weekly_points": [
+        186,
+        142,
+        143,
+        185,
+        151,
+        127,
+        171,
+        129,
+        130,
+        110,
+        111,
+        149,
+        126,
+        180
+      ],
+      "weekly_ranks": [
+        2,
+        6,
+        8,
+        2,
+        4,
+        6,
+        2,
+        6,
+        5,
+        9,
+        8,
+        4,
+        6,
+        1
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "early RB impact / core strength",
+      "subject": "Jahmyr Gibbs / slot 1",
+      "text": "Gibbs win. Might have been able to win without Gibbs too. Strong core"
+    },
+    {
+      "category": "core balance",
+      "subject": "Slot 8",
+      "text": "Pick 8 did great with core balance"
+    },
+    {
+      "category": "injuries / draft misses",
+      "subject": "Slot 11",
+      "text": "Injuries and busts did not give this team a chance"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Third-place total supplied with no slot, username or weekly scores; preserve as unassigned result. Injury/bust and Gibbs counterfactual statements are user observations, not independently verified."
+  ],
+  "my_adp": [
+    10.8,
+    12.2,
+    34.5,
+    37.9,
+    59.1,
+    67.1,
+    77.4,
+    74.8,
+    103.2,
+    111.1,
+    135.1,
+    137.7,
+    145.7,
+    147.4,
+    167.5,
+    194.4,
+    191.0,
+    207.7,
+    215.6,
+    222.5
+  ],
+  "users": [
+    "ramtor",
+    "rickross24",
+    "bellsays",
+    "greenthum...",
+    "jasongriff",
+    "hyside",
+    "Scr0ll0",
+    "MossBoss84",
+    "bertminatti",
+    "dewittDFS",
+    "bfox_14",
+    "jtobias69"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      7,
+      4
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      4,
+      10,
+      3
+    ],
+    [
+      3,
+      6,
+      9,
+      2
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ]
+  ]
+}

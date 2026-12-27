@@ -1,0 +1,16 @@
+{
+  "season": 2026,
+  "round": 2,
+  "nfl_week": 15,
+  "reported_portfolio_entries": 15,
+  "source": "User supplied Round 2 DraftKings comparison screenshots",
+  "score_status": "PMR 0; displayed games final; contest still marked IN PROGRESS",
+  "opponent_selection": "If portfolio is first, opponent is second; otherwise opponent is first.",
+  "advancement_rule": "Only first place moves on to Round 3.",
+  "data_notes": [
+    "14 comparisons supplied of 15 stated entries; one comparison missing.",
+    "Opponent draft rounds, original draft slots, and original draft-room finishes are unknown and must not be inferred.",
+    "Player labels are normalized to draft-board abbreviations for matching; abbreviated names may remain unresolved.",
+    "Displayed winnings are snapshot values, not verified settled payout."
+  ]
+}

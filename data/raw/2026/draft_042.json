@@ -1,0 +1,317 @@
+{
+  "season": 2026,
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "draft_id": 42,
+  "draft_date": "2026-09-04",
+  "my_slot": 7,
+  "my_final_rank": 2,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 1,
+  "second_slot_reported": 7,
+  "third_slot": 2,
+  "third_slot_status": "reported",
+  "third_points": 1966.4,
+  "scores": [
+    {
+      "slot": 7,
+      "username": "bfox_14",
+      "rank_reported": 2,
+      "total": 1982.44,
+      "weekly_points": [
+        124,
+        135,
+        154,
+        134,
+        141,
+        149,
+        185,
+        200,
+        97,
+        169,
+        83,
+        157,
+        80,
+        168
+      ],
+      "weekly_ranks": [
+        11,
+        7,
+        3,
+        7,
+        7,
+        1,
+        1,
+        1,
+        12,
+        3,
+        12,
+        2,
+        12,
+        1
+      ]
+    },
+    {
+      "slot": 1,
+      "username": "Scales",
+      "rank_reported": 1,
+      "total": 2051.7,
+      "weekly_points": [
+        135,
+        112,
+        178,
+        125,
+        177,
+        133,
+        124,
+        147,
+        120,
+        166,
+        141,
+        217,
+        138,
+        132
+      ],
+      "weekly_ranks": [
+        7,
+        10,
+        1,
+        10,
+        1,
+        3,
+        7,
+        4,
+        6,
+        4,
+        2,
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "slot": 2,
+      "username": "Beltz",
+      "rank_reported": 3,
+      "total": 1966.4,
+      "weekly_points": [
+        182,
+        117,
+        146,
+        183,
+        152,
+        111,
+        161,
+        109,
+        118,
+        103,
+        148,
+        154,
+        132,
+        144
+      ],
+      "weekly_ranks": [
+        1,
+        9,
+        5,
+        1,
+        6,
+        10,
+        2,
+        11,
+        9,
+        9,
+        1,
+        4,
+        4,
+        5
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "availability",
+      "subject": "A.J. Brown",
+      "text": "Brown injured a fair amount"
+    },
+    {
+      "category": "RB performance",
+      "subject": "TreVeyon Henderson",
+      "text": "Henderson a bad pick"
+    },
+    {
+      "category": "roster evaluation",
+      "subject": "Draft 42",
+      "text": "Otherwise all around a good team"
+    },
+    {
+      "category": "early RB impact",
+      "subject": "Jahmyr Gibbs / slot 1",
+      "text": "Gibbs won"
+    },
+    {
+      "category": "roster construction / QB",
+      "subject": "Slot 2 / Beltz",
+      "text": "Pick 2 aggressive with RB and WR and it hurt late. Did have a strong core. QB is what lost the playoff position"
+    },
+    {
+      "category": "final-week lineup",
+      "subject": "Trevor Lawrence / Bhayshul Tuten / Chris Rodriguez Jr. / Brenton Strange",
+      "text": "Tlaw, Tuten, C rod, and strange not part of the final week. Locked in the moving on prior to final game."
+    },
+    {
+      "category": "advancement",
+      "subject": "Draft 42",
+      "text": "Secured the moving on with week 14."
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Board uses player headshots instead of prior rookie logos; visible logo counts do not measure rookie exposure. User-provided short standings names correspond to Scales21 and beltz462."
+  ],
+  "my_adp": [
+    5.5,
+    17.5,
+    34.4,
+    39.4,
+    53.6,
+    67.4,
+    84.9,
+    88.2,
+    91.3,
+    101.2,
+    126.1,
+    127.4,
+    151.1,
+    171.6,
+    169.8,
+    176.9,
+    192.1,
+    213.9,
+    221.1,
+    228.4
+  ],
+  "users": [
+    "Scales21",
+    "beltz462",
+    "BuckyRules",
+    "StickyKush",
+    "PolaPengu",
+    "Jeremy0884",
+    "bfox_14",
+    "ravensfan9...",
+    "blachybuck...",
+    "jcamp2",
+    "maximafre...",
+    "sudby45"
+  ],
+  "reported_roster_counts": [
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      2,
+      8,
+      8,
+      2
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      7,
+      4
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      7,
+      5
+    ],
+    [
+      3,
+      5,
+      8,
+      4
+    ],
+    [
+      3,
+      5,
+      10,
+      2
+    ]
+  ]
+}

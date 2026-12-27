@@ -1,0 +1,323 @@
+{
+  "season": 2026,
+  "draft_id": 10,
+  "draft_date": "2026-06-13",
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "my_slot": 1,
+  "my_final_rank": 2,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 5,
+  "second_slot_reported": 1,
+  "third_slot": 12,
+  "third_slot_status": "reported",
+  "third_points": 1925.94,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores": [
+    {
+      "slot": 1,
+      "username": "bfox_14",
+      "rank_reported": 2,
+      "total": 2020.74,
+      "weekly_points": [
+        137,
+        158,
+        180,
+        141,
+        208,
+        116,
+        149,
+        137,
+        130,
+        156,
+        121,
+        146,
+        103,
+        134
+      ],
+      "weekly_ranks": [
+        8,
+        2,
+        1,
+        7,
+        1,
+        6,
+        4,
+        5,
+        5,
+        2,
+        7,
+        6,
+        8,
+        5
+      ]
+    },
+    {
+      "slot": 5,
+      "username": "tmcgraw",
+      "rank_in_weekly_heading": 1,
+      "total": 2106.16,
+      "weekly_points": [
+        181,
+        176,
+        176,
+        125,
+        152,
+        101,
+        144,
+        155,
+        174,
+        138,
+        137,
+        172,
+        102,
+        167
+      ],
+      "weekly_ranks": [
+        1,
+        1,
+        2,
+        10,
+        2,
+        12,
+        3,
+        4,
+        1,
+        8,
+        2,
+        2,
+        10,
+        1
+      ]
+    },
+    {
+      "slot": 12,
+      "username": "connerr25",
+      "rank_in_weekly_heading": 3,
+      "total": 1925.94,
+      "weekly_points": [
+        133,
+        111,
+        133,
+        198,
+        133,
+        108,
+        156,
+        169,
+        102,
+        93,
+        148,
+        165,
+        140,
+        131
+      ],
+      "weekly_ranks": [
+        9,
+        10,
+        7,
+        1,
+        7,
+        10,
+        3,
+        3,
+        9,
+        11,
+        1,
+        3,
+        2,
+        7
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "early RB impact",
+      "subject": "Jahmyr Gibbs / my roster",
+      "text": "Gibbs carried pick 1 (me)"
+    },
+    {
+      "category": "rookie draft timing",
+      "subject": "Jeremiyah Love / rookie RBs and WRs",
+      "text": "Love was not worth it. Drop Rookie RBs in top 100 by a full round. Rookie WR will be solid, dont expect their value to show until after bye week."
+    },
+    {
+      "category": "injury/early production",
+      "subject": "Davante Adams",
+      "text": "Adams dealt with injuries but started solid."
+    },
+    {
+      "category": "WR value",
+      "subject": "Matthew Golden",
+      "text": "Golden was massive"
+    },
+    {
+      "category": "TE opportunity cost",
+      "subject": "My roster",
+      "text": "Over spent on TEs"
+    },
+    {
+      "category": "QB availability",
+      "subject": "Caleb Williams / Jared Goff / C.J. Stroud",
+      "text": "QBs all played which helped"
+    },
+    {
+      "category": "preferred team structure",
+      "subject": "Slot 5 / tmcgraw",
+      "text": "Pick 5 is exactly how I wanted my drafts to go. Middle 6 TEs and QBs with starting great depth with RBs and WRs for first 7 picks."
+    },
+    {
+      "category": "QB succession hypothesis",
+      "subject": "Slot 12 / Fernando Mendoza",
+      "text": "Pick 12 was solid. Mendoza wasn't starting until week 10 or whatever but thats what I kinda think qbs should be. 2 great and 1 that you hope will start week 10 and later. Unless the qb is injured to start then get a vet that will start early and get benched or injured."
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "My roster is second place; weekly results entered once. Rookie timing, QB succession, player injuries and individual production are user observations/hypotheses, not confirmed by player-week scoring; Mendoza's start week is approximate.",
+    "Winner's score list has no comma between weeks 13 and 14; interpreted as 102 (10), 167 (1)."
+  ],
+  "my_adp": [
+    1.2,
+    24.5,
+    27.2,
+    46.5,
+    51.3,
+    62.0,
+    69.0,
+    97.0,
+    92.9,
+    114.7,
+    102.9,
+    139.0,
+    149.2,
+    170.9,
+    171.7,
+    196.2,
+    199.0,
+    204.2,
+    209.6,
+    227.7
+  ],
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "users": [
+    "bfox_14",
+    "rxbeer79",
+    "Vuldeo",
+    "lionsjunkie1",
+    "tmcgraw",
+    "arsenal221",
+    "hare37",
+    "jbdawson",
+    "BlackDiam...",
+    "sbthomas12",
+    "joelavode1...",
+    "connerr25"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      2,
+      7,
+      7,
+      4
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      4,
+      5,
+      8,
+      3
+    ],
+    [
+      3,
+      4,
+      9,
+      4
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ]
+  ]
+}

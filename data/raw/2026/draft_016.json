@@ -1,0 +1,345 @@
+{
+  "season": 2026,
+  "draft_id": 16,
+  "draft_date": "2026-07-10",
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "my_slot": 8,
+  "my_final_rank": 5,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 3,
+  "second_slot_reported": 7,
+  "third_slot": 2,
+  "third_slot_status": "reported",
+  "third_points": 2002.02,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores": [
+    {
+      "slot": 8,
+      "username": "bfox_14",
+      "rank_reported": 5,
+      "total": 1878.26,
+      "weekly_points": [
+        168,
+        137,
+        124,
+        134,
+        166,
+        117,
+        124,
+        144,
+        166,
+        97,
+        78,
+        150,
+        125,
+        141
+      ],
+      "weekly_ranks": [
+        4,
+        5,
+        7,
+        7,
+        1,
+        6,
+        5,
+        4,
+        2,
+        10,
+        10,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "slot": 3,
+      "username": "pspitalnic",
+      "rank_in_weekly_heading": 1,
+      "total": 2122.64,
+      "weekly_points": [
+        138,
+        134,
+        179,
+        156,
+        154,
+        128,
+        181,
+        161,
+        143,
+        188,
+        116,
+        125,
+        163,
+        150
+      ],
+      "weekly_ranks": [
+        8,
+        7,
+        2,
+        4,
+        3,
+        2,
+        1,
+        2,
+        3,
+        2,
+        5,
+        7,
+        1,
+        2
+      ]
+    },
+    {
+      "slot": 7,
+      "username": "WaveHead23",
+      "rank_in_weekly_heading": 2,
+      "total": 2081.54,
+      "weekly_points": [
+        187,
+        158,
+        149,
+        179,
+        94,
+        105,
+        177,
+        184,
+        173,
+        112,
+        89,
+        192,
+        141,
+        134
+      ],
+      "weekly_ranks": [
+        1,
+        2,
+        6,
+        2,
+        9,
+        10,
+        2,
+        1,
+        1,
+        7,
+        9,
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "slot": 2,
+      "username": "lachyboy",
+      "rank_in_weekly_heading": 3,
+      "total": 2002.02,
+      "weekly_points": [
+        178,
+        130,
+        152,
+        131,
+        156,
+        98,
+        93,
+        157,
+        108,
+        193,
+        158,
+        179,
+        117,
+        147
+      ],
+      "weekly_ranks": [
+        2,
+        9,
+        5,
+        7,
+        2,
+        11,
+        9,
+        3,
+        6,
+        1,
+        2,
+        2,
+        2,
+        3
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "roster construction",
+      "subject": "My roster",
+      "text": "All around solid team"
+    },
+    {
+      "category": "WR value",
+      "subject": "Jauan Jennings",
+      "text": "Jennings again was a terrible pick"
+    },
+    {
+      "category": "core / QB / TE strategy",
+      "subject": "Slot 3 / pspitalnic",
+      "text": "Pick 3 had a strong core, did not care about TEs, 3 starting QBs"
+    },
+    {
+      "category": "core / QB / TE strategy",
+      "subject": "Slot 7 / WaveHead23",
+      "text": "Pick 7 did not miss on any of its first picks. Went earlier with Qbs but they were top QBs, but also did not care about TEs"
+    },
+    {
+      "category": "roster production",
+      "subject": "My roster",
+      "text": "Was a solid team that just didnt perform for me"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "All four season totals and weekly snapshots entered as supplied. Player production, starting QB status and pick quality are user observations pending individual weekly scoring."
+  ],
+  "my_adp": [
+    8.5,
+    16.9,
+    34.6,
+    45.1,
+    54.7,
+    60.4,
+    77.4,
+    83.6,
+    102.8,
+    113.2,
+    128.3,
+    135.2,
+    153.3,
+    164.9,
+    176.3,
+    193.7,
+    220.2,
+    227.4,
+    228.4,
+    229.3
+  ],
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "users": [
+    "iwardezzy...",
+    "lachyboy",
+    "pspitalnic",
+    "lembo32",
+    "sreenannu",
+    "SuperTrojan4",
+    "WaveHead23",
+    "bfox_14",
+    "umarmarduty",
+    "Amac1991",
+    "hare37",
+    "restuccb"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      6,
+      5
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      7,
+      8,
+      2
+    ],
+    [
+      3,
+      4,
+      10,
+      3
+    ],
+    [
+      2,
+      7,
+      8,
+      3
+    ],
+    [
+      2,
+      4,
+      11,
+      3
+    ],
+    [
+      3,
+      6,
+      9,
+      2
+    ]
+  ]
+}

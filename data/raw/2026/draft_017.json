@@ -1,0 +1,340 @@
+{
+  "season": 2026,
+  "draft_id": 17,
+  "draft_date": "2026-07-11",
+  "contest": "NFL Best Ball $20M Millionaire [$3M to 1st] (Tournament)",
+  "entry_fee": 25,
+  "my_slot": 7,
+  "my_final_rank": 5,
+  "my_rank_status": "reported",
+  "winner_slot_reported": 3,
+  "second_slot_reported": 10,
+  "third_slot": 6,
+  "third_slot_status": "reported",
+  "third_points": 1918.38,
+  "weekly_precision": "rounded down to whole points; final total collected separately at end; weekly snapshots may precede final score",
+  "scores": [
+    {
+      "slot": 7,
+      "username": "bfox_14",
+      "rank_reported": 5,
+      "total": 1802.7,
+      "weekly_points": [
+        156,
+        130,
+        113,
+        136,
+        156,
+        142,
+        115,
+        131,
+        136,
+        108,
+        107,
+        122,
+        89,
+        154
+      ],
+      "weekly_ranks": [
+        2,
+        6,
+        11,
+        8,
+        3,
+        3,
+        9,
+        6,
+        3,
+        9,
+        8,
+        10,
+        9,
+        2
+      ]
+    },
+    {
+      "slot": 3,
+      "username": "vish9",
+      "rank_in_weekly_heading": 1,
+      "total": 2276.32,
+      "weekly_points": [
+        140,
+        149,
+        169,
+        163,
+        131,
+        128,
+        169,
+        183,
+        139,
+        207,
+        165,
+        186,
+        147,
+        195
+      ],
+      "weekly_ranks": [
+        7,
+        3,
+        1,
+        3,
+        8,
+        6,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "slot": 10,
+      "username": "freethang66",
+      "rank_in_weekly_heading": 2,
+      "total": 1936.82,
+      "weekly_points": [
+        145,
+        162,
+        143,
+        149,
+        86,
+        137,
+        150,
+        166,
+        126,
+        133,
+        172,
+        137,
+        75,
+        150
+      ],
+      "weekly_ranks": [
+        6,
+        1,
+        4,
+        5,
+        12,
+        5,
+        3,
+        2,
+        5,
+        5,
+        1,
+        5,
+        12,
+        4
+      ]
+    },
+    {
+      "slot": 6,
+      "username": "DNahoo11",
+      "rank_in_weekly_heading": 3,
+      "total": 1918.38,
+      "weekly_points": [
+        174,
+        153,
+        134,
+        174,
+        152,
+        113,
+        164,
+        118,
+        102,
+        124,
+        130,
+        127,
+        95,
+        152
+      ],
+      "weekly_ranks": [
+        1,
+        2,
+        6,
+        1,
+        5,
+        7,
+        2,
+        9,
+        11,
+        7,
+        4,
+        8,
+        7,
+        3
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "category": "availability / player value",
+      "subject": "Jayden Daniels / Terry McLaurin / Jauan Jennings / Oronde Gadsden II",
+      "text": "Same issues as other teams. JD5 and mclaurin injuries. Jennings and Gadsden terrible"
+    },
+    {
+      "category": "core construction",
+      "subject": "Slot 3 / vish9",
+      "text": "Pick 3 amazing core."
+    },
+    {
+      "category": "late-round value",
+      "subject": "Slot 10 / freethang66",
+      "text": "Pick 10 had strong later on picks"
+    },
+    {
+      "category": "NFL team concentration / QB value",
+      "subject": "Slot 6 / Detroit Lions / Jared Goff",
+      "text": "Pick 6 went too heavy on the lions it looks like. Goff not a strong enough qb to rely on"
+    }
+  ],
+  "additional_list_raw": "",
+  "quality_notes": [
+    "Third-place week 5 written 152 5); interpreted as 152 points, rank 5. Player injuries, value judgments and reliance on Detroit are user observations pending individual weekly scoring."
+  ],
+  "my_adp": [
+    8.5,
+    16.9,
+    28.6,
+    45.1,
+    60.6,
+    69.1,
+    77.4,
+    86.3,
+    110.1,
+    115.7,
+    132.2,
+    147.5,
+    153.4,
+    164.9,
+    169.1,
+    193.6,
+    188.0,
+    226.8,
+    202.2,
+    229.1
+  ],
+  "team_byes": {
+    "ARI": 14,
+    "ATL": 11,
+    "BAL": 13,
+    "BUF": 7,
+    "CAR": 5,
+    "CHI": 10,
+    "CIN": 6,
+    "CLE": 11,
+    "DAL": 14,
+    "DEN": 10,
+    "DET": 6,
+    "GB": 11,
+    "HOU": 8,
+    "IND": 13,
+    "JAX": 7,
+    "KC": 5,
+    "LAC": 7,
+    "LAR": 11,
+    "LV": 13,
+    "MIA": 6,
+    "MIN": 6,
+    "NE": 11,
+    "NO": 8,
+    "NYG": 8,
+    "NYJ": 13,
+    "PHI": 10,
+    "PIT": 9,
+    "SEA": 11,
+    "SF": 8,
+    "TB": 10,
+    "TEN": 9,
+    "WAS": 7
+  },
+  "users": [
+    "Rgupta201...",
+    "Bluestar22",
+    "vish9",
+    "MattDMC",
+    "Bhokkevin",
+    "DNahoo11",
+    "bfox_14",
+    "mcarls02",
+    "TONYGRU...",
+    "freethang66",
+    "meburkhart",
+    "jcleachman"
+  ],
+  "reported_roster_counts": [
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      3,
+      6,
+      7,
+      4
+    ],
+    [
+      3,
+      6,
+      8,
+      3
+    ],
+    [
+      4,
+      7,
+      6,
+      3
+    ],
+    [
+      2,
+      6,
+      10,
+      2
+    ],
+    [
+      3,
+      7,
+      7,
+      3
+    ],
+    [
+      3,
+      5,
+      9,
+      3
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ],
+    [
+      3,
+      5,
+      8,
+      4
+    ],
+    [
+      2,
+      6,
+      9,
+      3
+    ]
+  ]
+}
