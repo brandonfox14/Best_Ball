@@ -1,33 +1,23 @@
 import streamlit as st
-from src import analysis as a
-from src import ui
-
-st.set_page_config(page_title="Structures by Draft | Best Ball",layout="wide")
+from src import analysis as a,ui
 st.title("Structures by Draft")
-r=ui.load()
-dataset,objective,mode,slot,_=ui.controls(r,default_slot=7)
-prior=a.base_rate(dataset,objective);s=a.at_slot(dataset,slot)
-ui.population_caption(s,objective,prior)
-st.subheader(f"Top three historical goal structures — {'all slots' if slot is None else f'pick {slot}'}")
-ui.display_examples(a.observed_examples(s,objective,prior,mode),slot)
-st.subheader("All final goal structures")
-ui.frame(a.goal_table(s,objective,prior,mode=mode))
-st.subheader("Opening-round position results")
-ui.frame(a.aggregate(s,["R1"],objective,prior,mode).rename(columns={"R1":"First-round position"}))
-st.subheader("QB and TE draft timing")
-st.caption("Share of selected historical rosters drafting a QB or TE in each round, plus success counts. These are observations, not instructions to force a premium position.")
-g=a.goal_table(s,objective,prior,mode=mode)
-goals=[None,*[(int(x.Core),int(x.QB),int(x.TE)) for _,x in g.iterrows()]]
-goal=st.selectbox("Filter timing by final goal",goals,format_func=lambda x:"All goal structures" if x is None else a.goal_label(x))
-timing=a.future_premium_table(s,(),objective,prior,goal)
-st.line_chart(timing.set_index("Round")[["QB share","TE share"]])
-ui.frame(timing)
-st.markdown("**Most successful observed QB/TE selection rounds by premium number**")
-st.caption("Each premium is ranked independently; the combined sequence may never have appeared. Use the actual examples above for complete paths.")
-milestones=a.premium_milestones(s,(),objective,prior,goal,mode)
-if slot and not milestones.empty:milestones.insert(2,"Overall pick",[a.overall_pick(slot,int(r)) for r in milestones.Round])
-ui.frame(milestones)
-st.subheader("Observed full draft paths")
-paths=a.path_table(a.goal_subset(s,goal),objective,prior,mode)
-if not paths.empty:paths=paths.drop(columns=["Core/QB/TE path"])
-ui.frame(paths)
+r,obj,mode,slot,minimum=ui.controls(ui.load())
+r=a.at_slot(r,slot);ui.population_caption(r,obj)
+n=st.radio("Opening length",[1,3,5,10],format_func=lambda x:f"First {x} pick"+("s" if x>1 else ""),horizontal=True)
+tab1,tab2=st.tabs(["Exact position strategy","Core / premium timing"])
+for tab,premium in [(tab1,False),(tab2,True)]:
+    with tab:
+        opening=a.opening_table(r,n,obj,mode,minimum,premium=premium)
+        ui.stats_frame(opening,mode,height=390)
+        options=["All openings",*opening.Opening.tolist()]
+        chosen=st.selectbox("Filter to opening",options,key=f"opening_{premium}_{n}")
+        sub=r if chosen=="All openings" else r.loc[r["core_path" if premium else "path"].map(lambda p:" → ".join(p[:n])==chosen)]
+        st.subheader("Final team structure")
+        ui.stats_frame(a.goal_table(sub,obj,mode=mode,exact=not premium,min_support=minimum),mode)
+        st.subheader("Top 3 successful final structures and example draft paths")
+        ui.display_examples(a.observed_examples(sub,obj,mode=mode,exact=not premium,min_support=minimum),slot,mode=mode)
+        if premium:
+            st.subheader("Premium timing by round")
+            ui.frame(a.future_premium_table(sub,(),obj))
+        with st.expander("Best scoring rosters and full draft"):
+            ui.roster_detail(sub,ui.tables()["picks"],key=f"structure_{premium}")

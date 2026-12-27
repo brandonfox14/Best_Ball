@@ -1,29 +1,13 @@
 import streamlit as st
-from src import analysis as a
-from src import ui
-
-st.set_page_config(page_title="Team Structures | Best Ball",layout="wide")
+from src import analysis as a,ui
 st.title("Team Structures")
-r=ui.load()
-dataset,objective,mode,slot,_=ui.controls(r)
-prior=a.base_rate(dataset,objective)
-s=a.at_slot(dataset,slot)
-ui.population_caption(s,objective,prior)
-
-st.subheader("Core / QB / TE goals")
-st.caption("Core = total RB + WR selections. The three-part goal measures roster composition without treating RB and WR as interchangeable lineup starters.")
-g=a.goal_table(s,objective,prior,mode=mode)
-ui.frame(g)
-if not g.empty:
-    chart=g.head(12).set_index("Goal")[["Success rate","Evidence score"]]
-    st.bar_chart(chart,horizontal=True)
-
-st.subheader("RB / WR / QB / TE breakdown")
-st.caption("The same rosters grouped by exact positional counts, including each RB/WR split.")
-ui.frame(a.aggregate(s,["Core","RB","WR","QB","TE"],objective,prior,mode))
-
-st.subheader("How the core was split")
-if not g.empty:
-    goals=[(int(x.Core),int(x.QB),int(x.TE)) for _,x in g.iterrows()]
-    goal=st.selectbox("Goal structure",goals,format_func=a.goal_label)
-    ui.frame(a.aggregate(a.goal_subset(s,goal),["RB","WR"],objective,prior,mode))
+r,obj,mode,slot,minimum=ui.controls(ui.load())
+r=a.at_slot(r,slot);ui.population_caption(r,obj)
+t1,t2=st.tabs(["Exact RB / WR / QB / TE","Core / QB / TE"])
+with t1:
+    st.subheader("Final roster composition")
+    ui.stats_frame(a.goal_table(r,obj,mode=mode,exact=True,min_support=minimum),mode)
+with t2:
+    st.subheader("Core and premium composition")
+    ui.stats_frame(a.goal_table(r,obj,mode=mode,exact=False,min_support=minimum),mode)
+    st.caption("Core combines RB and WR only in this view. Example split is the most frequent split among observed successful rosters (or all rosters when none succeeded).")

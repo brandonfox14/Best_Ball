@@ -1,115 +1,68 @@
-import streamlit as st
 import pandas as pd
-from src import analysis as a
-from src import ui
-
-st.set_page_config(page_title="Draft Assistant | Best Ball",layout="wide")
+import streamlit as st
+from src import analysis as a,ui
 st.title("Draft Assistant")
-r=ui.load()
-dataset,objective,mode,slot,minimum=ui.controls(r,default_slot=7,interactive=True)
-prior=a.base_rate(dataset,objective)
-s=a.at_slot(dataset,slot)
-if "draft_path" not in st.session_state:st.session_state.draft_path=[]
-prefix=tuple(st.session_state.draft_path)
-n=len(prefix)
-st.caption(f"Pick {slot} · 20 rounds · {objective} · {prior:.1%} historical baseline. Changing slot keeps the selected positions so you can compare the same path.")
-c=a.counts(prefix)
-core=c["RB"]+c["WR"]
-x,y,z,w=st.columns(4)
-x.metric("Current pick" if n<20 else "Draft complete",f"R{n+1} · #{a.overall_pick(slot,n+1)}" if n<20 else "20 / 20")
-y.metric("Core",core,help=f"{c['RB']} RB and {c['WR']} WR")
-z.metric("QB",c["QB"]);w.metric("TE",c["TE"])
-
-st.subheader("Your draft")
-with st.container(border=True):
-    if prefix:
-        st.write(" · ".join(f"R{i} {p}" for i,p in enumerate(prefix,1)))
+r,obj,mode,slot,minimum=ui.controls(ui.load(),default_slot=7,interactive=True)
+same=a.at_slot(r,slot)
+if "draft_prefix" not in st.session_state:st.session_state.draft_prefix=[]
+if st.session_state.get("active_slot")!=slot:
+    st.session_state.active_slot=slot;st.session_state.draft_prefix=[]
+prefix=tuple(st.session_state.draft_prefix)
+n=len(prefix);st.subheader(f"Round {n+1} · Overall pick {a.overall_pick(slot,n+1)}" if n<20 else "Draft complete")
+cols=st.columns(6);c=a.counts(prefix)
+for col,(label,value) in zip(cols,[("Drafted",n),("Core",c["RB"]+c["WR"]),("RB",c["RB"]),("WR",c["WR"]),("QB",c["QB"]),("TE",c["TE"])]):col.metric(label,value)
+st.write(" → ".join(prefix) if prefix else "No selections yet.")
+if n:
+    b1,b2=st.columns(2)
+    if b1.button("Undo last pick"):st.session_state.draft_prefix.pop();st.rerun()
+    if b2.button("Reset draft"):st.session_state.draft_prefix=[];st.session_state[f"target_{slot}"]=None;st.rerun()
+if n>=20:
+    st.success(a.actual_label(prefix));st.write("Core / premium structure: "+a.goal_label(a.goal_tuple(prefix)));st.stop()
+goals=sorted(set(r.exact_goal)|set(r.goal),key=lambda g:(len(g),g))
+feasible=[g for g in goals if a.goal_feasible(prefix,g)]
+target_key=f"target_{slot}"
+if st.session_state.get(target_key) is not None and st.session_state[target_key] not in feasible:st.session_state[target_key]=None
+target=st.selectbox("Optional final roster target",[None,*feasible],format_func=lambda g:"No target — explore freely" if g is None else a.goal_label(g),key=target_key)
+st.subheader("Next position — RB and WR are separate")
+res_slot=a.choose_next(same,prefix,obj,min_support=minimum,goal=target,mode=mode)
+res_all=a.choose_next(r,prefix,obj,min_support=minimum,goal=target,mode=mode)
+left,right=st.columns(2)
+with left:ui.next_panel(f"Pick {slot} history",res_slot,mode)
+with right:ui.next_panel("All draft slots",res_all,mode)
+st.subheader("Make your selection")
+for p,col in zip(a.POSITION,st.columns(4)):
+    if col.button(p,disabled=not a.candidate_feasible(prefix,p,target),width="stretch"):
+        st.session_state.draft_prefix.append(p);st.rerun()
+st.subheader("Compare available players by your own rankings")
+st.caption("Optional: rankings are user-supplied. The app compares value against the current overall pick and, within a close rank band, supported positional history. No player projection is inferred.")
+source=st.file_uploader("Upload rankings CSV (Player, Position, Rank)",type="csv")
+try:
+    ranking=pd.read_csv(source) if source is not None else (pd.read_csv(a.DATA.parent/"rankings.csv") if (a.DATA.parent/"rankings.csv").exists() else pd.DataFrame(columns=["Player","Position","Rank"]))
+    if not {"Player","Position","Rank"}.issubset(ranking.columns):raise ValueError("CSV requires Player, Position, Rank.")
+    if not ranking.empty:
+        chosen=st.multiselect("Available candidates",ranking.Player.dropna().unique().tolist())
+        candidates=ranking[ranking.Player.isin(chosen)][["Player","Position","Rank"]]
     else:
-        st.caption("No positions selected. Choose your first pick below.")
-    st.caption(f"{c['RB']} RB / {c['WR']} WR · {20-n} picks remaining")
-    undo,reset=st.columns(2)
-    if undo.button("Undo last pick",disabled=n==0,width="stretch"):
-        st.session_state.draft_path=list(prefix[:-1]);st.rerun()
-    if reset.button("Reset draft",disabled=n==0,width="stretch"):
-        st.session_state.draft_path=[];st.rerun()
-
-# Goal suggestions conditioned on the observed core order/counts.
-st.subheader("Goal structure")
-st.caption("Core combines RB and WR. Final goals must leave enough capacity for two RBs, three WRs, a QB and a TE.")
-gslot_label,gslot=a.goal_context(s,prefix,objective,minimum)
-gall_label,gall=a.goal_context(dataset,prefix,objective,minimum)
-gs=a.goal_table(gslot,objective,prior,prefix,mode)
-ga=a.goal_table(gall,objective,prior,prefix,mode)
-lc,rc=st.columns(2)
-with lc:
-    st.markdown(f"**Pick {slot}**")
-    st.caption(gslot_label)
-    ui.frame(gs.loc[gs.Successes.gt(0)].head(3))
-with rc:
-    st.markdown("**All slots**")
-    st.caption(gall_label)
-    ui.frame(ga.loc[ga.Successes.gt(0)].head(3))
-# Available targets from every observed feasible goal; not limited to sparse cohorts.
-possible=a.goal_table(dataset,objective,prior,prefix,mode)
-target_choices=[None,*[(int(row.Core),int(row.QB),int(row.TE)) for _,row in possible.iterrows()]]
-if st.session_state.get("draft_target") not in target_choices:st.session_state.draft_target=None
-goal=st.selectbox("Optional target structure",target_choices,key="draft_target",format_func=lambda g:"Explore all feasible structures" if g is None else a.goal_label(g),
-                  help="When set, next-position comparisons are restricted to historical rosters with this final goal. The pick buttons also enforce its feasibility.")
-if goal:
-    st.caption(f"Remaining to target: {goal[0]-core} Core · {goal[1]-c['QB']} QB · {goal[2]-c['TE']} TE.")
-    st.caption(f"Your remaining core picks must include at least {max(0,2-c['RB'])} RB and {max(0,3-c['WR'])} WR.")
-
-if n<20:
-    st.subheader(f"Round {n+1}: choose your position")
-    choices=[p for p in a.POSITION if a.candidate_feasible(prefix,p,goal)]
-    if not choices:
-        st.warning("No feasible position under the selected target. Change the target or undo a pick.")
-    else:
-        buttons=st.columns(4)
-        for i,p in enumerate(a.POSITION):
-            if buttons[i].button(p,disabled=p not in choices,key=f"pick_{p}",width="stretch",type="primary" if p in ("RB","WR") else "secondary"):
-                st.session_state.draft_path=list(prefix)+( [p] )
-                st.rerun()
-    st.subheader("Next-pick comparisons")
-    views=st.tabs(["Positions: RB / WR / QB / TE","Core versus premiums"])
-    for premium,view in zip((False,True),views):
-        with view:
-            l,rcol=st.columns(2)
-            for col,cohort,label in ((l,s,f"Current overall pick #{a.overall_pick(slot,n+1)}"),(rcol,dataset,f"Round {n+1} across all draft slots")):
-                result=a.choose_next(cohort,prefix,objective,prior,minimum,premium=premium,goal=goal,mode=mode)
-                with col:
-                    ui.next_panel(label,result)
-    st.caption("The exact path comparison is always retained when a broader cohort is used. A blank success rate means no resolved observations. Core comparison does not choose between an RB and WR; use the individual-position tab for that.")
-
-    st.subheader("When to draft quarterbacks and tight ends")
-    # Timing should only use cohorts at the same premium/core count state, not unconditional paths.
-    timing_scope=st.radio("Timing sample",[f"Pick {slot}","All slots"],horizontal=True,index=0)
-    base=s if timing_scope==f"Pick {slot}" else dataset
-    base=a.goal_subset(base,goal)
-    timing_label,timing_cohort=a.goal_context(base,prefix,objective,minimum)
-    st.caption(f"{timing_label} · {len(timing_cohort)} matching rosters. Future shares describe what these rosters actually selected in each round.")
-    if len(timing_cohort):
-        timing=a.future_premium_table(timing_cohort,prefix,objective,prior)
-        timing.insert(1,"Overall pick",[a.overall_pick(slot,int(round_)) for round_ in timing.Round])
-        st.line_chart(timing.set_index("Round")[["QB share","TE share"]])
-        ui.frame(timing)
-        st.markdown("**Most successful remaining premium rounds**")
-        st.caption("Each QB/TE ordinal is ranked independently, so use the path examples below for a complete observed sequence.")
-        milestones=a.premium_milestones(timing_cohort,prefix,objective,prior,mode=mode)
-        if not milestones.empty:milestones.insert(2,"Overall pick",[a.overall_pick(slot,int(r)) for r in milestones.Round])
-        ui.frame(milestones)
-        st.markdown("**Example historical paths for the leading compatible goals**")
-        ui.display_examples(a.observed_examples(timing_cohort,objective,prior,mode,prefix),slot if timing_scope==f"Pick {slot}" else None,prefix)
-    else:
-        st.info("No matching premium-timing paths in this sample. Try all slots or clear the goal filter.")
-else:
-    st.success(f"Completed roster: {a.actual_label(prefix)}")
-    if not a.lineup_feasible(prefix):st.error("This roster cannot fill all required lineup positions.")
-    for name,cohort in [(f"Pick {slot}",s),("All slots",dataset)]:
-        contexts=a.context_sets(cohort,prefix)
-        rows=[]
-        for label,rows_ in contexts.items():
-            if label=="Any order at this round":continue
-            rows.append({"Comparison":label,**a.statistics(rows_,objective,prior)})
-        st.markdown(f"**{name}: completed roster comparisons**")
-        ui.frame(pd.DataFrame(rows))
+        candidates=st.data_editor(pd.DataFrame({"Player":["","",""],"Position":[None,None,None],"Rank":[None,None,None]}),num_rows="dynamic",hide_index=True,column_config={"Position":st.column_config.SelectboxColumn(options=list(a.POSITION)),"Rank":st.column_config.NumberColumn(min_value=1,step=1)},key="candidates")
+    band=st.number_input("Close-value band (ranking spots)",min_value=0,max_value=30,value=5)
+    compared=a.value_candidates(candidates,prefix,slot,res_slot,res_all,min_support=minimum,value_band=band,goal=target)
+    if len(compared):ui.frame(compared)
+except (ValueError,TypeError) as exc:st.warning(str(exc))
+st.subheader("Final roster goals and premium timing")
+goal_scope=st.radio("Goal comparison scope",[f"Pick {slot}","All slots"],horizontal=True)
+base=same if goal_scope==f"Pick {slot}" else r
+exact_tab,core_tab=st.tabs(["RB / WR separate","Core / premium timing"])
+with exact_tab:
+    label,sub=a.goal_context(base,prefix,obj,minimum)
+    st.caption(f"{label} · {len(sub)} observed rosters. Final goals are constrained by your current picks.")
+    ui.stats_frame(a.goal_table(sub,obj,prefix=prefix,mode=mode,exact=True,min_support=minimum),mode)
+    ui.display_examples(a.observed_examples(a.goal_subset(sub,target),obj,mode=mode,prefix=prefix,min_support=minimum),slot,prefix,mode)
+with core_tab:
+    label,sub=a.goal_context(base,prefix,obj,minimum,premium=True)
+    st.caption(f"{label} · {len(sub)} observed rosters. RB and WR combine here ONLY for premium timing.")
+    ui.stats_frame(a.goal_table(sub,obj,prefix=prefix,mode=mode,exact=False,min_support=minimum),mode)
+    ui.display_examples(a.observed_examples(a.goal_subset(sub,target),obj,mode=mode,prefix=prefix,exact=False,min_support=minimum),slot,prefix,mode)
+    st.subheader("Best observed round for each remaining QB / TE")
+    ui.stats_frame(a.premium_milestones(sub,prefix,obj,goal=target,mode=mode,min_support=minimum),mode)
+    st.subheader("Round-by-round premium opportunities")
+    ui.frame(a.future_premium_table(sub,prefix,obj,goal=target))

@@ -2,81 +2,109 @@ import unittest
 import pandas as pd
 from src import analysis as a
 
-class DraftAssistantTests(unittest.TestCase):
+def room(finish,ids=None,complete=None):
+    n=len(finish);d=pd.DataFrame({"draft_id":ids or ["A"]*n,"slot":range(1,n+1),"finish":finish,"board_complete":complete or [1]*n})
+    d["top2_outcome"]=d.finish.isin([1,2]).astype(float).where(d.finish.notna())
+    return d
+
+class LeagueMetricTests(unittest.TestCase):
+    def test_twelve_same(self):
+        s=a.statistics(room(list(range(1,13))))
+        self.assertEqual((s["League wins"],s["League chances"],s["League rate"]),(2,2,1))
+        self.assertAlmostEqual(s["Team rate"],2/12)
+    def test_six_strategies(self):
+        r=room(list(range(1,13)));r["strategy"]=[i//2 for i in range(12)]
+        t=a.aggregate(r,["strategy"])
+        self.assertEqual(t.set_index("strategy").loc[0,"League rate"],1)
+        self.assertEqual(t.set_index("strategy").loc[1,"League rate"],0)
+    def test_one_winner_single(self):
+        r=room(list(range(1,13)));r["strategy"]=["A"]+["B"]*11
+        t=a.aggregate(r,["strategy"]).set_index("strategy")
+        self.assertEqual(t.loc["A","League rate"],1)
+        self.assertEqual(t.loc["B","League rate"],.5)
+        self.assertEqual(t.loc["A","League chances"],1)
+    def test_pooled(self):
+        x=a.statistics(room([1,5,8,2,4,6],["A","A","A","B","C","C"]))
+        self.assertEqual((x["League wins"],x["League chances"]),(2,5))
+        self.assertAlmostEqual(x["League hit rate"],2/3)
+    def test_pending_incomplete(self):
+        x=a.statistics(room([1,None,2,5,1],["A","A","B","B","C"],[1,1,1,1,0]))
+        self.assertEqual((x["League wins"],x["League chances"],x["Evaluated teams"]),(1,2,2))
+        self.assertEqual(x["Pending"],1)
+    def test_sample_order(self):
+        r=room([1,4,5,6,7,8,1],["A"]*6+["B"]);r["strategy"]=["large"]*6+["small"]
+        t=a.aggregate(r,["strategy"])
+        self.assertEqual(t.iloc[0].strategy,"large")
+        self.assertEqual(t.iloc[1]["League rate"],1)
+
+class ArchiveAnalysis(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.r=a.load_archive()
-        cls.prior=a.base_rate(cls.r)
-        cls.slot=a.at_slot(cls.r,7)
+        cls.d=a.load_tables();cls.r=a.prepare_rosters(cls.d["room"],cls.d["drafts"])
+        cls.results=a.prepare_results(cls.d["room"],cls.d["drafts"])
     def test_population(self):
-        self.assertEqual(len(self.r),466)
-        self.assertEqual(int(self.r.top2_outcome.notna().sum()),462)
-        self.assertEqual(int(self.r.top2_outcome.sum()),76)
-        self.assertTrue((self.r.Core+self.r.QB+self.r.TE==20).all())
+        self.assertEqual(len(self.r),466);self.assertEqual(len(self.results),468)
+        self.assertEqual(a.statistics(self.r)["Advanced"],76)
+        self.assertEqual(a.statistics(self.r)["League rate"],1)
     def test_snake(self):
         self.assertEqual([a.overall_pick(7,i) for i in range(1,5)],[7,18,31,42])
-        self.assertEqual((a.overall_pick(1,20),a.overall_pick(12,20)),(240,229))
-    def test_grouping(self):
-        self.assertEqual(a.group_path(("WR","RB","QB","TE")),("Core","Core","QB","TE"))
-        self.assertEqual(a.goal_tuple(("WR","RB","QB","TE")),(2,1,1))
-    def test_goals(self):
-        goals=a.goal_table(self.slot,"Finish top 2",self.prior)
-        self.assertEqual(int(goals.Resolved.sum()),int(self.slot.top2_outcome.notna().sum()))
-        self.assertEqual(int(goals.Successes.sum()),int(self.slot.top2_outcome.sum()))
-        self.assertEqual((goals.iloc[0].Core,goals.iloc[0].QB,goals.iloc[0].TE),(14,3,3))
-        self.assertTrue((goals.Core+goals.QB+goals.TE==20).all())
-    def test_first_round_context(self):
-        out=a.choose_next(self.slot,(),"Finish top 2",self.prior)
-        self.assertEqual(int(out["context"].Resolved.sum()),int(self.slot.top2_outcome.notna().sum()))
-        self.assertEqual(out["used"],"All rosters (Round 1)")
-    def test_four_wr_opening(self):
-        p=("WR",)*4
-        exact=self.slot.loc[self.slot.path.map(lambda v:v[:4]==p)]
-        out=a.choose_next(self.slot,p,"Finish top 2",self.prior)
-        self.assertEqual(int(out["exact"].Rosters.sum()),len(exact))
-        context=a.context_sets(self.slot,p)[out["used"]]
-        self.assertEqual(int(out["context"].Resolved.sum()),int(context.top2_outcome.notna().sum()))
-        core=a.choose_next(self.slot,p,"Finish top 2",self.prior,premium=True)
-        self.assertEqual(set(core["context"].Next),set(a.GROUPS))
-        self.assertEqual(a.overall_pick(7,5),55)
-    def test_feasibility(self):
-        self.assertTrue(a.goal_feasible(("WR",)*4,(14,3,3)))
-        self.assertFalse(a.goal_feasible(("WR",)*13,(14,3,3))) # still need 2 RBs
-        self.assertFalse(a.candidate_feasible(("WR",)*12,"WR",(14,3,3)))
-        self.assertFalse(a.candidate_feasible(("WR",)*4+("QB",)*3,"QB",(14,3,3)))
-        self.assertFalse(a.lineup_feasible(("WR",)*19))
-    def test_target_filter(self):
-        p=("WR","WR")
-        goal=(14,3,3)
-        v=a.choose_next(self.r,p,"Finish top 2",self.prior,goal=goal)
-        sub=a.goal_subset(a.context_sets(self.r,p)[v["used"]],goal)
-        self.assertEqual(int(v["context"].Rosters.sum()),len(sub))
-    def test_no_observations(self):
-        empty=self.r.iloc[:0]
-        res=a.choose_next(empty,("QB","QB","QB"),"Finish top 2",self.prior)
-        self.assertFalse(res["context"]["Success rate"].notna().any())
-        self.assertFalse(res["context"]["Evidence score"].notna().any())
-        self.assertTrue(a.goal_table(empty,"Finish top 2",self.prior).empty)
-    def test_goal_timing(self):
-        p=("WR",)*4
-        label,context=a.goal_context(self.r,p,"Finish top 2",5)
-        t=a.future_premium_table(context,p,"Finish top 2",self.prior)
+    def test_goal_counts(self):
+        for exact in (True,False):
+            t=a.goal_table(self.r,exact=exact)
+            self.assertEqual(t.Rosters.sum(),466)
+            self.assertEqual(t.Advanced.sum(),76)
+        self.assertFalse(a.goal_feasible(("WR",)*13,(14,3,3)))
+        self.assertTrue(a.goal_feasible(("WR",)*4,(6,8,3,3)))
+    def test_context(self):
+        for prefix in [("WR",)*4,("RB",)*3,()]:
+            x=a.choose_next(self.r,prefix)
+            self.assertEqual(set(x["exact"].Next),set(a.POSITION))
+            exact=self.r[self.r.path.map(lambda p:p[:len(prefix)]==prefix)]
+            self.assertEqual(x["exact"].Rosters.sum(),len(exact))
+        self.assertNotIn("core",a.choose_next(self.r,("WR",)*4)["used"].lower())
+        self.assertEqual(set(a.choose_next(self.r,("WR",)*4,premium=True)["context"].Next),set(a.GROUPS))
+    def test_goal_filter(self):
+        goal=(6,8,3,3);p=("WR","WR")
+        v=a.choose_next(self.r,p,goal=goal)
+        ctx=a.goal_subset(a.context_sets(self.r,p)[v["used"]],goal)
+        self.assertEqual(v["context"].Rosters.sum(),len(ctx))
+    def test_openings(self):
+        for n in (1,3,5,10):
+            t=a.opening_table(self.r,n)
+            self.assertEqual(t.Rosters.sum(),466)
+            self.assertTrue(t.Opening.map(lambda p:len(p.split(" → "))==n).all())
+    def test_rounds(self):
+        t=a.round_table(self.r)
+        self.assertEqual(len(t),80)
+        self.assertTrue(t.groupby("Round").Rosters.sum().eq(466).all())
+        self.assertTrue(t.groupby("Round").Advanced.sum().eq(76).all())
+    def test_player_filter(self):
+        p=self.d["picks"];key=p.player_key.iloc[0]
+        include=a.roster_filter(self.r,p,required=[key]);exclude=a.roster_filter(self.r,p,excluded=[key])
+        self.assertEqual(len(include)+len(exclude),466)
+        self.assertEqual(include.top2_outcome.sum()+exclude.top2_outcome.sum(),76)
+        self.assertEqual(len(a.roster_filter(self.r,p,required=[key],excluded=[key])),0)
+    def test_premium_timing(self):
+        prefix=("WR",)*4;_,sub=a.goal_context(self.r,prefix,"Finish top 2",5,premium=True)
+        t=a.future_premium_table(sub,prefix)
         self.assertEqual(t.Round.tolist(),list(range(5,21)))
-        self.assertTrue(t["QB share"].between(0,1).all())
-        self.assertEqual(int(t["QB picks"].sum()),sum(path[4:].count("QB") for path in context.path))
-    def test_premium_milestones(self):
-        prefix=("WR",)*4
-        _,ctx=a.goal_context(self.r,prefix,"Finish top 2",5)
-        goals=a.premium_milestones(ctx,prefix,"Finish top 2",self.prior,goal=(14,3,3))
-        self.assertFalse(goals.empty)
-        self.assertTrue(goals.Round.between(5,20).all())
-        self.assertTrue(goals.Resolved.le(len(ctx)).all())
-        self.assertLessEqual(set(goals.Premium),{"QB1","QB2","QB3","TE1","TE2","TE3"})
-    def test_complete(self):
-        p=tuple(self.r.iloc[0].path)
-        self.assertTrue(a.choose_next(self.r,p,"Finish top 2",self.prior)["context"].empty)
-    def test_unknown_excluded(self):
-        test=pd.DataFrame({"top2_outcome":[1,0,float("nan")]})
-        x=a.statistics(test,"Finish top 2",.2)
-        self.assertEqual((x["Resolved"],x["Pending"],x["Successes"],x["Success rate"]),(2,1,1,.5))
+        self.assertEqual(t["QB picks"].sum(),sum(path[4:].count("QB") for path in sub.path))
+    def test_points(self):
+        t=a.total_scores(self.results,self.d["drafts"])
+        self.assertFalse(t.duplicated(["draft_id","finish"]).any())
+        self.assertTrue(t.loc[t.finish.eq(3),"slot"].isna().any())
+        self.assertTrue(a.best_rosters(self.r).total_points.notna().all())
+        w=a.weekly_scoring(self.results,self.d["weeks"])
+        self.assertTrue(w.finish.isin([1,2]).all())
+        self.assertTrue(a.weekly_summary(w).N.gt(0).all())
+    def test_value(self):
+        candidates=pd.DataFrame({"Player":["A","B","C"],"Position":["RB","WR","TE"],"Rank":[4,15,16]})
+        prefix=("WR",)
+        x=a.value_candidates(candidates,prefix,6,a.choose_next(a.at_slot(self.r,6),prefix),a.choose_next(self.r,prefix))
+        self.assertEqual(x.iloc[0].Player,"A")
+        self.assertEqual(x.iloc[0]["Pick minus rank"],15)
+    def test_no_data(self):
+        empty=self.r.iloc[:0];x=a.choose_next(empty,("QB",)*3)
+        self.assertFalse(x["context"]["League rate"].notna().any())
+        self.assertTrue(a.goal_table(empty).empty)
 if __name__=="__main__":unittest.main()
